@@ -1,0 +1,2400 @@
+﻿Card_ID,Card,Archetype,Total_Decks_Archetype,Only_Main_Decks,Only_Side_Decks,Split_Decks,Total_Decks_Playing,Freq_Main_Only_%,Freq_Side_Only_%,Freq_Split_%,Avg_Main_Copies,Avg_Side_Copies,Category,Threat_Type
+2,Abjure,Affinity,98,2,0,0,2,2.0,0.0,0.0,0.03,0.0,OTHER SPELLS,A
+10,Aether Tradewinds,Affinity,98,1,0,0,1,1.0,0.0,0.0,0.03,0.0,OTHER SPELLS,None
+16,An Offer You Can't Refuse,Affinity,98,0,1,0,1,0.0,1.0,0.0,0.0,0.02,OTHER SPELLS,A
+19,Ancient Den,Affinity,98,58,0,0,58,59.2,0.0,0.0,1.89,0.0,LANDS,None
+24,Annul,Affinity,98,0,1,0,1,0.0,1.0,0.0,0.0,0.03,SIDEBOARDS,A
+27,Arashin Cleric,Affinity,98,0,1,0,1,0.0,1.0,0.0,0.0,0.01,SIDEBOARDS,None
+31,Archaeomancer,Affinity,98,1,0,0,1,1.0,0.0,0.0,0.01,0.0,CREATURES,None
+33,Ardent Recruit,Affinity,98,3,0,0,3,3.1,0.0,0.0,0.1,0.0,CREATURES,None
+37,Arms of Hadar,Affinity,98,0,27,1,28,0.0,27.6,1.0,0.01,0.48,OTHER SPELLS,BW
+54,Baleful Strix,Affinity,98,48,0,0,48,49.0,0.0,0.0,1.27,0.0,CREATURES,None
+56,Banishing Knack,Affinity,98,1,0,0,1,1.0,0.0,0.0,0.01,0.0,OTHER SPELLS,None
+60,Barrels of Blasting Jelly,Affinity,98,3,0,0,3,3.1,0.0,0.0,0.03,0.0,OTHER SPELLS,STR
+80,Black Mage's Rod,Affinity,98,35,0,0,35,35.7,0.0,0.0,0.82,0.0,OTHER SPELLS,None
+84,Blood Fountain,Affinity,98,80,0,1,81,81.6,0.0,1.0,1.56,0.01,OTHER SPELLS,None
+89,Blue Elemental Blast,Affinity,98,0,58,0,58,0.0,59.2,0.0,0.0,1.85,SIDEBOARDS,A
+92,Bojuka Bog,Affinity,98,4,0,0,4,4.1,0.0,0.0,0.05,0.0,LANDS,GH
+100,Breath Weapon,Affinity,98,0,9,0,9,0.0,9.2,0.0,0.0,0.15,OTHER SPELLS,BW
+108,Campfire,Affinity,98,2,1,0,3,2.0,1.0,0.0,0.04,0.02,OTHER SPELLS,None
+112,Cast Down,Affinity,98,12,5,0,17,12.2,5.1,0.0,0.23,0.07,OTHER SPELLS,STR
+113,Cast into the Fire,Affinity,98,0,5,0,5,0.0,5.1,0.0,0.0,0.09,OTHER SPELLS,STR
+121,Chromatic Star,Affinity,98,1,0,0,1,1.0,0.0,0.0,0.01,0.0,OTHER SPELLS,None
+146,Counterspell,Affinity,98,1,1,0,2,1.0,1.0,0.0,0.04,0.02,OTHER SPELLS,A
+154,Crude Bent Blade,Affinity,98,1,0,0,1,1.0,0.0,0.0,0.02,0.0,OTHER SPELLS,None
+155,Cryogen Relic,Affinity,98,62,0,1,63,63.3,0.0,1.0,2.34,0.01,OTHER SPELLS,None
+157,Crypt Incursion,Affinity,98,0,1,0,1,0.0,1.0,0.0,0.0,0.01,OTHER SPELLS,GH
+163,Cut Down,Affinity,98,11,1,1,13,11.2,1.0,1.0,0.21,0.03,OTHER SPELLS,STR
+170,Dawnbringer Cleric,Affinity,98,0,1,0,1,0.0,1.0,0.0,0.0,0.01,SIDEBOARDS,STR
+194,Dispatch,Affinity,98,56,1,1,58,57.1,1.0,1.0,2.31,0.05,OTHER SPELLS,STR
+195,Dispel,Affinity,98,0,2,0,2,0.0,2.0,0.0,0.0,0.04,OTHER SPELLS,A
+198,Divest,Affinity,98,0,1,0,1,0.0,1.0,0.0,0.0,0.01,SIDEBOARDS,HD
+204,Dream Stalker,Affinity,98,1,0,0,1,1.0,0.0,0.0,0.02,0.0,CREATURES,None
+207,Drossforge Bridge,Affinity,98,43,0,0,43,43.9,0.0,0.0,1.39,0.0,LANDS,None
+208,Drown in Sorrow,Affinity,98,0,5,0,5,0.0,5.1,0.0,0.0,0.15,OTHER SPELLS,BW
+211,Duress,Affinity,98,0,18,0,18,0.0,18.4,0.0,0.0,0.42,OTHER SPELLS,HD
+212,Dust to Dust,Affinity,98,0,42,0,42,0.0,42.9,0.0,0.0,1.27,SIDEBOARDS,STR
+217,Echoing Decay,Affinity,98,0,1,0,1,0.0,1.0,0.0,0.0,0.02,OTHER SPELLS,BW
+221,Electrickery,Affinity,98,0,2,0,2,0.0,2.0,0.0,0.0,0.02,OTHER SPELLS,BW
+232,Envelop,Affinity,98,0,50,0,50,0.0,51.0,0.0,0.0,1.1,OTHER SPELLS,A
+233,Ephemerate,Affinity,98,1,0,0,1,1.0,0.0,0.0,0.03,0.0,OTHER SPELLS,None
+242,Eviscerator's Insight,Affinity,98,7,0,0,7,7.1,0.0,0.0,0.08,0.0,OTHER SPELLS,None
+246,Experimental Synthesizer,Affinity,98,2,0,0,2,2.0,0.0,0.0,0.08,0.0,OTHER SPELLS,None
+247,Extract a Confession,Affinity,98,1,45,0,46,1.0,45.9,0.0,0.01,0.86,OTHER SPELLS,STR
+250,Faerie Macabre,Affinity,98,0,7,0,7,0.0,7.1,0.0,0.0,0.11,CREATURES,GH
+256,Fanatical Offering,Affinity,98,7,0,0,7,7.1,0.0,0.0,0.15,0.0,OTHER SPELLS,None
+267,Fiery Cannonade,Affinity,98,0,2,0,2,0.0,2.0,0.0,0.0,0.03,OTHER SPELLS,BW
+271,Fire / Ice,Affinity,98,5,0,0,5,5.1,0.0,0.0,0.1,0.0,OTHER SPELLS,STR
+279,Flaring Pain,Affinity,98,0,1,0,1,0.0,1.0,0.0,0.0,0.01,OTHER SPELLS,None
+281,Fling,Affinity,98,1,0,0,1,1.0,0.0,0.0,0.02,0.0,OTHER SPELLS,STR
+295,Frogmite,Affinity,98,4,0,0,4,4.1,0.0,0.0,0.16,0.0,CREATURES,None
+300,Galvanic Blast,Affinity,98,39,0,0,39,39.8,0.0,0.0,1.57,0.0,OTHER SPELLS,STR
+303,Gearseeker Serpent,Affinity,98,1,0,0,1,1.0,0.0,0.0,0.02,0.0,CREATURES,None
+309,Ghostly Flicker,Affinity,98,3,0,0,3,3.1,0.0,0.0,0.07,0.0,OTHER SPELLS,None
+310,Giant's Boulder,Affinity,98,54,0,0,54,55.1,0.0,0.0,1.78,0.0,OTHER SPELLS,STR
+321,Glint Hawk,Affinity,98,47,0,0,47,48.0,0.0,0.0,1.89,0.0,CREATURES,None
+340,Goldmire Bridge,Affinity,98,49,0,0,49,50.0,0.0,0.0,1.11,0.0,LANDS,None
+348,Great Furnace,Affinity,98,43,0,0,43,43.9,0.0,0.0,0.89,0.0,LANDS,None
+351,Grim Bauble,Affinity,98,10,7,1,18,10.2,7.1,1.0,0.17,0.11,OTHER SPELLS,STR
+367,Hard Evidence,Affinity,98,1,0,0,1,1.0,0.0,0.0,0.04,0.0,OTHER SPELLS,None
+389,Hunter's Blowgun,Affinity,98,2,1,0,3,2.0,1.0,0.0,0.02,0.01,OTHER SPELLS,STR
+390,Hydroblast,Affinity,98,0,59,0,59,0.0,60.2,0.0,0.0,2.16,SIDEBOARDS,A
+393,Ice Tunnel,Affinity,98,1,0,0,1,1.0,0.0,0.0,0.02,0.0,LANDS,None
+395,Ichor Wellspring,Affinity,98,27,0,0,27,27.6,0.0,0.0,1.01,0.0,OTHER SPELLS,None
+407,Island,Affinity,98,6,0,0,6,6.1,0.0,0.0,0.09,0.0,LANDS,None
+422,Kenku Artificer,Affinity,98,3,0,0,3,3.1,0.0,0.0,0.04,0.0,CREATURES,None
+427,Kor Skyfisher,Affinity,98,25,0,0,25,25.5,0.0,0.0,0.81,0.0,CREATURES,None
+428,Krark-Clan Shaman,Affinity,98,19,4,20,43,19.4,4.1,20.4,1.07,0.34,CREATURES,BW
+440,Lembas,Affinity,98,2,0,0,2,2.0,0.0,0.0,0.06,0.0,OTHER SPELLS,None
+441,"Leonardo, Big Brother",Affinity,98,8,0,0,8,8.2,0.0,0.0,0.24,0.0,CREATURES,None
+455,Lórien Revealed,Affinity,98,1,0,0,1,1.0,0.0,0.0,0.04,0.0,OTHER SPELLS,None
+462,Makeshift Munitions,Affinity,98,52,0,0,52,53.1,0.0,0.0,0.53,0.0,OTHER SPELLS,STR
+481,Metallic Rebuke,Affinity,98,9,9,2,20,9.2,9.2,2.0,0.28,0.27,OTHER SPELLS,A
+486,Mistvault Bridge,Affinity,98,96,0,0,96,98.0,0.0,0.0,3.37,0.0,LANDS,None
+497,Moon-Circuit Hacker,Affinity,98,10,0,0,10,10.2,0.0,0.0,0.36,0.0,CREATURES,None
+501,Mountain,Affinity,98,17,0,0,17,17.3,0.0,0.0,0.17,0.0,LANDS,None
+503,Mukotai Ambusher,Affinity,98,1,3,1,5,1.0,3.1,1.0,0.02,0.06,CREATURES,None
+510,Myr Enforcer,Affinity,98,81,0,0,81,82.7,0.0,0.0,3.23,0.0,CREATURES,None
+518,Nausea,Affinity,98,0,5,0,5,0.0,5.1,0.0,0.0,0.07,SIDEBOARDS,BW
+519,Navigator's Compass,Affinity,98,4,0,8,12,4.1,0.0,8.2,0.15,0.08,OTHER SPELLS,None
+520,Negate,Affinity,98,0,11,0,11,0.0,11.2,0.0,0.0,0.16,OTHER SPELLS,A
+524,Nihil Spellbomb,Affinity,98,53,9,19,81,54.1,9.2,19.4,1.5,0.37,OTHER SPELLS,GH
+525,Ninja of the Deep Hours,Affinity,98,1,0,0,1,1.0,0.0,0.0,0.02,0.0,CREATURES,None
+528,Novice Inspector,Affinity,98,9,0,0,9,9.2,0.0,0.0,0.32,0.0,CREATURES,None
+534,Of One Mind,Affinity,98,1,0,0,1,1.0,0.0,0.0,0.02,0.0,OTHER SPELLS,None
+535,Okiba-Gang Shinobi,Affinity,98,0,4,0,4,0.0,4.1,0.0,0.0,0.05,CREATURES,HD
+538,Omen of the Dead,Affinity,98,1,0,0,1,1.0,0.0,0.0,0.01,0.0,OTHER SPELLS,None
+545,Ornithopter,Affinity,98,2,0,0,2,2.0,0.0,0.0,0.06,0.0,CREATURES,None
+552,Pactdoll Terror,Affinity,98,1,0,0,1,1.0,0.0,0.0,0.02,0.0,CREATURES,None
+556,Parasitic Strix,Affinity,98,1,0,0,1,1.0,0.0,0.0,0.04,0.0,CREATURES,None
+574,Plains,Affinity,98,1,0,0,1,1.0,0.0,0.0,0.01,0.0,LANDS,None
+582,Prismatic Strands,Affinity,98,0,1,0,1,0.0,1.0,0.0,0.0,0.02,OTHER SPELLS,None
+584,Prophetic Prism,Affinity,98,1,0,0,1,1.0,0.0,0.0,0.01,0.0,OTHER SPELLS,None
+588,Pyroblast,Affinity,98,0,29,0,29,0.0,29.6,0.0,0.0,1.04,SIDEBOARDS,A
+590,Radiant Fountain,Affinity,98,1,0,0,1,1.0,0.0,0.0,0.01,0.0,LANDS,None
+603,Raven's Crime,Affinity,98,1,0,0,1,1.0,0.0,0.0,0.01,0.0,OTHER SPELLS,HD
+606,Razortide Bridge,Affinity,98,58,0,0,58,59.2,0.0,0.0,1.82,0.0,LANDS,None
+608,Reality Acid,Affinity,98,1,0,0,1,1.0,0.0,0.0,0.04,0.0,OTHER SPELLS,None
+616,Reckoner's Bargain,Affinity,98,71,1,0,72,72.4,1.0,0.0,2.62,0.03,OTHER SPELLS,None
+618,Red Elemental Blast,Affinity,98,0,28,0,28,0.0,28.6,0.0,0.0,0.64,SIDEBOARDS,A
+620,Refurbished Familiar,Affinity,98,98,0,0,98,100.0,0.0,0.0,3.99,0.0,CREATURES,HD
+621,Relic of Progenitus,Affinity,98,1,1,2,4,1.0,1.0,2.0,0.07,0.06,OTHER SPELLS,GH
+627,Retraction Helix,Affinity,98,1,0,0,1,1.0,0.0,0.0,0.03,0.0,OTHER SPELLS,None
+628,Return to Dust,Affinity,98,0,5,0,5,0.0,5.1,0.0,0.0,0.13,OTHER SPELLS,STR
+644,Rustvale Bridge,Affinity,98,2,0,0,2,2.0,0.0,0.0,0.02,0.0,LANDS,None
+667,Scrapyard Salvo,Affinity,98,1,0,0,1,1.0,0.0,0.0,0.01,0.0,OTHER SPELLS,None
+674,Seat of the Synod,Affinity,98,97,0,0,97,99.0,0.0,0.0,3.43,0.0,LANDS,None
+684,Sewer-veillance Cam,Affinity,98,26,0,0,26,26.5,0.0,0.0,0.31,0.0,OTHER SPELLS,None
+698,Shrivel,Affinity,98,0,12,0,12,0.0,12.2,0.0,0.0,0.27,SIDEBOARDS,BW
+703,Silverbluff Bridge,Affinity,98,42,0,0,42,42.9,0.0,0.0,1.09,0.0,LANDS,None
+729,Soul-Guide Lantern,Affinity,98,2,1,1,4,2.0,1.0,1.0,0.04,0.02,OTHER SPELLS,GH
+731,Spell Pierce,Affinity,98,0,1,0,1,0.0,1.0,0.0,0.0,0.02,OTHER SPELLS,A
+744,Springleaf Drum,Affinity,98,9,0,0,9,9.2,0.0,0.0,0.37,0.0,OTHER SPELLS,None
+748,Standard Bearer,Affinity,98,0,1,0,1,0.0,1.0,0.0,0.0,0.02,SIDEBOARDS,None
+752,Steelfin Whale,Affinity,98,1,0,0,1,1.0,0.0,0.0,0.04,0.0,CREATURES,None
+754,Stickytongue Sentinel,Affinity,98,1,0,0,1,1.0,0.0,0.0,0.03,0.0,CREATURES,None
+757,Stone Rain,Affinity,98,0,2,0,2,0.0,2.0,0.0,0.0,0.06,OTHER SPELLS,STR
+764,Suffocating Fumes,Affinity,98,1,6,1,8,1.0,6.1,1.0,0.02,0.1,OTHER SPELLS,BW
+774,Swamp,Affinity,98,4,0,0,4,4.1,0.0,0.0,0.04,0.0,LANDS,None
+783,Tanglepool Bridge,Affinity,98,1,0,0,1,1.0,0.0,0.0,0.04,0.0,LANDS,None
+787,Teferi's Time Twist,Affinity,98,1,0,0,1,1.0,0.0,0.0,0.01,0.0,OTHER SPELLS,None
+794,Thorn of the Black Rose,Affinity,98,1,3,0,4,1.0,3.1,0.0,0.01,0.03,CREATURES,None
+801,Thoughtcast,Affinity,98,97,0,0,97,99.0,0.0,0.0,3.94,0.0,OTHER SPELLS,None
+802,Thraben Charm,Affinity,98,3,34,7,44,3.1,34.7,7.1,0.16,0.88,OTHER SPELLS,STR
+803,Thraben Inspector,Affinity,98,10,0,0,10,10.2,0.0,0.0,0.36,0.0,CREATURES,None
+813,Tithing Blade,Affinity,98,13,17,6,36,13.3,17.3,6.1,0.38,0.31,OTHER SPELLS,STR
+815,Tooth of Chiss-Goria,Affinity,98,1,0,0,1,1.0,0.0,0.0,0.04,0.0,OTHER SPELLS,None
+817,Tormod's Crypt,Affinity,98,0,1,0,1,0.0,1.0,0.0,0.0,0.04,SIDEBOARDS,GH
+819,Toxin Analysis,Affinity,98,24,6,3,33,24.5,6.1,3.1,0.54,0.15,OTHER SPELLS,None
+824,Tree of Tales,Affinity,98,1,0,0,1,1.0,0.0,0.0,0.01,0.0,LANDS,None
+831,Turn Aside,Affinity,98,0,1,0,1,0.0,1.0,0.0,0.0,0.02,SIDEBOARDS,A
+841,Unexpected Fangs,Affinity,98,1,22,0,23,1.0,22.4,0.0,0.01,0.22,OTHER SPELLS,None
+852,Utrom Monitor,Affinity,98,81,0,0,81,82.7,0.0,0.0,2.94,0.0,CREATURES,None
+857,Vandalblast,Affinity,98,0,19,0,19,0.0,19.4,0.0,0.0,0.31,OTHER SPELLS,STR
+860,Vault of Whispers,Affinity,98,98,0,0,98,100.0,0.0,0.0,3.5,0.0,LANDS,None
+876,Weather the Storm,Affinity,98,0,1,0,1,0.0,1.0,0.0,0.0,0.03,OTHER SPELLS,None
+5,Abundant Growth,Aura Aggro,36,35,0,0,35,97.2,0.0,0.0,3.83,0.0,OTHER SPELLS,None
+18,Ancestral Mask,Aura Aggro,36,36,0,0,36,100.0,0.0,0.0,3.75,0.0,OTHER SPELLS,None
+20,Ancient Grudge,Aura Aggro,36,0,1,0,1,0.0,2.8,0.0,0.0,0.06,SIDEBOARDS,STR
+22,Angelic Gift,Aura Aggro,36,1,0,0,1,2.8,0.0,0.0,0.03,0.0,OTHER SPELLS,None
+26,Aqueous Form,Aura Aggro,36,1,0,0,1,2.8,0.0,0.0,0.08,0.0,OTHER SPELLS,None
+35,Armadillo Cloak,Aura Aggro,36,36,0,0,36,100.0,0.0,0.0,4.0,0.0,OTHER SPELLS,None
+41,Ash Barrens,Aura Aggro,36,24,0,0,24,66.7,0.0,0.0,1.33,0.0,LANDS,None
+45,Aura Gnarlid,Aura Aggro,36,0,3,0,3,0.0,8.3,0.0,0.0,0.08,SIDEBOARDS,None
+49,Avenging Hunter,Aura Aggro,36,0,2,0,2,0.0,5.6,0.0,0.0,0.11,CREATURES,None
+57,Bannerhide Krushok,Aura Aggro,36,2,0,0,2,5.6,0.0,0.0,0.11,0.0,CREATURES,None
+72,Benevolent Blessing,Aura Aggro,36,0,4,0,4,0.0,11.1,0.0,0.0,0.17,OTHER SPELLS,None
+105,Bushwhack,Aura Aggro,36,1,0,0,1,2.8,0.0,0.0,0.11,0.0,OTHER SPELLS,STR
+111,Cartouche of Solidarity,Aura Aggro,36,21,3,5,29,58.3,8.3,13.9,0.81,0.39,OTHER SPELLS,None
+138,Commune with Spirits,Aura Aggro,36,3,0,0,3,8.3,0.0,0.0,0.14,0.0,OTHER SPELLS,None
+177,Deglamer,Aura Aggro,36,0,1,0,1,0.0,2.8,0.0,0.0,0.08,SIDEBOARDS,STR
+232,Envelop,Aura Aggro,36,0,1,0,1,0.0,2.8,0.0,0.0,0.06,OTHER SPELLS,A
+238,Ethereal Armor,Aura Aggro,36,36,0,0,36,100.0,0.0,0.0,4.0,0.0,OTHER SPELLS,None
+250,Faerie Macabre,Aura Aggro,36,0,9,0,9,0.0,25.0,0.0,0.0,0.5,CREATURES,GH
+262,Ferocity of the Hunt,Aura Aggro,36,2,1,0,3,5.6,2.8,0.0,0.06,0.03,OTHER SPELLS,None
+267,Fiery Cannonade,Aura Aggro,36,0,2,0,2,0.0,5.6,0.0,0.0,0.11,OTHER SPELLS,BW
+279,Flaring Pain,Aura Aggro,36,0,30,0,30,0.0,83.3,0.0,0.0,1.42,OTHER SPELLS,None
+281,Fling,Aura Aggro,36,0,1,0,1,0.0,2.8,0.0,0.0,0.03,OTHER SPELLS,STR
+287,Forest,Aura Aggro,36,36,0,0,36,100.0,0.0,0.0,11.56,0.0,LANDS,None
+304,Generous Ent,Aura Aggro,36,2,0,0,2,5.6,0.0,0.0,0.17,0.0,CREATURES,None
+317,Gladecover Scout,Aura Aggro,36,36,0,0,36,100.0,0.0,0.0,4.0,0.0,CREATURES,None
+344,Gorilla Shaman,Aura Aggro,36,0,1,0,1,0.0,2.8,0.0,0.0,0.03,SIDEBOARDS,STR
+362,Gut Shot,Aura Aggro,36,0,1,0,1,0.0,2.8,0.0,0.0,0.06,SIDEBOARDS,STR
+407,Island,Aura Aggro,36,1,0,0,1,2.8,0.0,0.0,0.03,0.0,LANDS,None
+415,Journey to Nowhere,Aura Aggro,36,0,2,0,2,0.0,5.6,0.0,0.0,0.11,OTHER SPELLS,STR
+424,Khalni Garden,Aura Aggro,36,3,0,0,3,8.3,0.0,0.0,0.08,0.0,LANDS,None
+430,Kruphix's Insight,Aura Aggro,36,19,0,0,19,52.8,0.0,0.0,0.61,0.0,OTHER SPELLS,None
+443,Lifelink,Aura Aggro,36,23,3,2,28,63.9,8.3,5.6,0.69,0.17,OTHER SPELLS,None
+463,Malevolent Rumble,Aura Aggro,36,36,0,0,36,100.0,0.0,0.0,3.97,0.0,OTHER SPELLS,None
+471,Mask of Law and Grace,Aura Aggro,36,0,26,0,26,0.0,72.2,0.0,0.0,1.81,SIDEBOARDS,None
+501,Mountain,Aura Aggro,36,0,2,0,2,0.0,5.6,0.0,0.0,0.06,LANDS,None
+520,Negate,Aura Aggro,36,0,1,0,1,0.0,2.8,0.0,0.0,0.08,OTHER SPELLS,A
+532,Nyxborn Hydra,Aura Aggro,36,2,0,0,2,5.6,0.0,0.0,0.11,0.0,CREATURES,None
+574,Plains,Aura Aggro,36,36,0,0,36,100.0,0.0,0.0,2.94,0.0,LANDS,None
+591,Radiant Grove,Aura Aggro,36,2,0,0,2,5.6,0.0,0.0,0.06,0.0,LANDS,None
+594,Raise the Alarm,Aura Aggro,36,0,1,0,1,0.0,2.8,0.0,0.0,0.08,SIDEBOARDS,None
+598,Ram Through,Aura Aggro,36,1,22,3,26,2.8,61.1,8.3,0.17,1.31,OTHER SPELLS,STR
+601,Rancor,Aura Aggro,36,36,0,0,36,100.0,0.0,0.0,3.69,0.0,OTHER SPELLS,None
+609,Reality Ripple,Aura Aggro,36,0,2,0,2,0.0,5.6,0.0,0.0,0.11,SIDEBOARDS,None
+618,Red Elemental Blast,Aura Aggro,36,0,3,0,3,0.0,8.3,0.0,0.0,0.17,SIDEBOARDS,A
+621,Relic of Progenitus,Aura Aggro,36,0,4,0,4,0.0,11.1,0.0,0.0,0.22,OTHER SPELLS,GH
+662,Scattershot Archer,Aura Aggro,36,0,23,0,23,0.0,63.9,0.0,0.0,1.69,CREATURES,BW
+670,Sea's Claim,Aura Aggro,36,0,1,0,1,0.0,2.8,0.0,0.0,0.06,SIDEBOARDS,STR
+682,Sentinel's Eyes,Aura Aggro,36,31,1,0,32,86.1,2.8,0.0,1.14,0.06,OTHER SPELLS,None
+691,Sheltering Landscape,Aura Aggro,36,6,0,0,6,16.7,0.0,0.0,0.44,0.0,LANDS,None
+702,Silhana Ledgewalker,Aura Aggro,36,36,0,0,36,100.0,0.0,0.0,3.08,0.0,CREATURES,None
+712,Slippery Bogle,Aura Aggro,36,36,0,0,36,100.0,0.0,0.0,4.0,0.0,CREATURES,None
+717,Snake Umbra,Aura Aggro,36,3,0,0,3,8.3,0.0,0.0,0.22,0.0,OTHER SPELLS,None
+727,Something Worth Saving,Aura Aggro,36,1,0,0,1,2.8,0.0,0.0,0.06,0.0,OTHER SPELLS,None
+729,Soul-Guide Lantern,Aura Aggro,36,0,3,0,3,0.0,8.3,0.0,0.0,0.19,OTHER SPELLS,GH
+734,Spider Umbra,Aura Aggro,36,1,0,0,1,2.8,0.0,0.0,0.11,0.0,OTHER SPELLS,None
+736,Spidersilk Armor,Aura Aggro,36,0,1,0,1,0.0,2.8,0.0,0.0,0.06,SIDEBOARDS,None
+739,Spirit Link,Aura Aggro,36,5,19,6,30,13.9,52.8,16.7,0.31,1.64,OTHER SPELLS,None
+748,Standard Bearer,Aura Aggro,36,0,35,0,35,0.0,97.2,0.0,0.0,2.17,SIDEBOARDS,None
+772,Surveillance Room,Aura Aggro,36,1,0,0,1,2.8,0.0,0.0,0.08,0.0,LANDS,None
+780,Tamiyo's Safekeeping,Aura Aggro,36,0,9,0,9,0.0,25.0,0.0,0.0,0.56,OTHER SPELLS,None
+802,Thraben Charm,Aura Aggro,36,0,14,0,14,0.0,38.9,0.0,0.0,0.94,OTHER SPELLS,STR
+817,Tormod's Crypt,Aura Aggro,36,0,2,0,2,0.0,5.6,0.0,0.0,0.11,SIDEBOARDS,GH
+822,Tranquil Landscape,Aura Aggro,36,4,0,0,4,11.1,0.0,0.0,0.28,0.0,LANDS,None
+851,Utopia Sprawl,Aura Aggro,36,36,0,0,36,100.0,0.0,0.0,3.89,0.0,OTHER SPELLS,None
+857,Vandalblast,Aura Aggro,36,0,1,0,1,0.0,2.8,0.0,0.0,0.06,OTHER SPELLS,STR
+882,Wild Growth,Aura Aggro,36,2,0,0,2,5.6,0.0,0.0,0.06,0.0,OTHER SPELLS,None
+895,Writhing Chrysalis,Aura Aggro,36,0,3,0,3,0.0,8.3,0.0,0.0,0.25,CREATURES,None
+7,Accursed Marauder,Balustrade Spy,83,0,28,0,28,0.0,33.7,0.0,0.0,0.89,CREATURES,STR
+8,Acorn Harvest,Balustrade Spy,83,3,8,0,11,3.6,9.6,0.0,0.04,0.1,OTHER SPELLS,None
+49,Avenging Hunter,Balustrade Spy,83,8,40,2,50,9.6,48.2,2.4,0.28,1.02,CREATURES,None
+50,Axebane Guardian,Balustrade Spy,83,3,0,0,3,3.6,0.0,0.0,0.05,0.0,CREATURES,None
+55,Balustrade Spy,Balustrade Spy,83,83,0,0,83,100.0,0.0,0.0,4.0,0.0,CREATURES,None
+66,Beastrider Vanguard,Balustrade Spy,83,2,1,0,3,2.4,1.2,0.0,0.02,0.01,CREATURES,None
+100,Breath Weapon,Balustrade Spy,83,0,1,0,1,0.0,1.2,0.0,0.0,0.01,OTHER SPELLS,BW
+112,Cast Down,Balustrade Spy,83,0,1,0,1,0.0,1.2,0.0,0.0,0.04,OTHER SPELLS,STR
+163,Cut Down,Balustrade Spy,83,0,12,0,12,0.0,14.5,0.0,0.0,0.41,OTHER SPELLS,STR
+190,Dimir House Guard,Balustrade Spy,83,1,0,0,1,1.2,0.0,0.0,0.01,0.0,CREATURES,None
+203,Dread Return,Balustrade Spy,83,78,0,5,83,94.0,0.0,6.0,2.01,0.06,OTHER SPELLS,None
+211,Duress,Balustrade Spy,83,0,1,0,1,0.0,1.2,0.0,0.0,0.02,OTHER SPELLS,HD
+223,Elven Farsight,Balustrade Spy,83,5,0,0,5,6.0,0.0,0.0,0.07,0.0,OTHER SPELLS,None
+224,Elves of Deep Shadow,Balustrade Spy,83,39,0,0,39,47.0,0.0,0.0,1.02,0.0,CREATURES,None
+250,Faerie Macabre,Balustrade Spy,83,0,80,0,80,0.0,96.4,0.0,0.0,2.02,CREATURES,GH
+257,Fang Dragon,Balustrade Spy,83,0,17,0,17,0.0,20.5,0.0,0.0,0.46,CREATURES,None
+279,Flaring Pain,Balustrade Spy,83,1,75,0,76,1.2,90.4,0.0,0.01,0.9,OTHER SPELLS,None
+287,Forest,Balustrade Spy,83,82,0,0,82,98.8,0.0,0.0,2.94,0.0,LANDS,None
+296,Fume Spitter,Balustrade Spy,83,0,2,0,2,0.0,2.4,0.0,0.0,0.05,SIDEBOARDS,STR
+302,Gatecreeper Vine,Balustrade Spy,83,82,0,1,83,98.8,0.0,1.2,2.81,0.01,CREATURES,None
+304,Generous Ent,Balustrade Spy,83,83,0,0,83,100.0,0.0,0.0,4.0,0.0,CREATURES,None
+344,Gorilla Shaman,Balustrade Spy,83,0,18,0,18,0.0,21.7,0.0,0.0,0.41,SIDEBOARDS,STR
+358,Guerrilla Gorilla,Balustrade Spy,83,0,1,0,1,0.0,1.2,0.0,0.0,0.02,SIDEBOARDS,None
+370,Haunted Mire,Balustrade Spy,83,1,0,0,1,1.2,0.0,0.0,0.01,0.0,LANDS,None
+371,Haunting Misery,Balustrade Spy,83,0,1,0,1,0.0,1.2,0.0,0.0,0.02,SIDEBOARDS,None
+372,Healer of the Glade,Balustrade Spy,83,0,22,0,22,0.0,26.5,0.0,0.0,0.72,SIDEBOARDS,None
+378,Highland Forest,Balustrade Spy,83,1,0,0,1,1.2,0.0,0.0,0.01,0.0,LANDS,None
+410,Jack-o'-Lantern,Balustrade Spy,83,1,24,0,25,1.2,28.9,0.0,0.01,0.3,OTHER SPELLS,GH
+412,Jaspera Sentinel,Balustrade Spy,83,44,0,0,44,53.0,0.0,0.0,1.06,0.0,CREATURES,None
+432,Land Grant,Balustrade Spy,83,83,0,0,83,100.0,0.0,0.0,4.0,0.0,OTHER SPELLS,None
+439,Lead the Stampede,Balustrade Spy,83,83,0,0,83,100.0,0.0,0.0,4.0,0.0,OTHER SPELLS,None
+452,Lotleth Giant,Balustrade Spy,83,77,0,6,83,92.8,0.0,7.2,1.99,0.07,CREATURES,None
+453,Lotus Petal,Balustrade Spy,83,38,0,0,38,45.8,0.0,0.0,0.94,0.0,OTHER SPELLS,None
+473,Masked Vandal,Balustrade Spy,83,65,0,18,83,78.3,0.0,21.7,3.66,0.27,CREATURES,STR
+480,Mesmeric Fiend,Balustrade Spy,83,11,1,71,83,13.3,1.2,85.5,2.76,1.16,CREATURES,HD
+485,Mirrorshell Crab,Balustrade Spy,83,0,3,0,3,0.0,3.6,0.0,0.0,0.05,SIDEBOARDS,A
+501,Mountain,Balustrade Spy,83,0,29,0,29,0.0,34.9,0.0,0.0,0.35,LANDS,None
+530,Nylea's Disciple,Balustrade Spy,83,0,28,0,28,0.0,33.7,0.0,0.0,1.08,SIDEBOARDS,None
+531,Nylea's Emissary,Balustrade Spy,83,0,1,0,1,0.0,1.2,0.0,0.0,0.04,SIDEBOARDS,None
+532,Nyxborn Hydra,Balustrade Spy,83,50,1,9,60,60.2,1.2,10.8,1.4,0.12,CREATURES,None
+536,Old Thrush,Balustrade Spy,83,0,1,0,1,0.0,1.2,0.0,0.0,0.04,SIDEBOARDS,None
+551,Overgrown Battlement,Balustrade Spy,83,83,0,0,83,100.0,0.0,0.0,4.0,0.0,CREATURES,None
+569,Pilfer,Balustrade Spy,83,0,4,0,4,0.0,4.8,0.0,0.0,0.07,SIDEBOARDS,HD
+589,Quirion Ranger,Balustrade Spy,83,72,0,0,72,86.7,0.0,0.0,2.08,0.0,CREATURES,None
+621,Relic of Progenitus,Balustrade Spy,83,0,1,0,1,0.0,1.2,0.0,0.0,0.02,OTHER SPELLS,GH
+642,Rubblebelt Maverick,Balustrade Spy,83,1,0,0,1,1.2,0.0,0.0,0.01,0.0,CREATURES,None
+649,Sagu Wildling,Balustrade Spy,83,83,0,0,83,100.0,0.0,0.0,3.96,0.0,CREATURES,None
+656,Saruli Caretaker,Balustrade Spy,83,83,0,0,83,100.0,0.0,0.0,3.96,0.0,CREATURES,None
+662,Scattershot Archer,Balustrade Spy,83,0,53,1,54,0.0,63.9,1.2,0.02,1.33,CREATURES,BW
+721,Snow-Covered Forest,Balustrade Spy,83,1,0,0,1,1.2,0.0,0.0,0.04,0.0,LANDS,None
+723,Snow-Covered Mountain,Balustrade Spy,83,0,1,0,1,0.0,1.2,0.0,0.0,0.01,LANDS,None
+725,Snow-Covered Swamp,Balustrade Spy,83,1,0,0,1,1.2,0.0,0.0,0.01,0.0,LANDS,None
+774,Swamp,Balustrade Spy,83,38,0,44,82,45.8,0.0,53.0,1.01,0.53,LANDS,None
+807,Thrull Surgeon,Balustrade Spy,83,0,2,0,2,0.0,2.4,0.0,0.0,0.05,SIDEBOARDS,None
+811,Tinder Wall,Balustrade Spy,83,12,1,0,13,14.5,1.2,0.0,0.16,0.05,CREATURES,None
+828,Troll of Khazad-dûm,Balustrade Spy,83,35,0,0,35,42.2,0.0,0.0,0.51,0.0,CREATURES,None
+837,Undergrowth Leopard,Balustrade Spy,83,0,36,0,36,0.0,43.4,0.0,0.0,0.53,SIDEBOARDS,STR
+857,Vandalblast,Balustrade Spy,83,0,3,0,3,0.0,3.6,0.0,0.0,0.07,OTHER SPELLS,STR
+870,Vitu-Ghazi Inspector,Balustrade Spy,83,0,40,0,40,0.0,48.2,0.0,0.0,0.98,SIDEBOARDS,None
+873,Voracious Varmint,Balustrade Spy,83,0,5,0,5,0.0,6.0,0.0,0.0,0.07,SIDEBOARDS,STR
+874,Wall of Roots,Balustrade Spy,83,82,0,0,82,98.8,0.0,0.0,3.14,0.0,CREATURES,None
+876,Weather the Storm,Balustrade Spy,83,0,2,0,2,0.0,2.4,0.0,0.0,0.08,OTHER SPELLS,None
+884,Winding Way,Balustrade Spy,83,83,0,0,83,100.0,0.0,0.0,4.0,0.0,OTHER SPELLS,None
+888,Wooded Ridgeline,Balustrade Spy,83,0,1,0,1,0.0,1.2,0.0,0.0,0.01,LANDS,None
+895,Writhing Chrysalis,Balustrade Spy,83,0,12,0,12,0.0,14.5,0.0,0.0,0.53,CREATURES,None
+4,Abraded Bluffs,Boros Aggro,53,1,0,0,1,1.9,0.0,0.0,0.04,0.0,LANDS,None
+9,Adventurer's Inn,Boros Aggro,53,2,0,0,2,3.8,0.0,0.0,0.04,0.0,LANDS,None
+19,Ancient Den,Boros Aggro,53,49,0,0,49,92.5,0.0,0.0,2.87,0.0,LANDS,None
+25,Apostle's Blessing,Boros Aggro,53,0,1,0,1,0.0,1.9,0.0,0.0,0.04,OTHER SPELLS,None
+33,Ardent Recruit,Boros Aggro,53,1,0,0,1,1.9,0.0,0.0,0.08,0.0,CREATURES,None
+40,Asgardian Citadel,Boros Aggro,53,1,0,0,1,1.9,0.0,0.0,0.02,0.0,LANDS,None
+46,Auriok Sunchaser,Boros Aggro,53,1,0,0,1,1.9,0.0,0.0,0.04,0.0,CREATURES,None
+47,Aurora Eidolon,Boros Aggro,53,2,0,0,2,3.8,0.0,0.0,0.15,0.0,CREATURES,None
+58,Barbed Batterfist,Boros Aggro,53,12,0,0,12,22.6,0.0,0.0,0.23,0.0,OTHER SPELLS,None
+64,Battle Screech,Boros Aggro,53,2,0,0,2,3.8,0.0,0.0,0.11,0.0,OTHER SPELLS,None
+92,Bojuka Bog,Boros Aggro,53,32,0,0,32,60.4,0.0,0.0,0.6,0.0,LANDS,GH
+95,Boros Garrison,Boros Aggro,53,49,0,0,49,92.5,0.0,0.0,1.72,0.0,LANDS,None
+100,Breath Weapon,Boros Aggro,53,0,4,0,4,0.0,7.5,0.0,0.0,0.11,OTHER SPELLS,BW
+108,Campfire,Boros Aggro,53,2,4,7,13,3.8,7.5,13.2,0.19,0.26,OTHER SPELLS,None
+109,Candy Trail,Boros Aggro,53,3,0,0,3,5.7,0.0,0.0,0.23,0.0,OTHER SPELLS,None
+113,Cast into the Fire,Boros Aggro,53,0,7,0,7,0.0,13.2,0.0,0.0,0.23,OTHER SPELLS,STR
+131,Clockwork Percussionist,Boros Aggro,53,4,0,0,4,7.5,0.0,0.0,0.3,0.0,CREATURES,None
+133,Clowning Around,Boros Aggro,53,3,0,0,3,5.7,0.0,0.0,0.23,0.0,OTHER SPELLS,None
+170,Dawnbringer Cleric,Boros Aggro,53,0,2,0,2,0.0,3.8,0.0,0.0,0.08,SIDEBOARDS,STR
+179,Demand Answers,Boros Aggro,53,1,0,0,1,1.9,0.0,0.0,0.04,0.0,OTHER SPELLS,None
+183,Destroy Evil,Boros Aggro,53,0,4,0,4,0.0,7.5,0.0,0.0,0.08,SIDEBOARDS,STR
+188,Dimension X,Boros Aggro,53,1,0,0,1,1.9,0.0,0.0,0.08,0.0,LANDS,None
+194,Dispatch,Boros Aggro,53,46,0,0,46,86.8,0.0,0.0,3.47,0.0,OTHER SPELLS,STR
+210,Dual Shot,Boros Aggro,53,0,1,0,1,0.0,1.9,0.0,0.0,0.06,SIDEBOARDS,None
+212,Dust to Dust,Boros Aggro,53,0,39,0,39,0.0,73.6,0.0,0.0,2.02,SIDEBOARDS,STR
+221,Electrickery,Boros Aggro,53,0,34,0,34,0.0,64.2,0.0,0.0,1.25,OTHER SPELLS,BW
+235,Escape Tunnel,Boros Aggro,53,1,0,0,1,1.9,0.0,0.0,0.08,0.0,LANDS,None
+246,Experimental Synthesizer,Boros Aggro,53,5,0,0,5,9.4,0.0,0.0,0.38,0.0,OTHER SPELLS,None
+250,Faerie Macabre,Boros Aggro,53,0,1,0,1,0.0,1.9,0.0,0.0,0.02,CREATURES,GH
+254,Faithless Looting,Boros Aggro,53,4,0,0,4,7.5,0.0,0.0,0.21,0.0,OTHER SPELLS,None
+258,Fanged Flames,Boros Aggro,53,0,1,0,1,0.0,1.9,0.0,0.0,0.06,OTHER SPELLS,STR
+267,Fiery Cannonade,Boros Aggro,53,0,1,0,1,0.0,1.9,0.0,0.0,0.02,OTHER SPELLS,BW
+268,Fiery Temper,Boros Aggro,53,2,0,0,2,3.8,0.0,0.0,0.13,0.0,OTHER SPELLS,STR
+273,Fireblast,Boros Aggro,53,1,0,0,1,1.9,0.0,0.0,0.08,0.0,OTHER SPELLS,STR
+279,Flaring Pain,Boros Aggro,53,0,2,0,2,0.0,3.8,0.0,0.0,0.04,OTHER SPELLS,None
+281,Fling,Boros Aggro,53,0,0,1,1,0.0,0.0,1.9,0.02,0.02,OTHER SPELLS,STR
+290,Frantic Purification,Boros Aggro,53,0,1,0,1,0.0,1.9,0.0,0.0,0.02,SIDEBOARDS,None
+300,Galvanic Blast,Boros Aggro,53,48,0,0,48,90.6,0.0,0.0,3.62,0.0,OTHER SPELLS,STR
+321,Glint Hawk,Boros Aggro,53,48,0,0,48,90.6,0.0,0.0,3.62,0.0,CREATURES,None
+332,Goblin Bushwhacker,Boros Aggro,53,1,0,0,1,1.9,0.0,0.0,0.06,0.0,CREATURES,None
+339,God-Pharaoh's Faithful,Boros Aggro,53,0,1,0,1,0.0,1.9,0.0,0.0,0.02,CREATURES,None
+344,Gorilla Shaman,Boros Aggro,53,0,1,0,1,0.0,1.9,0.0,0.0,0.02,SIDEBOARDS,STR
+345,Grab the Prize,Boros Aggro,53,1,0,0,1,1.9,0.0,0.0,0.08,0.0,OTHER SPELLS,None
+348,Great Furnace,Boros Aggro,53,49,0,0,49,92.5,0.0,0.0,3.49,0.0,LANDS,None
+349,Greatsword of Tyr,Boros Aggro,53,1,0,0,1,1.9,0.0,0.0,0.02,0.0,OTHER SPELLS,None
+363,Guttersnipe,Boros Aggro,53,1,0,0,1,1.9,0.0,0.0,0.08,0.0,CREATURES,None
+364,HYDRA Assault Robot,Boros Aggro,53,3,0,0,3,5.7,0.0,0.0,0.23,0.0,CREATURES,None
+365,Hallow,Boros Aggro,53,0,2,0,2,0.0,3.8,0.0,0.0,0.06,SIDEBOARDS,None
+403,Inside Out,Boros Aggro,53,1,0,0,1,1.9,0.0,0.0,0.08,0.0,OTHER SPELLS,None
+406,Inventor's Axe,Boros Aggro,53,1,0,0,1,1.9,0.0,0.0,0.08,0.0,OTHER SPELLS,None
+414,Jolted Awake,Boros Aggro,53,33,0,0,33,62.3,0.0,0.0,0.68,0.0,OTHER SPELLS,None
+415,Journey to Nowhere,Boros Aggro,53,0,2,0,2,0.0,3.8,0.0,0.0,0.06,OTHER SPELLS,STR
+418,Kabira Crossroads,Boros Aggro,53,37,0,0,37,69.8,0.0,0.0,0.83,0.0,LANDS,None
+423,Kessig Flamebreather,Boros Aggro,53,1,0,0,1,1.9,0.0,0.0,0.08,0.0,CREATURES,None
+427,Kor Skyfisher,Boros Aggro,53,46,0,0,46,86.8,0.0,0.0,3.47,0.0,CREATURES,None
+428,Krark-Clan Shaman,Boros Aggro,53,0,4,0,4,0.0,7.5,0.0,0.0,0.15,CREATURES,BW
+437,Lava Dart,Boros Aggro,53,1,0,0,1,1.9,0.0,0.0,0.08,0.0,OTHER SPELLS,STR
+440,Lembas,Boros Aggro,53,33,0,0,33,62.3,0.0,0.0,1.13,0.0,OTHER SPELLS,None
+441,"Leonardo, Big Brother",Boros Aggro,53,1,0,0,1,1.9,0.0,0.0,0.04,0.0,CREATURES,None
+442,Leonin Elder,Boros Aggro,53,0,3,0,3,0.0,5.7,0.0,0.0,0.23,SIDEBOARDS,None
+444,Lightning Axe,Boros Aggro,53,1,0,0,1,1.9,0.0,0.0,0.06,0.0,OTHER SPELLS,STR
+445,Lightning Bolt,Boros Aggro,53,51,0,0,51,96.2,0.0,0.0,2.75,0.0,OTHER SPELLS,STR
+450,Loran's Escape,Boros Aggro,53,1,0,0,1,1.9,0.0,0.0,0.02,0.0,OTHER SPELLS,None
+454,Lunarch Veteran,Boros Aggro,53,2,1,0,3,3.8,1.9,0.0,0.11,0.04,CREATURES,None
+462,Makeshift Munitions,Boros Aggro,53,41,3,0,44,77.4,5.7,0.0,0.77,0.09,OTHER SPELLS,STR
+468,Mardu Devotee,Boros Aggro,53,1,0,0,1,1.9,0.0,0.0,0.06,0.0,CREATURES,None
+472,Masked Meower,Boros Aggro,53,1,0,0,1,1.9,0.0,0.0,0.08,0.0,CREATURES,None
+474,Mechanized Ninja Cavalry,Boros Aggro,53,2,0,0,2,3.8,0.0,0.0,0.15,0.0,CREATURES,None
+476,Melded Moxite,Boros Aggro,53,47,0,0,47,88.7,0.0,0.0,3.36,0.0,OTHER SPELLS,None
+501,Mountain,Boros Aggro,53,52,1,0,53,98.1,1.9,0.0,2.62,0.02,LANDS,None
+519,Navigator's Compass,Boros Aggro,53,0,2,1,3,0.0,3.8,1.9,0.04,0.09,OTHER SPELLS,None
+528,Novice Inspector,Boros Aggro,53,3,0,0,3,5.7,0.0,0.0,0.19,0.0,CREATURES,None
+533,Obsidian Acolyte,Boros Aggro,53,0,1,0,1,0.0,1.9,0.0,0.0,0.04,SIDEBOARDS,None
+554,Palace Sentinels,Boros Aggro,53,0,2,0,2,0.0,3.8,0.0,0.0,0.04,SIDEBOARDS,None
+557,Patient Instructor,Boros Aggro,53,1,0,0,1,1.9,0.0,0.0,0.06,0.0,CREATURES,None
+563,Perilous Landscape,Boros Aggro,53,1,0,0,1,1.9,0.0,0.0,0.04,0.0,LANDS,None
+574,Plains,Boros Aggro,53,51,0,0,51,96.2,0.0,0.0,1.74,0.0,LANDS,None
+582,Prismatic Strands,Boros Aggro,53,9,4,28,41,17.0,7.5,52.8,1.32,1.13,OTHER SPELLS,None
+586,Pursue the Past,Boros Aggro,53,47,0,0,47,88.7,0.0,0.0,3.3,0.0,OTHER SPELLS,None
+588,Pyroblast,Boros Aggro,53,0,40,0,40,0.0,75.5,0.0,0.0,2.21,SIDEBOARDS,A
+590,Radiant Fountain,Boros Aggro,53,2,0,0,2,3.8,0.0,0.0,0.06,0.0,LANDS,None
+592,Raffine's Informant,Boros Aggro,53,2,0,0,2,3.8,0.0,0.0,0.15,0.0,CREATURES,None
+593,Ragged Short Spear,Boros Aggro,53,44,0,0,44,83.0,0.0,0.0,2.57,0.0,OTHER SPELLS,None
+597,Rally the Peasants,Boros Aggro,53,6,0,0,6,11.3,0.0,0.0,0.21,0.0,OTHER SPELLS,None
+613,Reckless Fireweaver,Boros Aggro,53,3,0,0,3,5.7,0.0,0.0,0.23,0.0,CREATURES,None
+618,Red Elemental Blast,Boros Aggro,53,0,45,0,45,0.0,84.9,0.0,0.0,2.62,SIDEBOARDS,A
+621,Relic of Progenitus,Boros Aggro,53,0,11,0,11,0.0,20.8,0.0,0.0,0.45,OTHER SPELLS,GH
+628,Return to Dust,Boros Aggro,53,0,6,0,6,0.0,11.3,0.0,0.0,0.25,OTHER SPELLS,STR
+630,Revoke Existence,Boros Aggro,53,0,1,0,1,0.0,1.9,0.0,0.0,0.04,OTHER SPELLS,STR
+637,Rites of Initiation,Boros Aggro,53,1,0,0,1,1.9,0.0,0.0,0.04,0.0,OTHER SPELLS,None
+644,Rustvale Bridge,Boros Aggro,53,48,0,0,48,90.6,0.0,0.0,2.96,0.0,LANDS,None
+654,Sandstorm Eidolon,Boros Aggro,53,2,0,0,2,3.8,0.0,0.0,0.06,0.0,CREATURES,None
+676,Seeker of the Way,Boros Aggro,53,0,1,0,1,0.0,1.9,0.0,0.0,0.02,SIDEBOARDS,None
+688,Shattered Acolyte,Boros Aggro,53,1,0,0,1,1.9,0.0,0.0,0.02,0.0,CREATURES,None
+689,Shattered Landscape,Boros Aggro,53,2,0,0,2,3.8,0.0,0.0,0.06,0.0,LANDS,None
+693,Shenanigans,Boros Aggro,53,0,1,0,1,0.0,1.9,0.0,0.0,0.04,OTHER SPELLS,STR
+714,Smash to Dust,Boros Aggro,53,0,4,0,4,0.0,7.5,0.0,0.0,0.15,SIDEBOARDS,BW
+715,Smash to Smithereens,Boros Aggro,53,0,2,0,2,0.0,3.8,0.0,0.0,0.11,SIDEBOARDS,STR
+720,Sneaky Snacker,Boros Aggro,53,47,0,0,47,88.7,0.0,0.0,3.55,0.0,CREATURES,None
+729,Soul-Guide Lantern,Boros Aggro,53,5,19,7,31,9.4,35.8,13.2,0.28,0.94,OTHER SPELLS,GH
+735,"Spider-Man, Web-Slinger",Boros Aggro,53,1,0,0,1,1.9,0.0,0.0,0.04,0.0,CREATURES,None
+740,Spirit Mascot,Boros Aggro,53,2,0,0,2,3.8,0.0,0.0,0.15,0.0,CREATURES,None
+744,Springleaf Drum,Boros Aggro,53,1,0,0,1,1.9,0.0,0.0,0.04,0.0,OTHER SPELLS,None
+748,Standard Bearer,Boros Aggro,53,0,2,0,2,0.0,3.8,0.0,0.0,0.08,SIDEBOARDS,None
+771,Suplex,Boros Aggro,53,0,1,0,1,0.0,1.9,0.0,0.0,0.04,OTHER SPELLS,STR
+785,Tectonic Hazard,Boros Aggro,53,0,2,0,2,0.0,3.8,0.0,0.0,0.08,OTHER SPELLS,BW
+786,Teetering Peaks,Boros Aggro,53,1,0,0,1,1.9,0.0,0.0,0.04,0.0,LANDS,None
+802,Thraben Charm,Boros Aggro,53,16,18,11,45,30.2,34.0,20.8,0.62,1.11,OTHER SPELLS,STR
+803,Thraben Inspector,Boros Aggro,53,9,0,0,9,17.0,0.0,0.0,0.55,0.0,CREATURES,None
+805,Thrilling Discovery,Boros Aggro,53,2,0,0,2,3.8,0.0,0.0,0.15,0.0,OTHER SPELLS,None
+812,Tireless Tribe,Boros Aggro,53,1,0,0,1,1.9,0.0,0.0,0.08,0.0,CREATURES,None
+817,Tormod's Crypt,Boros Aggro,53,0,1,0,1,0.0,1.9,0.0,0.0,0.04,SIDEBOARDS,GH
+857,Vandalblast,Boros Aggro,53,0,17,0,17,0.0,32.1,0.0,0.0,0.53,OTHER SPELLS,STR
+867,Vision of Love,Boros Aggro,53,1,0,0,1,1.9,0.0,0.0,0.06,0.0,OTHER SPELLS,None
+872,Voldaren Epicure,Boros Aggro,53,1,0,0,1,1.9,0.0,0.0,0.08,0.0,CREATURES,None
+878,Well-Worn Spatula,Boros Aggro,53,0,0,1,1,0.0,0.0,1.9,0.02,0.04,OTHER SPELLS,None
+883,Wind-Scarred Crag,Boros Aggro,53,44,0,0,44,83.0,0.0,0.0,2.49,0.0,LANDS,None
+63,Basking Rootwalla,Burn,93,1,0,0,1,1.1,0.0,0.0,0.03,0.0,CREATURES,None
+100,Breath Weapon,Burn,93,0,2,0,2,0.0,2.2,0.0,0.0,0.03,OTHER SPELLS,BW
+108,Campfire,Burn,93,0,10,0,10,0.0,10.8,0.0,0.0,0.18,OTHER SPELLS,None
+113,Cast into the Fire,Burn,93,0,55,0,55,0.0,59.1,0.0,0.0,1.42,OTHER SPELLS,STR
+115,Chain Lightning,Burn,93,3,0,0,3,3.2,0.0,0.0,0.09,0.0,OTHER SPELLS,STR
+128,Cleansing Wildfire,Burn,93,0,5,0,5,0.0,5.4,0.0,0.0,0.14,OTHER SPELLS,STR
+131,Clockwork Percussionist,Burn,93,2,0,0,2,2.2,0.0,0.0,0.06,0.0,CREATURES,None
+151,Crimson Fleet Commodore,Burn,93,0,5,0,5,0.0,5.4,0.0,0.0,0.08,CREATURES,None
+179,Demand Answers,Burn,93,1,0,0,1,1.1,0.0,0.0,0.04,0.0,OTHER SPELLS,None
+221,Electrickery,Burn,93,0,10,0,10,0.0,10.8,0.0,0.0,0.27,OTHER SPELLS,BW
+229,End the Festivities,Burn,93,0,35,0,35,0.0,37.6,0.0,0.0,0.68,OTHER SPELLS,BW
+250,Faerie Macabre,Burn,93,0,3,0,3,0.0,3.2,0.0,0.0,0.06,CREATURES,GH
+254,Faithless Looting,Burn,93,91,0,0,91,97.8,0.0,0.0,3.12,0.0,OTHER SPELLS,None
+268,Fiery Temper,Burn,93,92,0,0,92,98.9,0.0,0.0,3.95,0.0,OTHER SPELLS,STR
+273,Fireblast,Burn,93,89,0,3,92,95.7,0.0,3.2,3.35,0.03,OTHER SPELLS,STR
+274,Firebrand Archer,Burn,93,1,0,0,1,1.1,0.0,0.0,0.04,0.0,CREATURES,None
+277,Flame Jab,Burn,93,1,0,0,1,1.1,0.0,0.0,0.01,0.0,OTHER SPELLS,STR
+278,Flame Rift,Burn,93,1,0,0,1,1.1,0.0,0.0,0.04,0.0,OTHER SPELLS,None
+279,Flaring Pain,Burn,93,0,6,0,6,0.0,6.5,0.0,0.0,0.08,OTHER SPELLS,None
+308,Ghitu Lavarunner,Burn,93,1,0,0,1,1.1,0.0,0.0,0.04,0.0,CREATURES,None
+344,Gorilla Shaman,Burn,93,0,12,0,12,0.0,12.9,0.0,0.0,0.18,SIDEBOARDS,STR
+345,Grab the Prize,Burn,93,92,0,0,92,98.9,0.0,0.0,3.92,0.0,OTHER SPELLS,None
+363,Guttersnipe,Burn,93,92,0,0,92,98.9,0.0,0.0,3.51,0.0,CREATURES,None
+379,Highway Robbery,Burn,93,91,0,0,91,97.8,0.0,0.0,3.87,0.0,OTHER SPELLS,None
+423,Kessig Flamebreather,Burn,93,76,0,0,76,81.7,0.0,0.0,2.76,0.0,CREATURES,None
+437,Lava Dart,Burn,93,92,0,0,92,98.9,0.0,0.0,3.94,0.0,OTHER SPELLS,STR
+438,Lava Spike,Burn,93,1,0,0,1,1.1,0.0,0.0,0.04,0.0,OTHER SPELLS,None
+445,Lightning Bolt,Burn,93,93,0,0,93,100.0,0.0,0.0,4.0,0.0,OTHER SPELLS,STR
+472,Masked Meower,Burn,93,0,1,0,1,0.0,1.1,0.0,0.0,0.02,CREATURES,None
+476,Melded Moxite,Burn,93,32,0,0,32,34.4,0.0,0.0,1.02,0.0,OTHER SPELLS,None
+501,Mountain,Burn,93,93,0,0,93,100.0,0.0,0.0,18.63,0.0,LANDS,None
+524,Nihil Spellbomb,Burn,93,0,2,0,2,0.0,2.2,0.0,0.0,0.04,OTHER SPELLS,GH
+587,Pyrite Spellbomb,Burn,93,0,1,0,1,0.0,1.1,0.0,0.0,0.01,SIDEBOARDS,None
+588,Pyroblast,Burn,93,0,88,0,88,0.0,94.6,0.0,0.0,3.54,SIDEBOARDS,A
+605,Raze,Burn,93,0,1,0,1,0.0,1.1,0.0,0.0,0.02,SIDEBOARDS,STR
+618,Red Elemental Blast,Burn,93,0,66,0,66,0.0,71.0,0.0,0.0,1.65,SIDEBOARDS,A
+621,Relic of Progenitus,Burn,93,0,74,0,74,0.0,79.6,0.0,0.0,2.19,OTHER SPELLS,GH
+632,Rift Bolt,Burn,93,1,0,0,1,1.1,0.0,0.0,0.04,0.0,OTHER SPELLS,STR
+658,Sazacap's Brew,Burn,93,6,0,0,6,6.5,0.0,0.0,0.11,0.0,OTHER SPELLS,None
+673,Searing Blaze,Burn,93,0,49,2,51,0.0,52.7,2.2,0.05,1.23,OTHER SPELLS,STR
+687,Shard Volley,Burn,93,1,0,0,1,1.1,0.0,0.0,0.02,0.0,OTHER SPELLS,None
+700,Siege Smash,Burn,93,0,2,0,2,0.0,2.2,0.0,0.0,0.05,SIDEBOARDS,STR
+707,Skewer the Critics,Burn,93,1,0,0,1,1.1,0.0,0.0,0.04,0.0,OTHER SPELLS,STR
+715,Smash to Smithereens,Burn,93,0,79,0,79,0.0,84.9,0.0,0.0,2.42,SIDEBOARDS,STR
+720,Sneaky Snacker,Burn,93,92,0,0,92,98.9,0.0,0.0,3.96,0.0,CREATURES,None
+729,Soul-Guide Lantern,Burn,93,0,11,0,11,0.0,11.8,0.0,0.0,0.28,OTHER SPELLS,GH
+771,Suplex,Burn,93,0,3,0,3,0.0,3.2,0.0,0.0,0.05,OTHER SPELLS,STR
+785,Tectonic Hazard,Burn,93,0,5,0,5,0.0,5.4,0.0,0.0,0.12,OTHER SPELLS,BW
+792,Thermo-Alchemist,Burn,93,1,0,0,1,1.1,0.0,0.0,0.03,0.0,CREATURES,None
+817,Tormod's Crypt,Burn,93,0,6,0,6,0.0,6.5,0.0,0.0,0.14,SIDEBOARDS,GH
+832,Twinned Vision,Burn,93,1,0,0,1,1.1,0.0,0.0,0.01,0.0,OTHER SPELLS,None
+857,Vandalblast,Burn,93,0,5,0,5,0.0,5.4,0.0,0.0,0.09,OTHER SPELLS,STR
+867,Vision of Love,Burn,93,6,0,0,6,6.5,0.0,0.0,0.14,0.0,OTHER SPELLS,None
+872,Voldaren Epicure,Burn,93,75,0,0,75,80.6,0.0,0.0,3.19,0.0,CREATURES,None
+1,Abandon Attachments,Dimir Control,118,6,0,0,6,5.1,0.0,0.0,0.16,0.0,OTHER SPELLS,None
+2,Abjure,Dimir Control,118,1,0,0,1,0.8,0.0,0.0,0.02,0.0,OTHER SPELLS,A
+11,Agony Warp,Dimir Control,118,5,2,0,7,4.2,1.7,0.0,0.04,0.03,OTHER SPELLS,STR
+16,An Offer You Can't Refuse,Dimir Control,118,2,0,0,2,1.7,0.0,0.0,0.03,0.0,OTHER SPELLS,A
+24,Annul,Dimir Control,118,0,105,0,105,0.0,89.0,0.0,0.0,3.19,SIDEBOARDS,A
+37,Arms of Hadar,Dimir Control,118,0,58,44,102,0.0,49.2,37.3,0.37,1.19,OTHER SPELLS,BW
+41,Ash Barrens,Dimir Control,118,9,0,0,9,7.6,0.0,0.0,0.13,0.0,LANDS,None
+44,Augur of Bolas,Dimir Control,118,55,2,1,58,46.6,1.7,0.8,1.17,0.04,CREATURES,None
+54,Baleful Strix,Dimir Control,118,112,0,0,112,94.9,0.0,0.0,3.77,0.0,CREATURES,None
+71,Bender's Waterskin,Dimir Control,118,1,0,0,1,0.8,0.0,0.0,0.02,0.0,OTHER SPELLS,None
+80,Black Mage's Rod,Dimir Control,118,1,0,0,1,0.8,0.0,0.0,0.02,0.0,OTHER SPELLS,None
+84,Blood Fountain,Dimir Control,118,2,0,0,2,1.7,0.0,0.0,0.03,0.0,OTHER SPELLS,None
+89,Blue Elemental Blast,Dimir Control,118,0,93,0,93,0.0,78.8,0.0,0.0,2.01,SIDEBOARDS,A
+92,Bojuka Bog,Dimir Control,118,109,0,0,109,92.4,0.0,0.0,1.28,0.0,LANDS,GH
+93,Bonder's Ornament,Dimir Control,118,2,0,0,2,1.7,0.0,0.0,0.03,0.0,OTHER SPELLS,None
+98,Brainstorm,Dimir Control,118,72,0,0,72,61.0,0.0,0.0,1.77,0.0,OTHER SPELLS,None
+100,Breath Weapon,Dimir Control,118,1,8,1,10,0.8,6.8,0.8,0.03,0.26,OTHER SPELLS,BW
+108,Campfire,Dimir Control,118,32,45,19,96,27.1,38.1,16.1,0.86,0.62,OTHER SPELLS,None
+112,Cast Down,Dimir Control,118,117,0,0,117,99.2,0.0,0.0,2.53,0.0,OTHER SPELLS,STR
+116,Chainer's Edict,Dimir Control,118,2,1,0,3,1.7,0.8,0.0,0.02,0.01,OTHER SPELLS,STR
+128,Cleansing Wildfire,Dimir Control,118,0,1,0,1,0.0,0.8,0.0,0.0,0.03,OTHER SPELLS,STR
+136,Cogwork Wrestler,Dimir Control,118,2,0,0,2,1.7,0.0,0.0,0.03,0.0,CREATURES,None
+141,Contaminated Aquifer,Dimir Control,118,107,0,0,107,90.7,0.0,0.0,3.3,0.0,LANDS,None
+142,Contaminated Bond,Dimir Control,118,1,0,0,1,0.8,0.0,0.0,0.03,0.0,OTHER SPELLS,None
+144,Contaminated Landscape,Dimir Control,118,6,0,0,6,5.1,0.0,0.0,0.07,0.0,LANDS,None
+146,Counterspell,Dimir Control,118,118,0,0,118,100.0,0.0,0.0,3.98,0.0,OTHER SPELLS,A
+155,Cryogen Relic,Dimir Control,118,1,0,0,1,0.8,0.0,0.0,0.03,0.0,OTHER SPELLS,None
+157,Crypt Incursion,Dimir Control,118,2,3,2,7,1.7,2.5,1.7,0.03,0.04,OTHER SPELLS,GH
+163,Cut Down,Dimir Control,118,60,0,5,65,50.8,0.0,4.2,1.09,0.05,OTHER SPELLS,STR
+166,Darksteel Citadel,Dimir Control,118,1,0,0,1,0.8,0.0,0.0,0.02,0.0,LANDS,None
+172,Deduce,Dimir Control,118,2,0,0,2,1.7,0.0,0.0,0.05,0.0,OTHER SPELLS,None
+174,Deep Analysis,Dimir Control,118,4,0,0,4,3.4,0.0,0.0,0.04,0.0,OTHER SPELLS,None
+178,Delver of Secrets,Dimir Control,118,1,0,0,1,0.8,0.0,0.0,0.03,0.0,CREATURES,None
+181,Desert,Dimir Control,118,1,0,0,1,0.8,0.0,0.0,0.03,0.0,LANDS,None
+184,Devious Cover-Up,Dimir Control,118,1,0,0,1,0.8,0.0,0.0,0.02,0.0,OTHER SPELLS,A
+189,Dimir Aqueduct,Dimir Control,118,73,0,0,73,61.9,0.0,0.0,0.64,0.0,LANDS,None
+193,Dismal Backwater,Dimir Control,118,1,0,0,1,0.8,0.0,0.0,0.03,0.0,LANDS,None
+195,Dispel,Dimir Control,118,60,24,4,88,50.8,20.3,3.4,0.88,0.3,OTHER SPELLS,A
+208,Drown in Sorrow,Dimir Control,118,0,10,1,11,0.0,8.5,0.8,0.01,0.15,OTHER SPELLS,BW
+211,Duress,Dimir Control,118,8,2,1,11,6.8,1.7,0.8,0.13,0.04,OTHER SPELLS,HD
+232,Envelop,Dimir Control,118,1,20,0,21,0.8,16.9,0.0,0.01,0.25,OTHER SPELLS,A
+242,Eviscerator's Insight,Dimir Control,118,1,0,0,1,0.8,0.0,0.0,0.03,0.0,OTHER SPELLS,None
+247,Extract a Confession,Dimir Control,118,74,8,24,106,62.7,6.8,20.3,0.85,0.33,OTHER SPELLS,STR
+249,Faerie Duelist,Dimir Control,118,1,0,0,1,0.8,0.0,0.0,0.01,0.0,CREATURES,None
+250,Faerie Macabre,Dimir Control,118,0,4,0,4,0.0,3.4,0.0,0.0,0.07,CREATURES,GH
+252,Faerie Seer,Dimir Control,118,61,0,0,61,51.7,0.0,0.0,1.62,0.0,CREATURES,None
+284,Force Spike,Dimir Control,118,1,0,0,1,0.8,0.0,0.0,0.01,0.0,OTHER SPELLS,A
+285,Foreboding Landscape,Dimir Control,118,9,0,0,9,7.6,0.0,0.0,0.11,0.0,LANDS,None
+305,Geothermal Bog,Dimir Control,118,9,0,0,9,7.6,0.0,0.0,0.13,0.0,LANDS,None
+309,Ghostly Flicker,Dimir Control,118,1,0,0,1,0.8,0.0,0.0,0.03,0.0,OTHER SPELLS,None
+310,Giant's Boulder,Dimir Control,118,2,0,0,2,1.7,0.0,0.0,0.03,0.0,OTHER SPELLS,STR
+361,Gurmag Angler,Dimir Control,118,14,0,1,15,11.9,0.0,0.8,0.23,0.01,CREATURES,None
+367,Hard Evidence,Dimir Control,118,1,0,0,1,0.8,0.0,0.0,0.02,0.0,OTHER SPELLS,None
+390,Hydroblast,Dimir Control,118,0,108,0,108,0.0,91.5,0.0,0.0,3.0,SIDEBOARDS,A
+393,Ice Tunnel,Dimir Control,118,32,0,0,32,27.1,0.0,0.0,0.61,0.0,LANDS,None
+407,Island,Dimir Control,118,114,0,0,114,96.6,0.0,0.0,9.06,0.0,LANDS,None
+409,Jace's Erasure,Dimir Control,118,1,0,0,1,0.8,0.0,0.0,0.01,0.0,OTHER SPELLS,None
+422,Kenku Artificer,Dimir Control,118,1,0,0,1,0.8,0.0,0.0,0.03,0.0,CREATURES,None
+451,Lose Focus,Dimir Control,118,36,0,0,36,30.5,0.0,0.0,0.37,0.0,OTHER SPELLS,A
+455,Lórien Revealed,Dimir Control,118,117,0,0,117,99.2,0.0,0.0,3.94,0.0,OTHER SPELLS,None
+479,Mental Note,Dimir Control,118,6,0,0,6,5.1,0.0,0.0,0.19,0.0,OTHER SPELLS,None
+484,Mind Extraction,Dimir Control,118,0,2,0,2,0.0,1.7,0.0,0.0,0.02,SIDEBOARDS,HD
+486,Mistvault Bridge,Dimir Control,118,4,0,0,4,3.4,0.0,0.0,0.14,0.0,LANDS,None
+492,Molten Tributary,Dimir Control,118,15,0,0,15,12.7,0.0,0.0,0.19,0.0,LANDS,None
+497,Moon-Circuit Hacker,Dimir Control,118,18,0,0,18,15.3,0.0,0.0,0.28,0.0,CREATURES,None
+499,Mortuary Mire,Dimir Control,118,1,0,0,1,0.8,0.0,0.0,0.01,0.0,LANDS,None
+501,Mountain,Dimir Control,118,0,2,0,2,0.0,1.7,0.0,0.0,0.02,LANDS,None
+503,Mukotai Ambusher,Dimir Control,118,40,4,4,48,33.9,3.4,3.4,0.38,0.07,CREATURES,None
+506,Murmuring Mystic,Dimir Control,118,56,9,3,68,47.5,7.6,2.5,1.25,0.1,CREATURES,None
+514,Mystical Teachings,Dimir Control,118,1,0,0,1,0.8,0.0,0.0,0.01,0.0,OTHER SPELLS,None
+520,Negate,Dimir Control,118,1,0,0,1,0.8,0.0,0.0,0.01,0.0,OTHER SPELLS,A
+524,Nihil Spellbomb,Dimir Control,118,13,28,21,62,11.0,23.7,17.8,0.36,0.69,OTHER SPELLS,GH
+525,Ninja of the Deep Hours,Dimir Control,118,59,0,0,59,50.0,0.0,0.0,1.1,0.0,CREATURES,None
+535,Okiba-Gang Shinobi,Dimir Control,118,2,43,0,45,1.7,36.4,0.0,0.02,0.36,CREATURES,HD
+575,Plunder the Trollshaws,Dimir Control,118,98,0,0,98,83.1,0.0,0.0,2.28,0.0,OTHER SPELLS,None
+577,Ponder,Dimir Control,118,5,0,0,5,4.2,0.0,0.0,0.11,0.0,OTHER SPELLS,None
+578,Preordain,Dimir Control,118,52,0,0,52,44.1,0.0,0.0,1.55,0.0,OTHER SPELLS,None
+583,Prohibit,Dimir Control,118,3,0,0,3,2.5,0.0,0.0,0.04,0.0,OTHER SPELLS,A
+588,Pyroblast,Dimir Control,118,0,3,0,3,0.0,2.5,0.0,0.0,0.07,SIDEBOARDS,A
+620,Refurbished Familiar,Dimir Control,118,4,0,0,4,3.4,0.0,0.0,0.14,0.0,CREATURES,HD
+621,Relic of Progenitus,Dimir Control,118,0,61,0,61,0.0,51.7,0.0,0.0,0.96,OTHER SPELLS,GH
+674,Seat of the Synod,Dimir Control,118,4,0,0,4,3.4,0.0,0.0,0.14,0.0,LANDS,None
+677,Seething Landscape,Dimir Control,118,47,0,0,47,39.8,0.0,0.0,0.47,0.0,LANDS,None
+684,Sewer-veillance Cam,Dimir Control,118,3,0,0,3,2.5,0.0,0.0,0.03,0.0,OTHER SPELLS,None
+706,Sinister Hideout,Dimir Control,118,1,0,0,1,0.8,0.0,0.0,0.01,0.0,LANDS,None
+708,Skred,Dimir Control,118,2,0,0,2,1.7,0.0,0.0,0.07,0.0,OTHER SPELLS,STR
+720,Sneaky Snacker,Dimir Control,118,6,0,0,6,5.1,0.0,0.0,0.2,0.0,CREATURES,None
+722,Snow-Covered Island,Dimir Control,118,4,0,0,4,3.4,0.0,0.0,0.3,0.0,LANDS,None
+723,Snow-Covered Mountain,Dimir Control,118,2,0,0,2,1.7,0.0,0.0,0.02,0.0,LANDS,None
+725,Snow-Covered Swamp,Dimir Control,118,4,0,0,4,3.4,0.0,0.0,0.03,0.0,LANDS,None
+726,Snuff Out,Dimir Control,118,113,0,2,115,95.8,0.0,1.7,3.74,0.02,OTHER SPELLS,STR
+729,Soul-Guide Lantern,Dimir Control,118,0,2,0,2,0.0,1.7,0.0,0.0,0.04,OTHER SPELLS,GH
+731,Spell Pierce,Dimir Control,118,42,0,0,42,35.6,0.0,0.0,0.66,0.0,OTHER SPELLS,A
+732,Spellstutter Sprite,Dimir Control,118,61,0,0,61,51.7,0.0,0.0,1.82,0.0,CREATURES,A
+751,Steel Sabotage,Dimir Control,118,0,20,0,20,0.0,16.9,0.0,0.0,0.26,SIDEBOARDS,A
+759,Stormbound Geist,Dimir Control,118,0,1,0,1,0.0,0.8,0.0,0.0,0.01,SIDEBOARDS,None
+761,Stream of Thought,Dimir Control,118,1,3,0,4,0.8,2.5,0.0,0.01,0.03,OTHER SPELLS,None
+764,Suffocating Fumes,Dimir Control,118,55,1,1,57,46.6,0.8,0.8,0.51,0.02,OTHER SPELLS,BW
+766,Sulfurous Mire,Dimir Control,118,1,0,0,1,0.8,0.0,0.0,0.01,0.0,LANDS,None
+771,Suplex,Dimir Control,118,1,0,0,1,0.8,0.0,0.0,0.01,0.0,OTHER SPELLS,STR
+774,Swamp,Dimir Control,118,103,0,0,103,87.3,0.0,0.0,1.02,0.0,LANDS,None
+777,Swirling Sandstorm,Dimir Control,118,0,1,0,1,0.0,0.8,0.0,0.0,0.01,SIDEBOARDS,BW
+794,Thorn of the Black Rose,Dimir Control,118,108,0,1,109,91.5,0.0,0.8,1.93,0.01,CREATURES,None
+798,Thought Collapse,Dimir Control,118,1,0,0,1,0.8,0.0,0.0,0.03,0.0,OTHER SPELLS,None
+799,Thought Scour,Dimir Control,118,5,0,0,5,4.2,0.0,0.0,0.17,0.0,OTHER SPELLS,None
+801,Thoughtcast,Dimir Control,118,2,0,0,2,1.7,0.0,0.0,0.07,0.0,OTHER SPELLS,None
+806,Thriving Isle,Dimir Control,118,1,0,0,1,0.8,0.0,0.0,0.01,0.0,LANDS,None
+813,Tithing Blade,Dimir Control,118,1,0,0,1,0.8,0.0,0.0,0.02,0.0,OTHER SPELLS,STR
+814,Tolarian Terror,Dimir Control,118,6,0,0,6,5.1,0.0,0.0,0.2,0.0,CREATURES,None
+828,Troll of Khazad-dûm,Dimir Control,118,14,0,0,14,11.9,0.0,0.0,0.33,0.0,CREATURES,None
+832,Twinned Vision,Dimir Control,118,3,0,0,3,2.5,0.0,0.0,0.05,0.0,OTHER SPELLS,None
+841,Unexpected Fangs,Dimir Control,118,1,2,5,8,0.8,1.7,4.2,0.05,0.06,OTHER SPELLS,None
+842,Unfathomable Truths,Dimir Control,118,1,0,0,1,0.8,0.0,0.0,0.03,0.0,OTHER SPELLS,None
+857,Vandalblast,Dimir Control,118,0,28,0,28,0.0,23.7,0.0,0.0,0.63,OTHER SPELLS,STR
+860,Vault of Whispers,Dimir Control,118,4,0,0,4,3.4,0.0,0.0,0.14,0.0,LANDS,None
+866,Viridian Longbow,Dimir Control,118,1,2,0,3,0.8,1.7,0.0,0.01,0.02,OTHER SPELLS,STR
+871,Volatile Fjord,Dimir Control,118,11,1,0,12,9.3,0.8,0.0,0.11,0.01,LANDS,None
+28,Arbor Elf,Elves,30,1,0,0,1,3.3,0.0,0.0,0.13,0.0,CREATURES,None
+49,Avenging Hunter,Elves,30,29,0,1,30,96.7,0.0,3.3,3.67,0.07,CREATURES,None
+77,Birchlore Rangers,Elves,30,1,0,0,1,3.3,0.0,0.0,0.13,0.0,CREATURES,None
+177,Deglamer,Elves,30,0,2,0,2,0.0,6.7,0.0,0.0,0.1,SIDEBOARDS,STR
+185,Devoted Druid,Elves,30,5,0,0,5,16.7,0.0,0.0,0.23,0.0,CREATURES,None
+225,Elvish Mystic,Elves,30,29,0,0,29,96.7,0.0,0.0,2.83,0.0,CREATURES,None
+231,Entourage of Trest,Elves,30,0,2,0,2,0.0,6.7,0.0,0.0,0.1,SIDEBOARDS,None
+237,Essence Warden,Elves,30,0,1,0,1,0.0,3.3,0.0,0.0,0.03,SIDEBOARDS,None
+250,Faerie Macabre,Elves,30,0,28,1,29,0.0,93.3,3.3,0.03,2.8,CREATURES,GH
+287,Forest,Elves,30,29,0,0,29,96.7,0.0,0.0,10.87,0.0,LANDS,None
+298,Fyndhorn Elves,Elves,30,30,0,0,30,100.0,0.0,0.0,2.67,0.0,CREATURES,None
+304,Generous Ent,Elves,30,30,0,0,30,100.0,0.0,0.0,4.0,0.0,CREATURES,None
+312,Gigantosaurus,Elves,30,5,0,0,5,16.7,0.0,0.0,0.17,0.0,CREATURES,None
+313,Gingerbread Cabin,Elves,30,30,0,0,30,100.0,0.0,0.0,1.0,0.0,LANDS,None
+318,Gleeful Sabotage,Elves,30,0,3,0,3,0.0,10.0,0.0,0.0,0.23,SIDEBOARDS,STR
+344,Gorilla Shaman,Elves,30,0,1,0,1,0.0,3.3,0.0,0.0,0.07,SIDEBOARDS,STR
+372,Healer of the Glade,Elves,30,0,2,0,2,0.0,6.7,0.0,0.0,0.17,SIDEBOARDS,None
+375,Heritage Reclamation,Elves,30,1,0,0,1,3.3,0.0,0.0,0.07,0.0,OTHER SPELLS,STR
+378,Highland Forest,Elves,30,0,1,0,1,0.0,3.3,0.0,0.0,0.03,LANDS,None
+390,Hydroblast,Elves,30,0,1,0,1,0.0,3.3,0.0,0.0,0.13,SIDEBOARDS,A
+432,Land Grant,Elves,30,13,0,0,13,43.3,0.0,0.0,0.87,0.0,OTHER SPELLS,None
+439,Lead the Stampede,Elves,30,30,0,0,30,100.0,0.0,0.0,4.0,0.0,OTHER SPELLS,None
+446,Lignify,Elves,30,0,4,0,4,0.0,13.3,0.0,0.0,0.27,SIDEBOARDS,STR
+448,Llanowar Elves,Elves,30,29,0,0,29,96.7,0.0,0.0,3.17,0.0,CREATURES,None
+473,Masked Vandal,Elves,30,29,0,1,30,96.7,0.0,3.3,3.93,0.07,CREATURES,STR
+496,Monstrous Emergence,Elves,30,0,29,0,29,0.0,96.7,0.0,0.0,3.43,SIDEBOARDS,STR
+508,Mwonvuli Acid-Moss,Elves,30,0,1,0,1,0.0,3.3,0.0,0.0,0.13,OTHER SPELLS,STR
+520,Negate,Elves,30,0,1,0,1,0.0,3.3,0.0,0.0,0.07,OTHER SPELLS,A
+522,Nettle Sentinel,Elves,30,1,0,0,1,3.3,0.0,0.0,0.1,0.0,CREATURES,None
+530,Nylea's Disciple,Elves,30,0,1,0,1,0.0,3.3,0.0,0.0,0.07,SIDEBOARDS,None
+532,Nyxborn Hydra,Elves,30,30,0,0,30,100.0,0.0,0.0,4.0,0.0,CREATURES,None
+579,Priest of Titania,Elves,30,30,0,0,30,100.0,0.0,0.0,4.0,0.0,CREATURES,None
+580,Primordial Pachyderm,Elves,30,0,13,0,13,0.0,43.3,0.0,0.0,1.13,CREATURES,None
+585,Pulse of Murasa,Elves,30,0,1,0,1,0.0,3.3,0.0,0.0,0.07,OTHER SPELLS,None
+589,Quirion Ranger,Elves,30,30,0,0,30,100.0,0.0,0.0,4.0,0.0,CREATURES,None
+598,Ram Through,Elves,30,0,1,0,1,0.0,3.3,0.0,0.0,0.1,OTHER SPELLS,STR
+621,Relic of Progenitus,Elves,30,0,1,0,1,0.0,3.3,0.0,0.0,0.03,OTHER SPELLS,GH
+639,Rooftop Percher,Elves,30,0,3,0,3,0.0,10.0,0.0,0.0,0.17,CREATURES,None
+649,Sagu Wildling,Elves,30,28,0,1,29,93.3,0.0,3.3,1.9,0.03,CREATURES,None
+662,Scattershot Archer,Elves,30,0,20,0,20,0.0,66.7,0.0,0.0,1.47,CREATURES,BW
+721,Snow-Covered Forest,Elves,30,1,0,0,1,3.3,0.0,0.0,0.33,0.0,LANDS,None
+737,Spinewoods Paladin,Elves,30,0,12,1,13,0.0,40.0,3.3,0.07,1.1,CREATURES,None
+754,Stickytongue Sentinel,Elves,30,3,0,1,4,10.0,0.0,3.3,0.13,0.03,CREATURES,None
+782,Tangled Islet,Elves,30,0,1,0,1,0.0,3.3,0.0,0.0,0.03,LANDS,None
+793,Thermokarst,Elves,30,0,1,0,1,0.0,3.3,0.0,0.0,0.07,OTHER SPELLS,STR
+809,Timberwatch Elf,Elves,30,30,0,0,30,100.0,0.0,0.0,3.63,0.0,CREATURES,None
+837,Undergrowth Leopard,Elves,30,0,2,0,2,0.0,6.7,0.0,0.0,0.1,SIDEBOARDS,STR
+866,Viridian Longbow,Elves,30,0,5,0,5,0.0,16.7,0.0,0.0,0.3,OTHER SPELLS,STR
+870,Vitu-Ghazi Inspector,Elves,30,0,23,0,23,0.0,76.7,0.0,0.0,2.07,SIDEBOARDS,None
+873,Voracious Varmint,Elves,30,0,1,0,1,0.0,3.3,0.0,0.0,0.03,SIDEBOARDS,STR
+876,Weather the Storm,Elves,30,0,1,0,1,0.0,3.3,0.0,0.0,0.1,OTHER SPELLS,None
+879,Wellwisher,Elves,30,3,4,0,7,10.0,13.3,0.0,0.1,0.23,CREATURES,None
+884,Winding Way,Elves,30,30,0,0,30,100.0,0.0,0.0,4.0,0.0,OTHER SPELLS,None
+891,Wrap in Vigor,Elves,30,0,2,0,2,0.0,6.7,0.0,0.0,0.17,SIDEBOARDS,None
+897,You Meet in a Tavern,Elves,30,1,0,0,1,3.3,0.0,0.0,0.03,0.0,OTHER SPELLS,None
+19,Ancient Den,Ephemerate,27,4,0,0,4,14.8,0.0,0.0,0.26,0.0,LANDS,None
+24,Annul,Ephemerate,27,0,4,0,4,0.0,14.8,0.0,0.0,0.26,SIDEBOARDS,A
+31,Archaeomancer,Ephemerate,27,26,0,0,26,96.3,0.0,0.0,2.19,0.0,CREATURES,None
+32,Ardent Elementalist,Ephemerate,27,3,0,0,3,11.1,0.0,0.0,0.11,0.0,CREATURES,None
+37,Arms of Hadar,Ephemerate,27,0,5,0,5,0.0,18.5,0.0,0.0,0.37,OTHER SPELLS,BW
+41,Ash Barrens,Ephemerate,27,4,0,0,4,14.8,0.0,0.0,0.33,0.0,LANDS,None
+44,Augur of Bolas,Ephemerate,27,9,0,0,9,33.3,0.0,0.0,1.3,0.0,CREATURES,None
+51,Azorius Chancery,Ephemerate,27,10,0,0,10,37.0,0.0,0.0,1.22,0.0,LANDS,None
+54,Baleful Strix,Ephemerate,27,4,0,0,4,14.8,0.0,0.0,0.59,0.0,CREATURES,None
+69,Behold the Multiverse,Ephemerate,27,1,0,0,1,3.7,0.0,0.0,0.07,0.0,OTHER SPELLS,None
+71,Bender's Waterskin,Ephemerate,27,11,0,0,11,40.7,0.0,0.0,1.19,0.0,OTHER SPELLS,None
+84,Blood Fountain,Ephemerate,27,1,0,0,1,3.7,0.0,0.0,0.04,0.0,OTHER SPELLS,None
+89,Blue Elemental Blast,Ephemerate,27,0,19,0,19,0.0,70.4,0.0,0.0,2.37,SIDEBOARDS,A
+92,Bojuka Bog,Ephemerate,27,2,0,0,2,7.4,0.0,0.0,0.11,0.0,LANDS,GH
+93,Bonder's Ornament,Ephemerate,27,2,0,0,2,7.4,0.0,0.0,0.07,0.0,OTHER SPELLS,None
+98,Brainstorm,Ephemerate,27,8,0,0,8,29.6,0.0,0.0,0.63,0.0,OTHER SPELLS,None
+100,Breath Weapon,Ephemerate,27,2,6,2,10,7.4,22.2,7.4,0.22,0.56,OTHER SPELLS,BW
+108,Campfire,Ephemerate,27,5,3,3,11,18.5,11.1,11.1,0.33,0.3,OTHER SPELLS,None
+112,Cast Down,Ephemerate,27,5,0,0,5,18.5,0.0,0.0,0.33,0.0,OTHER SPELLS,STR
+113,Cast into the Fire,Ephemerate,27,3,1,1,5,11.1,3.7,3.7,0.15,0.11,OTHER SPELLS,STR
+116,Chainer's Edict,Ephemerate,27,0,1,0,1,0.0,3.7,0.0,0.0,0.04,OTHER SPELLS,STR
+122,Chrome Courier,Ephemerate,27,1,0,0,1,3.7,0.0,0.0,0.07,0.0,CREATURES,None
+123,Circle of Protection: Blue,Ephemerate,27,0,1,0,1,0.0,3.7,0.0,0.0,0.04,SIDEBOARDS,None
+128,Cleansing Wildfire,Ephemerate,27,3,1,0,4,11.1,3.7,0.0,0.44,0.07,OTHER SPELLS,STR
+141,Contaminated Aquifer,Ephemerate,27,2,0,0,2,7.4,0.0,0.0,0.15,0.0,LANDS,None
+144,Contaminated Landscape,Ephemerate,27,5,0,0,5,18.5,0.0,0.0,0.52,0.0,LANDS,None
+146,Counterspell,Ephemerate,27,18,0,0,18,66.7,0.0,0.0,2.56,0.0,OTHER SPELLS,A
+155,Cryogen Relic,Ephemerate,27,2,0,0,2,7.4,0.0,0.0,0.3,0.0,OTHER SPELLS,None
+157,Crypt Incursion,Ephemerate,27,0,1,0,1,0.0,3.7,0.0,0.0,0.07,OTHER SPELLS,GH
+163,Cut Down,Ephemerate,27,2,0,1,3,7.4,0.0,3.7,0.15,0.04,OTHER SPELLS,STR
+174,Deep Analysis,Ephemerate,27,1,0,0,1,3.7,0.0,0.0,0.07,0.0,OTHER SPELLS,None
+183,Destroy Evil,Ephemerate,27,0,7,0,7,0.0,25.9,0.0,0.0,0.3,SIDEBOARDS,STR
+189,Dimir Aqueduct,Ephemerate,27,2,0,0,2,7.4,0.0,0.0,0.11,0.0,LANDS,None
+194,Dispatch,Ephemerate,27,5,0,0,5,18.5,0.0,0.0,0.7,0.0,OTHER SPELLS,STR
+195,Dispel,Ephemerate,27,13,3,1,17,48.1,11.1,3.7,0.81,0.26,OTHER SPELLS,A
+198,Divest,Ephemerate,27,0,1,0,1,0.0,3.7,0.0,0.0,0.04,SIDEBOARDS,HD
+204,Dream Stalker,Ephemerate,27,1,0,0,1,3.7,0.0,0.0,0.15,0.0,CREATURES,None
+211,Duress,Ephemerate,27,0,3,0,3,0.0,11.1,0.0,0.0,0.22,OTHER SPELLS,HD
+212,Dust to Dust,Ephemerate,27,0,9,0,9,0.0,33.3,0.0,0.0,0.89,SIDEBOARDS,STR
+232,Envelop,Ephemerate,27,0,12,0,12,0.0,44.4,0.0,0.0,0.85,OTHER SPELLS,A
+233,Ephemerate,Ephemerate,27,25,0,0,25,92.6,0.0,0.0,2.63,0.0,OTHER SPELLS,None
+236,Essence Scatter,Ephemerate,27,1,1,1,3,3.7,3.7,3.7,0.11,0.07,OTHER SPELLS,A
+239,Ethereal Haze,Ephemerate,27,1,0,2,3,3.7,0.0,7.4,0.11,0.07,OTHER SPELLS,None
+242,Eviscerator's Insight,Ephemerate,27,1,0,0,1,3.7,0.0,0.0,0.04,0.0,OTHER SPELLS,None
+252,Faerie Seer,Ephemerate,27,1,0,0,1,3.7,0.0,0.0,0.15,0.0,CREATURES,None
+255,Fallaji Archaeologist,Ephemerate,27,2,0,0,2,7.4,0.0,0.0,0.22,0.0,CREATURES,None
+258,Fanged Flames,Ephemerate,27,3,0,0,3,11.1,0.0,0.0,0.19,0.0,OTHER SPELLS,STR
+263,Fertile Ground,Ephemerate,27,1,0,0,1,3.7,0.0,0.0,0.15,0.0,OTHER SPELLS,None
+283,Foil,Ephemerate,27,1,0,0,1,3.7,0.0,0.0,0.11,0.0,OTHER SPELLS,A
+301,Galvanic Discharge,Ephemerate,27,2,0,0,2,7.4,0.0,0.0,0.3,0.0,OTHER SPELLS,STR
+309,Ghostly Flicker,Ephemerate,27,10,0,0,10,37.0,0.0,0.0,0.63,0.0,OTHER SPELLS,None
+316,Glacial Floodplain,Ephemerate,27,18,0,0,18,66.7,0.0,0.0,1.04,0.0,LANDS,None
+321,Glint Hawk,Ephemerate,27,1,0,0,1,3.7,0.0,0.0,0.07,0.0,CREATURES,None
+325,Glorious Gale,Ephemerate,27,3,0,0,3,11.1,0.0,0.0,0.19,0.0,OTHER SPELLS,A
+339,God-Pharaoh's Faithful,Ephemerate,27,7,0,1,8,25.9,0.0,3.7,1.15,0.04,CREATURES,None
+343,Goliath Paladin,Ephemerate,27,2,7,0,9,7.4,25.9,0.0,0.07,0.3,CREATURES,None
+351,Grim Bauble,Ephemerate,27,1,0,0,1,3.7,0.0,0.0,0.07,0.0,OTHER SPELLS,STR
+375,Heritage Reclamation,Ephemerate,27,0,1,0,1,0.0,3.7,0.0,0.0,0.07,OTHER SPELLS,STR
+381,Holy Day,Ephemerate,27,0,1,0,1,0.0,3.7,0.0,0.0,0.07,SIDEBOARDS,None
+384,Hopeless Nightmare,Ephemerate,27,1,0,0,1,3.7,0.0,0.0,0.15,0.0,OTHER SPELLS,HD
+390,Hydroblast,Ephemerate,27,0,14,0,14,0.0,51.9,0.0,0.0,1.67,SIDEBOARDS,A
+393,Ice Tunnel,Ephemerate,27,3,0,0,3,11.1,0.0,0.0,0.11,0.0,LANDS,None
+395,Ichor Wellspring,Ephemerate,27,1,0,0,1,3.7,0.0,0.0,0.04,0.0,OTHER SPELLS,None
+397,Idyllic Beachfront,Ephemerate,27,5,0,0,5,18.5,0.0,0.0,0.19,0.0,LANDS,None
+407,Island,Ephemerate,27,14,0,0,14,51.9,0.0,0.0,3.11,0.0,LANDS,None
+427,Kor Skyfisher,Ephemerate,27,1,0,0,1,3.7,0.0,0.0,0.15,0.0,CREATURES,None
+433,Last Breath,Ephemerate,27,0,5,0,5,0.0,18.5,0.0,0.0,0.37,SIDEBOARDS,STR
+435,Late to Dinner,Ephemerate,27,4,0,0,4,14.8,0.0,0.0,0.15,0.0,OTHER SPELLS,None
+440,Lembas,Ephemerate,27,1,0,0,1,3.7,0.0,0.0,0.04,0.0,OTHER SPELLS,None
+445,Lightning Bolt,Ephemerate,27,3,0,0,3,11.1,0.0,0.0,0.19,0.0,OTHER SPELLS,STR
+449,Lonely Arroyo,Ephemerate,27,1,0,0,1,3.7,0.0,0.0,0.04,0.0,LANDS,None
+451,Lose Focus,Ephemerate,27,0,1,0,1,0.0,3.7,0.0,0.0,0.04,OTHER SPELLS,A
+455,Lórien Revealed,Ephemerate,27,23,0,0,23,85.2,0.0,0.0,3.33,0.0,OTHER SPELLS,None
+461,Make It So,Ephemerate,27,1,0,0,1,3.7,0.0,0.0,0.15,0.0,OTHER SPELLS,None
+475,Meeting of Minds,Ephemerate,27,3,0,0,3,11.1,0.0,0.0,0.37,0.0,OTHER SPELLS,None
+477,Memory Lapse,Ephemerate,27,1,0,0,1,3.7,0.0,0.0,0.15,0.0,OTHER SPELLS,A
+486,Mistvault Bridge,Ephemerate,27,3,0,0,3,11.1,0.0,0.0,0.44,0.0,LANDS,None
+492,Molten Tributary,Ephemerate,27,2,0,0,2,7.4,0.0,0.0,0.07,0.0,LANDS,None
+493,Moment's Peace,Ephemerate,27,0,1,0,1,0.0,3.7,0.0,0.0,0.07,OTHER SPELLS,None
+499,Mortuary Mire,Ephemerate,27,7,0,0,7,25.9,0.0,0.0,0.26,0.0,LANDS,None
+501,Mountain,Ephemerate,27,2,1,0,3,7.4,3.7,0.0,0.15,0.04,LANDS,None
+504,Mulldrifter,Ephemerate,27,27,0,0,27,100.0,0.0,0.0,3.15,0.0,CREATURES,None
+506,Murmuring Mystic,Ephemerate,27,20,1,3,24,74.1,3.7,11.1,1.44,0.19,CREATURES,None
+515,Nameless Inversion,Ephemerate,27,1,0,0,1,3.7,0.0,0.0,0.04,0.0,OTHER SPELLS,None
+516,Nature's Chant,Ephemerate,27,0,1,0,1,0.0,3.7,0.0,0.0,0.07,SIDEBOARDS,None
+520,Negate,Ephemerate,27,1,3,5,9,3.7,11.1,18.5,0.41,0.44,OTHER SPELLS,A
+524,Nihil Spellbomb,Ephemerate,27,0,1,2,3,0.0,3.7,7.4,0.07,0.19,OTHER SPELLS,GH
+548,Orzhov Basilica,Ephemerate,27,1,0,0,1,3.7,0.0,0.0,0.07,0.0,LANDS,None
+563,Perilous Landscape,Ephemerate,27,12,0,0,12,44.4,0.0,0.0,1.37,0.0,LANDS,None
+574,Plains,Ephemerate,27,12,0,0,12,44.4,0.0,0.0,0.78,0.0,LANDS,None
+575,Plunder the Trollshaws,Ephemerate,27,11,0,0,11,40.7,0.0,0.0,1.19,0.0,OTHER SPELLS,None
+577,Ponder,Ephemerate,27,3,0,0,3,11.1,0.0,0.0,0.33,0.0,OTHER SPELLS,None
+578,Preordain,Ephemerate,27,17,0,0,17,63.0,0.0,0.0,2.41,0.0,OTHER SPELLS,None
+582,Prismatic Strands,Ephemerate,27,1,0,0,1,3.7,0.0,0.0,0.07,0.0,OTHER SPELLS,None
+583,Prohibit,Ephemerate,27,4,0,0,4,14.8,0.0,0.0,0.26,0.0,OTHER SPELLS,A
+585,Pulse of Murasa,Ephemerate,27,2,0,0,2,7.4,0.0,0.0,0.07,0.0,OTHER SPELLS,None
+588,Pyroblast,Ephemerate,27,0,5,0,5,0.0,18.5,0.0,0.0,0.67,SIDEBOARDS,A
+606,Razortide Bridge,Ephemerate,27,4,0,0,4,14.8,0.0,0.0,0.52,0.0,LANDS,None
+610,Reaping the Graves,Ephemerate,27,0,1,0,1,0.0,3.7,0.0,0.0,0.04,OTHER SPELLS,None
+618,Red Elemental Blast,Ephemerate,27,0,7,0,7,0.0,25.9,0.0,0.0,0.89,SIDEBOARDS,A
+620,Refurbished Familiar,Ephemerate,27,4,0,0,4,14.8,0.0,0.0,0.41,0.0,CREATURES,HD
+621,Relic of Progenitus,Ephemerate,27,0,1,0,1,0.0,3.7,0.0,0.0,0.07,OTHER SPELLS,GH
+624,Remove Soul,Ephemerate,27,0,1,0,1,0.0,3.7,0.0,0.0,0.07,SIDEBOARDS,A
+630,Revoke Existence,Ephemerate,27,0,1,0,1,0.0,3.7,0.0,0.0,0.04,OTHER SPELLS,STR
+631,Ride's End,Ephemerate,27,10,0,0,10,37.0,0.0,0.0,0.59,0.0,OTHER SPELLS,STR
+634,Rimewood Falls,Ephemerate,27,1,0,0,1,3.7,0.0,0.0,0.04,0.0,LANDS,None
+644,Rustvale Bridge,Ephemerate,27,3,0,0,3,11.1,0.0,0.0,0.44,0.0,LANDS,None
+669,Sea Gate Oracle,Ephemerate,27,3,0,0,3,11.1,0.0,0.0,0.33,0.0,CREATURES,None
+674,Seat of the Synod,Ephemerate,27,5,0,0,5,18.5,0.0,0.0,0.63,0.0,LANDS,None
+703,Silverbluff Bridge,Ephemerate,27,3,0,0,3,11.1,0.0,0.0,0.44,0.0,LANDS,None
+708,Skred,Ephemerate,27,10,0,0,10,37.0,0.0,0.0,1.48,0.0,OTHER SPELLS,STR
+719,Snap,Ephemerate,27,9,0,0,9,33.3,0.0,0.0,1.3,0.0,OTHER SPELLS,None
+721,Snow-Covered Forest,Ephemerate,27,1,0,0,1,3.7,0.0,0.0,0.26,0.0,LANDS,None
+722,Snow-Covered Island,Ephemerate,27,13,0,0,13,48.1,0.0,0.0,3.22,0.0,LANDS,None
+723,Snow-Covered Mountain,Ephemerate,27,11,0,0,11,40.7,0.0,0.0,0.78,0.0,LANDS,None
+724,Snow-Covered Plains,Ephemerate,27,13,0,0,13,48.1,0.0,0.0,0.93,0.0,LANDS,None
+726,Snuff Out,Ephemerate,27,1,0,0,1,3.7,0.0,0.0,0.07,0.0,OTHER SPELLS,STR
+729,Soul-Guide Lantern,Ephemerate,27,0,1,0,1,0.0,3.7,0.0,0.0,0.04,OTHER SPELLS,GH
+731,Spell Pierce,Ephemerate,27,1,0,0,1,3.7,0.0,0.0,0.04,0.0,OTHER SPELLS,A
+732,Spellstutter Sprite,Ephemerate,27,1,0,0,1,3.7,0.0,0.0,0.15,0.0,CREATURES,A
+748,Standard Bearer,Ephemerate,27,0,1,0,1,0.0,3.7,0.0,0.0,0.04,SIDEBOARDS,None
+753,Step Through,Ephemerate,27,1,0,0,1,3.7,0.0,0.0,0.04,0.0,OTHER SPELLS,None
+758,Stonehorn Dignitary,Ephemerate,27,2,6,1,9,7.4,22.2,3.7,0.15,0.52,CREATURES,None
+764,Suffocating Fumes,Ephemerate,27,3,0,0,3,11.1,0.0,0.0,0.11,0.0,OTHER SPELLS,BW
+769,Sunscape Familiar,Ephemerate,27,9,0,0,9,33.3,0.0,0.0,1.33,0.0,CREATURES,None
+771,Suplex,Ephemerate,27,2,0,1,3,7.4,0.0,3.7,0.11,0.04,OTHER SPELLS,STR
+774,Swamp,Ephemerate,27,3,0,0,3,11.1,0.0,0.0,0.19,0.0,LANDS,None
+777,Swirling Sandstorm,Ephemerate,27,0,2,0,2,0.0,7.4,0.0,0.0,0.07,SIDEBOARDS,BW
+791,The Modern Age,Ephemerate,27,1,0,0,1,3.7,0.0,0.0,0.15,0.0,OTHER SPELLS,None
+794,Thorn of the Black Rose,Ephemerate,27,2,0,0,2,7.4,0.0,0.0,0.07,0.0,CREATURES,None
+801,Thoughtcast,Ephemerate,27,2,0,0,2,7.4,0.0,0.0,0.3,0.0,OTHER SPELLS,None
+802,Thraben Charm,Ephemerate,27,2,13,4,19,7.4,48.1,14.8,0.22,0.93,OTHER SPELLS,STR
+813,Tithing Blade,Ephemerate,27,1,0,0,1,3.7,0.0,0.0,0.15,0.0,OTHER SPELLS,STR
+816,Torch the Tower,Ephemerate,27,3,0,0,3,11.1,0.0,0.0,0.22,0.0,OTHER SPELLS,STR
+821,Tranquil Cove,Ephemerate,27,1,0,0,1,3.7,0.0,0.0,0.07,0.0,LANDS,None
+822,Tranquil Landscape,Ephemerate,27,2,0,0,2,7.4,0.0,0.0,0.19,0.0,LANDS,None
+826,Trespasser's Curse,Ephemerate,27,0,1,0,1,0.0,3.7,0.0,0.0,0.04,SIDEBOARDS,None
+827,Trinket Mage,Ephemerate,27,1,0,0,1,3.7,0.0,0.0,0.04,0.0,CREATURES,None
+838,Undo,Ephemerate,27,0,1,0,1,0.0,3.7,0.0,0.0,0.04,SIDEBOARDS,None
+840,Unexpected Assistance,Ephemerate,27,1,0,0,1,3.7,0.0,0.0,0.11,0.0,OTHER SPELLS,None
+843,Union of the Third Path,Ephemerate,27,6,0,3,9,22.2,0.0,11.1,0.41,0.11,OTHER SPELLS,None
+847,Urborg Repossession,Ephemerate,27,1,0,0,1,3.7,0.0,0.0,0.04,0.0,OTHER SPELLS,None
+851,Utopia Sprawl,Ephemerate,27,1,0,0,1,3.7,0.0,0.0,0.15,0.0,OTHER SPELLS,None
+857,Vandalblast,Ephemerate,27,0,11,0,11,0.0,40.7,0.0,0.0,0.78,OTHER SPELLS,STR
+860,Vault of Whispers,Ephemerate,27,3,0,0,3,11.1,0.0,0.0,0.3,0.0,LANDS,None
+871,Volatile Fjord,Ephemerate,27,10,0,0,10,37.0,0.0,0.0,0.85,0.0,LANDS,None
+876,Weather the Storm,Ephemerate,27,0,1,1,2,0.0,3.7,3.7,0.04,0.15,OTHER SPELLS,None
+7,Accursed Marauder,Gates,15,0,1,0,1,0.0,6.7,0.0,0.0,0.2,CREATURES,STR
+20,Ancient Grudge,Gates,15,0,2,0,2,0.0,13.3,0.0,0.0,0.2,SIDEBOARDS,STR
+35,Armadillo Cloak,Gates,15,2,0,0,2,13.3,0.0,0.0,0.13,0.0,OTHER SPELLS,None
+37,Arms of Hadar,Gates,15,0,2,0,2,0.0,13.3,0.0,0.0,0.33,OTHER SPELLS,BW
+52,Azorius Guildgate,Gates,15,1,0,0,1,6.7,0.0,0.0,0.07,0.0,LANDS,None
+54,Baleful Strix,Gates,15,1,0,0,1,6.7,0.0,0.0,0.27,0.0,CREATURES,None
+62,Basilisk Gate,Gates,15,14,0,0,14,93.3,0.0,0.0,3.73,0.0,LANDS,None
+78,Bitter Reunion,Gates,15,5,0,0,5,33.3,0.0,0.0,0.6,0.0,OTHER SPELLS,None
+79,Black Dragon Gate,Gates,15,2,0,0,2,13.3,0.0,0.0,0.4,0.0,LANDS,None
+82,Blessed Ghoul,Gates,15,2,0,0,2,13.3,0.0,0.0,0.2,0.0,CREATURES,None
+89,Blue Elemental Blast,Gates,15,0,3,0,3,0.0,20.0,0.0,0.0,0.8,SIDEBOARDS,A
+98,Brainstorm,Gates,15,3,0,0,3,20.0,0.0,0.0,0.8,0.0,OTHER SPELLS,None
+100,Breath Weapon,Gates,15,1,7,0,8,6.7,46.7,0.0,0.13,1.13,OTHER SPELLS,BW
+101,Breathless Knight,Gates,15,1,0,0,1,6.7,0.0,0.0,0.27,0.0,CREATURES,None
+112,Cast Down,Gates,15,2,0,0,2,13.3,0.0,0.0,0.53,0.0,OTHER SPELLS,STR
+113,Cast into the Fire,Gates,15,0,1,0,1,0.0,6.7,0.0,0.0,0.13,OTHER SPELLS,STR
+127,Citadel Gate,Gates,15,15,0,0,15,100.0,0.0,0.0,3.93,0.0,LANDS,None
+129,Cliffgate,Gates,15,12,0,0,12,80.0,0.0,0.0,3.13,0.0,LANDS,None
+134,Coalition Honor Guard,Gates,15,0,1,0,1,0.0,6.7,0.0,0.0,0.13,SIDEBOARDS,None
+144,Contaminated Landscape,Gates,15,1,0,0,1,6.7,0.0,0.0,0.27,0.0,LANDS,None
+145,Corrupted Conviction,Gates,15,1,0,0,1,6.7,0.0,0.0,0.2,0.0,OTHER SPELLS,None
+146,Counterspell,Gates,15,3,0,0,3,20.0,0.0,0.0,0.8,0.0,OTHER SPELLS,A
+163,Cut Down,Gates,15,1,0,0,1,6.7,0.0,0.0,0.13,0.0,OTHER SPELLS,STR
+169,Dawn Charm,Gates,15,0,1,0,1,0.0,6.7,0.0,0.0,0.07,SIDEBOARDS,None
+174,Deep Analysis,Gates,15,1,0,0,1,6.7,0.0,0.0,0.27,0.0,OTHER SPELLS,None
+212,Dust to Dust,Gates,15,0,11,0,11,0.0,73.3,0.0,0.0,2.0,SIDEBOARDS,STR
+221,Electrickery,Gates,15,0,3,0,3,0.0,20.0,0.0,0.0,0.73,OTHER SPELLS,BW
+232,Envelop,Gates,15,0,1,0,1,0.0,6.7,0.0,0.0,0.13,OTHER SPELLS,A
+243,Exclude,Gates,15,0,1,0,1,0.0,6.7,0.0,0.0,0.07,OTHER SPELLS,A
+254,Faithless Looting,Gates,15,2,0,0,2,13.3,0.0,0.0,0.2,0.0,OTHER SPELLS,None
+267,Fiery Cannonade,Gates,15,0,1,0,1,0.0,6.7,0.0,0.0,0.13,OTHER SPELLS,BW
+279,Flaring Pain,Gates,15,0,1,0,1,0.0,6.7,0.0,0.0,0.13,OTHER SPELLS,None
+356,Guardian of the Guildpact,Gates,15,5,7,1,13,33.3,46.7,6.7,0.67,0.93,CREATURES,None
+373,Heap Gate,Gates,15,5,0,0,5,33.3,0.0,0.0,0.4,0.0,LANDS,None
+385,Horned Helm,Gates,15,0,1,0,1,0.0,6.7,0.0,0.0,0.07,SIDEBOARDS,None
+390,Hydroblast,Gates,15,0,1,0,1,0.0,6.7,0.0,0.0,0.13,SIDEBOARDS,A
+397,Idyllic Beachfront,Gates,15,2,0,0,2,13.3,0.0,0.0,0.13,0.0,LANDS,None
+407,Island,Gates,15,3,0,0,3,20.0,0.0,0.0,0.87,0.0,LANDS,None
+415,Journey to Nowhere,Gates,15,10,0,0,10,66.7,0.0,0.0,1.67,0.0,OTHER SPELLS,STR
+445,Lightning Bolt,Gates,15,12,0,0,12,80.0,0.0,0.0,2.33,0.0,OTHER SPELLS,STR
+454,Lunarch Veteran,Gates,15,1,0,0,1,6.7,0.0,0.0,0.27,0.0,CREATURES,None
+455,Lórien Revealed,Gates,15,2,0,0,2,13.3,0.0,0.0,0.53,0.0,OTHER SPELLS,None
+463,Malevolent Rumble,Gates,15,11,0,0,11,73.3,0.0,0.0,2.87,0.0,OTHER SPELLS,None
+466,Manor Gate,Gates,15,11,0,0,11,73.3,0.0,0.0,1.73,0.0,LANDS,None
+467,Mantle of Tides,Gates,15,1,0,0,1,6.7,0.0,0.0,0.2,0.0,OTHER SPELLS,None
+476,Melded Moxite,Gates,15,10,0,0,10,66.7,0.0,0.0,1.73,0.0,OTHER SPELLS,None
+492,Molten Tributary,Gates,15,1,0,0,1,6.7,0.0,0.0,0.07,0.0,LANDS,None
+501,Mountain,Gates,15,11,0,0,11,73.3,0.0,0.0,2.2,0.0,LANDS,None
+524,Nihil Spellbomb,Gates,15,0,2,0,2,0.0,13.3,0.0,0.0,0.33,OTHER SPELLS,GH
+540,Opaline Bracers,Gates,15,1,0,0,1,6.7,0.0,0.0,0.07,0.0,OTHER SPELLS,None
+541,Open the Gates,Gates,15,1,0,0,1,6.7,0.0,0.0,0.13,0.0,OTHER SPELLS,None
+550,Outlaw Medic,Gates,15,13,0,0,13,86.7,0.0,0.0,3.07,0.0,CREATURES,None
+574,Plains,Gates,15,13,0,0,13,86.7,0.0,0.0,2.6,0.0,LANDS,None
+582,Prismatic Strands,Gates,15,13,0,1,14,86.7,0.0,6.7,3.6,0.13,OTHER SPELLS,None
+586,Pursue the Past,Gates,15,12,0,0,12,80.0,0.0,0.0,3.2,0.0,OTHER SPELLS,None
+588,Pyroblast,Gates,15,0,7,0,7,0.0,46.7,0.0,0.0,1.47,SIDEBOARDS,A
+592,Raffine's Informant,Gates,15,1,0,0,1,6.7,0.0,0.0,0.27,0.0,CREATURES,None
+593,Ragged Short Spear,Gates,15,1,0,0,1,6.7,0.0,0.0,0.07,0.0,OTHER SPELLS,None
+617,Recommission,Gates,15,1,0,0,1,6.7,0.0,0.0,0.2,0.0,OTHER SPELLS,None
+618,Red Elemental Blast,Gates,15,0,9,0,9,0.0,60.0,0.0,0.0,2.0,SIDEBOARDS,A
+619,Red Room Recruit,Gates,15,1,0,0,1,6.7,0.0,0.0,0.27,0.0,CREATURES,None
+621,Relic of Progenitus,Gates,15,0,1,0,1,0.0,6.7,0.0,0.0,0.27,OTHER SPELLS,GH
+645,Sacred Cat,Gates,15,15,0,0,15,100.0,0.0,0.0,4.0,0.0,CREATURES,None
+668,Sea Gate,Gates,15,3,0,0,3,20.0,0.0,0.0,0.73,0.0,LANDS,None
+683,Serene Heart,Gates,15,0,1,0,1,0.0,6.7,0.0,0.0,0.07,SIDEBOARDS,BW
+688,Shattered Acolyte,Gates,15,1,0,0,1,6.7,0.0,0.0,0.13,0.0,CREATURES,None
+714,Smash to Dust,Gates,15,0,1,0,1,0.0,6.7,0.0,0.0,0.13,SIDEBOARDS,BW
+720,Sneaky Snacker,Gates,15,12,0,0,12,80.0,0.0,0.0,3.2,0.0,CREATURES,None
+747,Squadron Hawk,Gates,15,3,0,0,3,20.0,0.0,0.0,0.8,0.0,CREATURES,None
+748,Standard Bearer,Gates,15,0,1,0,1,0.0,6.7,0.0,0.0,0.13,SIDEBOARDS,None
+749,Staunch Throneguard,Gates,15,0,1,0,1,0.0,6.7,0.0,0.0,0.07,SIDEBOARDS,None
+760,Stormshriek Feral,Gates,15,2,0,0,2,13.3,0.0,0.0,0.33,0.0,CREATURES,None
+764,Suffocating Fumes,Gates,15,1,0,0,1,6.7,0.0,0.0,0.07,0.0,OTHER SPELLS,BW
+771,Suplex,Gates,15,0,1,0,1,0.0,6.7,0.0,0.0,0.07,OTHER SPELLS,STR
+774,Swamp,Gates,15,2,0,0,2,13.3,0.0,0.0,0.33,0.0,LANDS,None
+779,Talons of Wildwood,Gates,15,3,0,0,3,20.0,0.0,0.0,0.2,0.0,OTHER SPELLS,None
+780,Tamiyo's Safekeeping,Gates,15,0,6,0,6,0.0,40.0,0.0,0.0,1.0,OTHER SPELLS,None
+791,The Modern Age,Gates,15,2,0,0,2,13.3,0.0,0.0,0.53,0.0,OTHER SPELLS,None
+802,Thraben Charm,Gates,15,6,1,7,14,40.0,6.7,46.7,2.27,0.6,OTHER SPELLS,STR
+839,Unearth,Gates,15,1,0,0,1,6.7,0.0,0.0,0.2,0.0,OTHER SPELLS,None
+857,Vandalblast,Gates,15,0,9,0,9,0.0,60.0,0.0,0.0,1.4,OTHER SPELLS,STR
+864,Village Rites,Gates,15,1,0,0,1,6.7,0.0,0.0,0.2,0.0,OTHER SPELLS,None
+895,Writhing Chrysalis,Gates,15,7,0,0,7,46.7,0.0,0.0,1.8,0.0,CREATURES,None
+113,Cast into the Fire,Goblins,1,0,1,0,1,0.0,100.0,0.0,0.0,2.0,OTHER SPELLS,STR
+273,Fireblast,Goblins,1,1,0,0,1,100.0,0.0,0.0,2.0,0.0,OTHER SPELLS,STR
+289,Foundry Street Denizen,Goblins,1,1,0,0,1,100.0,0.0,0.0,4.0,0.0,CREATURES,None
+330,Goblin Arsonist,Goblins,1,1,0,0,1,100.0,0.0,0.0,4.0,0.0,CREATURES,None
+331,Goblin Blast-Runner,Goblins,1,1,0,0,1,100.0,0.0,0.0,4.0,0.0,CREATURES,None
+332,Goblin Bushwhacker,Goblins,1,1,0,0,1,100.0,0.0,0.0,4.0,0.0,CREATURES,None
+334,Goblin Grenade,Goblins,1,1,0,0,1,100.0,0.0,0.0,4.0,0.0,OTHER SPELLS,None
+336,Goblin Sledder,Goblins,1,1,0,0,1,100.0,0.0,0.0,4.0,0.0,CREATURES,None
+437,Lava Dart,Goblins,1,0,1,0,1,0.0,100.0,0.0,0.0,2.0,OTHER SPELLS,STR
+445,Lightning Bolt,Goblins,1,1,0,0,1,100.0,0.0,0.0,4.0,0.0,OTHER SPELLS,STR
+488,Mogg Raider,Goblins,1,1,0,0,1,100.0,0.0,0.0,3.0,0.0,CREATURES,None
+489,Mogg War Marshal,Goblins,1,1,0,0,1,100.0,0.0,0.0,4.0,0.0,CREATURES,None
+501,Mountain,Goblins,1,1,0,0,1,100.0,0.0,0.0,17.0,0.0,LANDS,None
+611,Reckless Abandon,Goblins,1,0,0,1,1,0.0,0.0,100.0,2.0,1.0,OTHER SPELLS,STR
+625,Renegade Tactics,Goblins,1,0,1,0,1,0.0,100.0,0.0,0.0,2.0,SIDEBOARDS,None
+696,Shock Brigade,Goblins,1,1,0,0,1,100.0,0.0,0.0,4.0,0.0,CREATURES,None
+715,Smash to Smithereens,Goblins,1,0,1,0,1,0.0,100.0,0.0,0.0,3.0,SIDEBOARDS,STR
+755,Stingscourger,Goblins,1,0,1,0,1,0.0,100.0,0.0,0.0,2.0,SIDEBOARDS,None
+785,Tectonic Hazard,Goblins,1,0,1,0,1,0.0,100.0,0.0,0.0,3.0,OTHER SPELLS,BW
+7,Accursed Marauder,Golgari / Jund Garden,33,15,0,2,17,45.5,0.0,6.1,0.55,0.09,CREATURES,STR
+49,Avenging Hunter,Golgari / Jund Garden,33,9,0,10,19,27.3,0.0,30.3,0.64,0.3,CREATURES,None
+84,Blood Fountain,Golgari / Jund Garden,33,3,0,0,3,9.1,0.0,0.0,0.12,0.0,OTHER SPELLS,None
+92,Bojuka Bog,Golgari / Jund Garden,33,26,0,3,29,78.8,0.0,9.1,1.55,0.09,LANDS,GH
+93,Bonder's Ornament,Golgari / Jund Garden,33,5,0,0,5,15.2,0.0,0.0,0.15,0.0,OTHER SPELLS,None
+107,Call Damage Control,Golgari / Jund Garden,33,1,0,0,1,3.0,0.0,0.0,0.03,0.0,OTHER SPELLS,None
+108,Campfire,Golgari / Jund Garden,33,32,0,0,32,97.0,0.0,0.0,2.27,0.0,OTHER SPELLS,None
+109,Candy Trail,Golgari / Jund Garden,33,1,0,0,1,3.0,0.0,0.0,0.03,0.0,OTHER SPELLS,None
+112,Cast Down,Golgari / Jund Garden,33,33,0,0,33,100.0,0.0,0.0,3.91,0.0,OTHER SPELLS,STR
+114,Cauldron Familiar,Golgari / Jund Garden,33,10,0,0,10,30.3,0.0,0.0,0.88,0.0,CREATURES,None
+120,Choking Sands,Golgari / Jund Garden,33,0,1,1,2,0.0,3.0,3.0,0.03,0.15,OTHER SPELLS,None
+140,Conduit Pylons,Golgari / Jund Garden,33,1,0,0,1,3.0,0.0,0.0,0.03,0.0,LANDS,None
+154,Crude Bent Blade,Golgari / Jund Garden,33,1,0,0,1,3.0,0.0,0.0,0.06,0.0,OTHER SPELLS,None
+157,Crypt Incursion,Golgari / Jund Garden,33,0,1,0,1,0.0,3.0,0.0,0.0,0.03,OTHER SPELLS,GH
+158,Crypt Rats,Golgari / Jund Garden,33,24,1,0,25,72.7,3.0,0.0,2.27,0.03,CREATURES,BW
+161,Cuombajj Witches,Golgari / Jund Garden,33,0,1,0,1,0.0,3.0,0.0,0.0,0.09,CREATURES,STR
+163,Cut Down,Golgari / Jund Garden,33,5,0,0,5,15.2,0.0,0.0,0.24,0.0,OTHER SPELLS,STR
+176,Defile,Golgari / Jund Garden,33,23,0,1,24,69.7,0.0,3.0,2.52,0.03,OTHER SPELLS,STR
+177,Deglamer,Golgari / Jund Garden,33,0,4,0,4,0.0,12.1,0.0,0.0,0.15,SIDEBOARDS,STR
+181,Desert,Golgari / Jund Garden,33,9,2,0,11,27.3,6.1,0.0,0.52,0.12,LANDS,None
+187,Diabolic Edict,Golgari / Jund Garden,33,0,3,0,3,0.0,9.1,0.0,0.0,0.09,SIDEBOARDS,STR
+198,Divest,Golgari / Jund Garden,33,0,1,0,1,0.0,3.0,0.0,0.0,0.09,SIDEBOARDS,HD
+208,Drown in Sorrow,Golgari / Jund Garden,33,0,23,0,23,0.0,69.7,0.0,0.0,1.39,OTHER SPELLS,BW
+211,Duress,Golgari / Jund Garden,33,0,29,0,29,0.0,87.9,0.0,0.0,2.33,OTHER SPELLS,HD
+242,Eviscerator's Insight,Golgari / Jund Garden,33,32,0,0,32,97.0,0.0,0.0,3.48,0.0,OTHER SPELLS,None
+247,Extract a Confession,Golgari / Jund Garden,33,0,1,0,1,0.0,3.0,0.0,0.0,0.03,OTHER SPELLS,STR
+250,Faerie Macabre,Golgari / Jund Garden,33,0,25,0,25,0.0,75.8,0.0,0.0,1.36,CREATURES,GH
+256,Fanatical Offering,Golgari / Jund Garden,33,33,0,0,33,100.0,0.0,0.0,4.0,0.0,OTHER SPELLS,None
+259,Fangren Marauder,Golgari / Jund Garden,33,1,0,0,1,3.0,0.0,0.0,0.03,0.0,CREATURES,None
+261,Ferenginar,Golgari / Jund Garden,33,1,0,0,1,3.0,0.0,0.0,0.03,0.0,LANDS,None
+269,Final Frontier,Golgari / Jund Garden,33,1,0,0,1,3.0,0.0,0.0,0.03,0.0,OTHER SPELLS,None
+297,Fungal Infection,Golgari / Jund Garden,33,12,1,0,13,36.4,3.0,0.0,0.36,0.03,OTHER SPELLS,STR
+305,Geothermal Bog,Golgari / Jund Garden,33,1,0,0,1,3.0,0.0,0.0,0.03,0.0,LANDS,None
+310,Giant's Boulder,Golgari / Jund Garden,33,1,0,0,1,3.0,0.0,0.0,0.03,0.0,OTHER SPELLS,STR
+324,Glorious Decay,Golgari / Jund Garden,33,1,0,0,1,3.0,0.0,0.0,0.03,0.0,OTHER SPELLS,None
+328,Go for the Throat,Golgari / Jund Garden,33,1,0,0,1,3.0,0.0,0.0,0.03,0.0,OTHER SPELLS,STR
+342,Golgari Rot Farm,Golgari / Jund Garden,33,15,0,0,15,45.5,0.0,0.0,0.67,0.0,LANDS,None
+346,Grapple with Death,Golgari / Jund Garden,33,5,1,0,6,15.2,3.0,0.0,0.15,0.03,OTHER SPELLS,None
+351,Grim Bauble,Golgari / Jund Garden,33,1,0,0,1,3.0,0.0,0.0,0.12,0.0,OTHER SPELLS,STR
+370,Haunted Mire,Golgari / Jund Garden,33,28,0,0,28,84.8,0.0,0.0,0.88,0.0,LANDS,None
+374,Heaped Harvest,Golgari / Jund Garden,33,13,0,0,13,39.4,0.0,0.0,0.61,0.0,OTHER SPELLS,None
+375,Heritage Reclamation,Golgari / Jund Garden,33,8,3,0,11,24.2,9.1,0.0,0.24,0.09,OTHER SPELLS,STR
+395,Ichor Wellspring,Golgari / Jund Garden,33,32,0,0,32,97.0,0.0,0.0,3.27,0.0,OTHER SPELLS,None
+424,Khalni Garden,Golgari / Jund Garden,33,33,0,0,33,100.0,0.0,0.0,3.91,0.0,LANDS,None
+440,Lembas,Golgari / Jund Garden,33,33,0,0,33,100.0,0.0,0.0,2.61,0.0,OTHER SPELLS,None
+493,Moment's Peace,Golgari / Jund Garden,33,0,10,0,10,0.0,30.3,0.0,0.0,0.39,OTHER SPELLS,None
+503,Mukotai Ambusher,Golgari / Jund Garden,33,1,0,0,1,3.0,0.0,0.0,0.09,0.0,CREATURES,None
+509,Mycosynth Wellspring,Golgari / Jund Garden,33,4,0,0,4,12.1,0.0,0.0,0.36,0.0,OTHER SPELLS,None
+512,Myr Retriever,Golgari / Jund Garden,33,1,0,0,1,3.0,0.0,0.0,0.03,0.0,CREATURES,None
+524,Nihil Spellbomb,Golgari / Jund Garden,33,30,0,2,32,90.9,0.0,6.1,2.64,0.09,OTHER SPELLS,GH
+529,Nutrient Block,Golgari / Jund Garden,33,9,0,0,9,27.3,0.0,0.0,1.09,0.0,OTHER SPELLS,None
+532,Nyxborn Hydra,Golgari / Jund Garden,33,1,0,0,1,3.0,0.0,0.0,0.03,0.0,CREATURES,None
+566,Pestilence,Golgari / Jund Garden,33,9,0,0,9,27.3,0.0,0.0,0.82,0.0,OTHER SPELLS,BW
+585,Pulse of Murasa,Golgari / Jund Garden,33,1,0,0,1,3.0,0.0,0.0,0.03,0.0,OTHER SPELLS,None
+600,Rancid Earth,Golgari / Jund Garden,33,1,6,3,10,3.0,18.2,9.1,0.21,0.88,OTHER SPELLS,STR
+616,Reckoner's Bargain,Golgari / Jund Garden,33,6,0,0,6,18.2,0.0,0.0,0.39,0.0,OTHER SPELLS,None
+620,Refurbished Familiar,Golgari / Jund Garden,33,1,0,0,1,3.0,0.0,0.0,0.12,0.0,CREATURES,HD
+621,Relic of Progenitus,Golgari / Jund Garden,33,0,1,0,1,0.0,3.0,0.0,0.0,0.12,OTHER SPELLS,GH
+640,Rotten Reunion,Golgari / Jund Garden,33,0,1,0,1,0.0,3.0,0.0,0.0,0.03,SIDEBOARDS,GH
+649,Sagu Wildling,Golgari / Jund Garden,33,5,0,0,5,15.2,0.0,0.0,0.15,0.0,CREATURES,None
+686,Shambling Ghast,Golgari / Jund Garden,33,2,0,0,2,6.1,0.0,0.0,0.12,0.0,CREATURES,None
+697,Shred Memory,Golgari / Jund Garden,33,0,1,0,1,0.0,3.0,0.0,0.0,0.03,SIDEBOARDS,GH
+698,Shrivel,Golgari / Jund Garden,33,0,1,0,1,0.0,3.0,0.0,0.0,0.03,SIDEBOARDS,BW
+721,Snow-Covered Forest,Golgari / Jund Garden,33,4,0,0,4,12.1,0.0,0.0,0.12,0.0,LANDS,None
+725,Snow-Covered Swamp,Golgari / Jund Garden,33,3,0,0,3,9.1,0.0,0.0,0.88,0.0,LANDS,None
+726,Snuff Out,Golgari / Jund Garden,33,22,0,9,31,66.7,0.0,27.3,1.06,0.39,OTHER SPELLS,STR
+738,Spinning Darkness,Golgari / Jund Garden,33,12,1,1,14,36.4,3.0,3.0,0.45,0.06,OTHER SPELLS,STR
+764,Suffocating Fumes,Golgari / Jund Garden,33,18,1,0,19,54.5,3.0,0.0,0.55,0.06,OTHER SPELLS,BW
+774,Swamp,Golgari / Jund Garden,33,30,0,0,30,90.9,0.0,0.0,8.97,0.0,LANDS,None
+794,Thorn of the Black Rose,Golgari / Jund Garden,33,1,1,0,2,3.0,3.0,0.0,0.06,0.06,CREATURES,None
+813,Tithing Blade,Golgari / Jund Garden,33,24,1,3,28,72.7,3.0,9.1,1.7,0.15,OTHER SPELLS,STR
+819,Toxin Analysis,Golgari / Jund Garden,33,6,1,0,7,18.2,3.0,0.0,0.33,0.03,OTHER SPELLS,None
+820,Tragic Slip,Golgari / Jund Garden,33,0,0,1,1,0.0,0.0,3.0,0.03,0.03,OTHER SPELLS,STR
+828,Troll of Khazad-dûm,Golgari / Jund Garden,33,28,0,0,28,84.8,0.0,0.0,2.55,0.0,CREATURES,None
+829,Troublemaker Ouphe,Golgari / Jund Garden,33,0,29,3,32,0.0,87.9,9.1,0.15,2.42,CREATURES,STR
+857,Vandalblast,Golgari / Jund Garden,33,0,2,0,2,0.0,6.1,0.0,0.0,0.06,OTHER SPELLS,STR
+860,Vault of Whispers,Golgari / Jund Garden,33,1,0,0,1,3.0,0.0,0.0,0.12,0.0,LANDS,None
+876,Weather the Storm,Golgari / Jund Garden,33,0,31,0,31,0.0,93.9,0.0,0.0,3.61,OTHER SPELLS,None
+885,Witch's Cottage,Golgari / Jund Garden,33,22,0,0,22,66.7,0.0,0.0,1.0,0.0,LANDS,None
+20,Ancient Grudge,Gruul Aggro,31,0,13,0,13,0.0,41.9,0.0,0.0,0.42,SIDEBOARDS,STR
+23,Annoyed Altisaur,Gruul Aggro,31,24,0,0,24,77.4,0.0,0.0,1.87,0.0,CREATURES,None
+28,Arbor Elf,Gruul Aggro,31,31,0,0,31,100.0,0.0,0.0,4.0,0.0,CREATURES,None
+49,Avenging Hunter,Gruul Aggro,31,30,0,0,30,96.8,0.0,0.0,3.68,0.0,CREATURES,None
+57,Bannerhide Krushok,Gruul Aggro,31,7,0,0,7,22.6,0.0,0.0,0.48,0.0,CREATURES,None
+91,Boarding Party,Gruul Aggro,31,29,0,0,29,93.5,0.0,0.0,3.65,0.0,CREATURES,None
+93,Bonder's Ornament,Gruul Aggro,31,10,0,0,10,32.3,0.0,0.0,0.48,0.0,OTHER SPELLS,None
+100,Breath Weapon,Gruul Aggro,31,0,16,11,27,0.0,51.6,35.5,0.35,2.1,OTHER SPELLS,BW
+113,Cast into the Fire,Gruul Aggro,31,2,9,0,11,6.5,29.0,0.0,0.13,0.55,OTHER SPELLS,STR
+134,Coalition Honor Guard,Gruul Aggro,31,0,1,0,1,0.0,3.2,0.0,0.0,0.06,SIDEBOARDS,None
+137,Colossal Dreadmask,Gruul Aggro,31,4,0,0,4,12.9,0.0,0.0,0.13,0.0,OTHER SPELLS,None
+151,Crimson Fleet Commodore,Gruul Aggro,31,10,0,0,10,32.3,0.0,0.0,0.32,0.0,CREATURES,None
+177,Deglamer,Gruul Aggro,31,0,28,0,28,0.0,90.3,0.0,0.0,2.55,SIDEBOARDS,STR
+219,Eldrazi Repurposer,Gruul Aggro,31,28,0,0,28,90.3,0.0,0.0,2.97,0.0,CREATURES,None
+250,Faerie Macabre,Gruul Aggro,31,0,12,0,12,0.0,38.7,0.0,0.0,0.48,CREATURES,GH
+260,Feed the Clan,Gruul Aggro,31,0,11,0,11,0.0,35.5,0.0,0.0,0.77,SIDEBOARDS,None
+267,Fiery Cannonade,Gruul Aggro,31,0,3,0,3,0.0,9.7,0.0,0.0,0.23,OTHER SPELLS,BW
+279,Flaring Pain,Gruul Aggro,31,0,3,0,3,0.0,9.7,0.0,0.0,0.1,OTHER SPELLS,None
+281,Fling,Gruul Aggro,31,2,0,0,2,6.5,0.0,0.0,0.06,0.0,OTHER SPELLS,STR
+287,Forest,Gruul Aggro,31,26,0,0,26,83.9,0.0,0.0,11.58,0.0,LANDS,None
+304,Generous Ent,Gruul Aggro,31,9,0,0,9,29.0,0.0,0.0,0.52,0.0,CREATURES,None
+310,Giant's Boulder,Gruul Aggro,31,1,0,0,1,3.2,0.0,0.0,0.13,0.0,OTHER SPELLS,STR
+344,Gorilla Shaman,Gruul Aggro,31,0,2,0,2,0.0,6.5,0.0,0.0,0.13,SIDEBOARDS,STR
+375,Heritage Reclamation,Gruul Aggro,31,0,2,0,2,0.0,6.5,0.0,0.0,0.1,OTHER SPELLS,STR
+378,Highland Forest,Gruul Aggro,31,4,0,0,4,12.9,0.0,0.0,0.13,0.0,LANDS,None
+386,Horrific Assault,Gruul Aggro,31,0,5,0,5,0.0,16.1,0.0,0.0,0.23,SIDEBOARDS,STR
+413,Jewel Thief,Gruul Aggro,31,22,0,0,22,71.0,0.0,0.0,2.71,0.0,CREATURES,None
+439,Lead the Stampede,Gruul Aggro,31,11,0,0,11,35.5,0.0,0.0,0.74,0.0,OTHER SPELLS,None
+463,Malevolent Rumble,Gruul Aggro,31,18,0,0,18,58.1,0.0,0.0,1.81,0.0,OTHER SPELLS,None
+496,Monstrous Emergence,Gruul Aggro,31,0,3,0,3,0.0,9.7,0.0,0.0,0.19,SIDEBOARDS,STR
+501,Mountain,Gruul Aggro,31,25,0,0,25,80.6,0.0,0.0,1.65,0.0,LANDS,None
+508,Mwonvuli Acid-Moss,Gruul Aggro,31,13,1,0,14,41.9,3.2,0.0,1.58,0.1,OTHER SPELLS,STR
+530,Nylea's Disciple,Gruul Aggro,31,0,1,0,1,0.0,3.2,0.0,0.0,0.06,SIDEBOARDS,None
+532,Nyxborn Hydra,Gruul Aggro,31,18,0,0,18,58.1,0.0,0.0,1.29,0.0,CREATURES,None
+537,Oliphaunt,Gruul Aggro,31,2,0,0,2,6.5,0.0,0.0,0.1,0.0,CREATURES,None
+580,Primordial Pachyderm,Gruul Aggro,31,2,0,0,2,6.5,0.0,0.0,0.26,0.0,CREATURES,None
+585,Pulse of Murasa,Gruul Aggro,31,0,10,1,11,0.0,32.3,3.2,0.03,0.39,OTHER SPELLS,None
+588,Pyroblast,Gruul Aggro,31,0,3,0,3,0.0,9.7,0.0,0.0,0.19,SIDEBOARDS,A
+598,Ram Through,Gruul Aggro,31,17,1,0,18,54.8,3.2,0.0,1.32,0.1,OTHER SPELLS,STR
+618,Red Elemental Blast,Gruul Aggro,31,0,6,0,6,0.0,19.4,0.0,0.0,0.35,SIDEBOARDS,A
+621,Relic of Progenitus,Gruul Aggro,31,0,25,0,25,0.0,80.6,0.0,0.0,1.74,OTHER SPELLS,GH
+649,Sagu Wildling,Gruul Aggro,31,19,0,0,19,61.3,0.0,0.0,1.32,0.0,CREATURES,None
+662,Scattershot Archer,Gruul Aggro,31,0,9,0,9,0.0,29.0,0.0,0.0,0.29,CREATURES,BW
+708,Skred,Gruul Aggro,31,2,0,0,2,6.5,0.0,0.0,0.13,0.0,OTHER SPELLS,STR
+721,Snow-Covered Forest,Gruul Aggro,31,6,0,0,6,19.4,0.0,0.0,2.35,0.0,LANDS,None
+723,Snow-Covered Mountain,Gruul Aggro,31,6,0,0,6,19.4,0.0,0.0,0.32,0.0,LANDS,None
+729,Soul-Guide Lantern,Gruul Aggro,31,0,1,0,1,0.0,3.2,0.0,0.0,0.06,OTHER SPELLS,GH
+733,Spider Manifestation,Gruul Aggro,31,1,0,0,1,3.2,0.0,0.0,0.03,0.0,CREATURES,None
+757,Stone Rain,Gruul Aggro,31,2,0,0,2,6.5,0.0,0.0,0.13,0.0,OTHER SPELLS,STR
+763,Structural Distortion,Gruul Aggro,31,7,0,0,7,22.6,0.0,0.0,0.45,0.0,OTHER SPELLS,STR
+771,Suplex,Gruul Aggro,31,2,4,2,8,6.5,12.9,6.5,0.16,0.39,OTHER SPELLS,STR
+789,Temur Battle Rage,Gruul Aggro,31,13,0,0,13,41.9,0.0,0.0,0.42,0.0,OTHER SPELLS,None
+793,Thermokarst,Gruul Aggro,31,11,0,0,11,35.5,0.0,0.0,1.42,0.0,OTHER SPELLS,STR
+817,Tormod's Crypt,Gruul Aggro,31,0,3,0,3,0.0,9.7,0.0,0.0,0.19,SIDEBOARDS,GH
+851,Utopia Sprawl,Gruul Aggro,31,31,0,0,31,100.0,0.0,0.0,4.0,0.0,OTHER SPELLS,None
+857,Vandalblast,Gruul Aggro,31,0,20,0,20,0.0,64.5,0.0,0.0,1.13,OTHER SPELLS,STR
+876,Weather the Storm,Gruul Aggro,31,0,20,0,20,0.0,64.5,0.0,0.0,2.1,OTHER SPELLS,None
+882,Wild Growth,Gruul Aggro,31,31,0,0,31,100.0,0.0,0.0,2.97,0.0,OTHER SPELLS,None
+888,Wooded Ridgeline,Gruul Aggro,31,8,0,0,8,25.8,0.0,0.0,0.26,0.0,LANDS,None
+895,Writhing Chrysalis,Gruul Aggro,31,31,0,0,31,100.0,0.0,0.0,4.0,0.0,CREATURES,None
+897,You Meet in a Tavern,Gruul Aggro,31,2,0,0,2,6.5,0.0,0.0,0.06,0.0,OTHER SPELLS,None
+17,Ancestral Anger,Hot Dogs,2,2,0,0,2,100.0,0.0,0.0,4.0,0.0,OTHER SPELLS,None
+25,Apostle's Blessing,Hot Dogs,2,2,0,0,2,100.0,0.0,0.0,4.0,0.0,OTHER SPELLS,None
+39,Artifact Blast,Hot Dogs,2,0,1,0,1,0.0,50.0,0.0,0.0,1.0,SIDEBOARDS,A
+43,Assault Strobe,Hot Dogs,2,2,0,0,2,100.0,0.0,0.0,4.0,0.0,OTHER SPELLS,None
+103,Brute Force,Hot Dogs,2,0,0,1,1,0.0,0.0,50.0,1.0,1.0,OTHER SPELLS,None
+147,Crackling Cyclops,Hot Dogs,2,0,1,0,1,0.0,50.0,0.0,0.0,1.5,SIDEBOARDS,None
+148,Crash Through,Hot Dogs,2,1,0,0,1,50.0,0.0,0.0,2.0,0.0,OTHER SPELLS,None
+213,Dwarven Forge-Chanter,Hot Dogs,2,1,0,0,1,50.0,0.0,0.0,1.0,0.0,CREATURES,None
+264,Festival Crasher,Hot Dogs,2,2,0,0,2,100.0,0.0,0.0,4.0,0.0,CREATURES,None
+279,Flaring Pain,Hot Dogs,2,0,2,0,2,0.0,100.0,0.0,0.0,2.0,OTHER SPELLS,None
+307,Ghitu Amplifier,Hot Dogs,2,2,0,0,2,100.0,0.0,0.0,3.0,0.0,CREATURES,None
+379,Highway Robbery,Hot Dogs,2,1,0,0,1,50.0,0.0,0.0,0.5,0.0,OTHER SPELLS,None
+399,Immolating Souleater,Hot Dogs,2,0,1,0,1,0.0,50.0,0.0,0.0,1.0,SIDEBOARDS,None
+425,Kiln Fiend,Hot Dogs,2,2,0,0,2,100.0,0.0,0.0,4.0,0.0,CREATURES,None
+437,Lava Dart,Hot Dogs,2,2,0,0,2,100.0,0.0,0.0,3.5,0.0,OTHER SPELLS,STR
+465,Manamorphose,Hot Dogs,2,2,0,0,2,100.0,0.0,0.0,3.0,0.0,OTHER SPELLS,None
+501,Mountain,Hot Dogs,2,2,0,0,2,100.0,0.0,0.0,14.5,0.0,LANDS,None
+507,Mutagenic Growth,Hot Dogs,2,2,0,0,2,100.0,0.0,0.0,4.0,0.0,OTHER SPELLS,None
+588,Pyroblast,Hot Dogs,2,0,2,0,2,0.0,100.0,0.0,0.0,4.0,SIDEBOARDS,A
+612,Reckless Charge,Hot Dogs,2,1,0,0,1,50.0,0.0,0.0,2.0,0.0,OTHER SPELLS,None
+618,Red Elemental Blast,Hot Dogs,2,0,1,0,1,0.0,50.0,0.0,0.0,1.5,SIDEBOARDS,A
+636,Rite of Flame,Hot Dogs,2,2,0,0,2,100.0,0.0,0.0,4.0,0.0,OTHER SPELLS,None
+652,Sandstone Needle,Hot Dogs,2,1,0,0,1,50.0,0.0,0.0,1.0,0.0,LANDS,None
+705,Singe,Hot Dogs,2,0,2,0,2,0.0,100.0,0.0,0.0,1.0,SIDEBOARDS,STR
+785,Tectonic Hazard,Hot Dogs,2,0,1,0,1,0.0,50.0,0.0,0.0,1.0,OTHER SPELLS,BW
+789,Temur Battle Rage,Hot Dogs,2,1,0,0,1,50.0,0.0,0.0,1.0,0.0,OTHER SPELLS,None
+817,Tormod's Crypt,Hot Dogs,2,0,1,0,1,0.0,50.0,0.0,0.0,1.0,SIDEBOARDS,GH
+83,Blight Mamba,Infect,2,2,0,0,2,100.0,0.0,0.0,4.0,0.0,CREATURES,None
+92,Bojuka Bog,Infect,2,0,2,0,2,0.0,100.0,0.0,0.0,1.0,LANDS,GH
+152,Crop Rotation,Infect,2,0,2,0,2,0.0,100.0,0.0,0.0,2.0,OTHER SPELLS,None
+226,Embiggen,Infect,2,2,0,0,2,100.0,0.0,0.0,4.0,0.0,OTHER SPELLS,None
+235,Escape Tunnel,Infect,2,2,0,0,2,100.0,0.0,0.0,4.0,0.0,LANDS,None
+287,Forest,Infect,2,2,0,0,2,100.0,0.0,0.0,9.0,0.0,LANDS,None
+322,Glistener Elf,Infect,2,2,0,0,2,100.0,0.0,0.0,4.0,0.0,CREATURES,None
+327,Go Forth,Infect,2,2,0,0,2,100.0,0.0,0.0,4.0,0.0,OTHER SPELLS,None
+362,Gut Shot,Infect,2,0,2,0,2,0.0,100.0,0.0,0.0,3.0,SIDEBOARDS,STR
+376,Hickory Woodlot,Infect,2,2,0,0,2,100.0,0.0,0.0,4.0,0.0,LANDS,None
+396,Ichorclaw Myr,Infect,2,2,0,0,2,100.0,0.0,0.0,4.0,0.0,CREATURES,None
+447,Llanowar Augur,Infect,2,2,0,0,2,100.0,0.0,0.0,4.0,0.0,CREATURES,None
+482,Might of Old Krosa,Infect,2,2,0,0,2,100.0,0.0,0.0,4.0,0.0,OTHER SPELLS,None
+507,Mutagenic Growth,Infect,2,2,0,0,2,100.0,0.0,0.0,4.0,0.0,OTHER SPELLS,None
+517,Nature's Claim,Infect,2,0,2,0,2,0.0,100.0,0.0,0.0,3.0,SIDEBOARDS,STR
+601,Rancor,Infect,2,2,0,0,2,100.0,0.0,0.0,4.0,0.0,OTHER SPELLS,None
+662,Scattershot Archer,Infect,2,0,2,0,2,0.0,100.0,0.0,0.0,2.0,CREATURES,BW
+671,Seal of Strength,Infect,2,0,0,2,2,0.0,0.0,100.0,1.0,2.0,OTHER SPELLS,None
+718,Snakeskin Veil,Infect,2,2,0,0,2,100.0,0.0,0.0,4.0,0.0,OTHER SPELLS,None
+865,Vines of Vastwood,Infect,2,0,0,2,2,0.0,0.0,100.0,2.0,2.0,OTHER SPELLS,None
+84,Blood Fountain,Jeskai Midrange,1,1,0,0,1,100.0,0.0,0.0,1.0,0.0,OTHER SPELLS,None
+100,Breath Weapon,Jeskai Midrange,1,0,1,0,1,0.0,100.0,0.0,0.0,2.0,OTHER SPELLS,BW
+112,Cast Down,Jeskai Midrange,1,1,0,0,1,100.0,0.0,0.0,4.0,0.0,OTHER SPELLS,STR
+113,Cast into the Fire,Jeskai Midrange,1,0,1,0,1,0.0,100.0,0.0,0.0,2.0,OTHER SPELLS,STR
+128,Cleansing Wildfire,Jeskai Midrange,1,1,0,0,1,100.0,0.0,0.0,4.0,0.0,OTHER SPELLS,STR
+207,Drossforge Bridge,Jeskai Midrange,1,1,0,0,1,100.0,0.0,0.0,4.0,0.0,LANDS,None
+211,Duress,Jeskai Midrange,1,0,1,0,1,0.0,100.0,0.0,0.0,2.0,OTHER SPELLS,HD
+242,Eviscerator's Insight,Jeskai Midrange,1,1,0,0,1,100.0,0.0,0.0,2.0,0.0,OTHER SPELLS,None
+247,Extract a Confession,Jeskai Midrange,1,0,1,0,1,0.0,100.0,0.0,0.0,1.0,OTHER SPELLS,STR
+250,Faerie Macabre,Jeskai Midrange,1,0,1,0,1,0.0,100.0,0.0,0.0,1.0,CREATURES,GH
+256,Fanatical Offering,Jeskai Midrange,1,1,0,0,1,100.0,0.0,0.0,4.0,0.0,OTHER SPELLS,None
+287,Forest,Jeskai Midrange,1,1,0,0,1,100.0,0.0,0.0,2.0,0.0,LANDS,None
+395,Ichor Wellspring,Jeskai Midrange,1,1,0,0,1,100.0,0.0,0.0,4.0,0.0,OTHER SPELLS,None
+428,Krark-Clan Shaman,Jeskai Midrange,1,1,0,0,1,100.0,0.0,0.0,3.0,0.0,CREATURES,BW
+440,Lembas,Jeskai Midrange,1,1,0,0,1,100.0,0.0,0.0,2.0,0.0,OTHER SPELLS,None
+462,Makeshift Munitions,Jeskai Midrange,1,1,0,0,1,100.0,0.0,0.0,1.0,0.0,OTHER SPELLS,STR
+501,Mountain,Jeskai Midrange,1,1,0,0,1,100.0,0.0,0.0,1.0,0.0,LANDS,None
+524,Nihil Spellbomb,Jeskai Midrange,1,1,0,0,1,100.0,0.0,0.0,3.0,0.0,OTHER SPELLS,GH
+532,Nyxborn Hydra,Jeskai Midrange,1,1,0,0,1,100.0,0.0,0.0,1.0,0.0,CREATURES,None
+585,Pulse of Murasa,Jeskai Midrange,1,1,0,0,1,100.0,0.0,0.0,1.0,0.0,OTHER SPELLS,None
+588,Pyroblast,Jeskai Midrange,1,0,1,0,1,0.0,100.0,0.0,0.0,1.0,SIDEBOARDS,A
+618,Red Elemental Blast,Jeskai Midrange,1,0,1,0,1,0.0,100.0,0.0,0.0,1.0,SIDEBOARDS,A
+620,Refurbished Familiar,Jeskai Midrange,1,1,0,0,1,100.0,0.0,0.0,4.0,0.0,CREATURES,HD
+710,Slagwoods Bridge,Jeskai Midrange,1,1,0,0,1,100.0,0.0,0.0,4.0,0.0,LANDS,None
+764,Suffocating Fumes,Jeskai Midrange,1,1,0,0,1,100.0,0.0,0.0,1.0,0.0,OTHER SPELLS,BW
+774,Swamp,Jeskai Midrange,1,1,0,0,1,100.0,0.0,0.0,3.0,0.0,LANDS,None
+819,Toxin Analysis,Jeskai Midrange,1,1,0,0,1,100.0,0.0,0.0,1.0,0.0,OTHER SPELLS,None
+829,Troublemaker Ouphe,Jeskai Midrange,1,0,1,0,1,0.0,100.0,0.0,0.0,1.0,CREATURES,STR
+833,Twisted Landscape,Jeskai Midrange,1,1,0,0,1,100.0,0.0,0.0,4.0,0.0,LANDS,None
+857,Vandalblast,Jeskai Midrange,1,0,1,0,1,0.0,100.0,0.0,0.0,1.0,OTHER SPELLS,STR
+860,Vault of Whispers,Jeskai Midrange,1,1,0,0,1,100.0,0.0,0.0,2.0,0.0,LANDS,None
+876,Weather the Storm,Jeskai Midrange,1,0,1,0,1,0.0,100.0,0.0,0.0,3.0,OTHER SPELLS,None
+895,Writhing Chrysalis,Jeskai Midrange,1,1,0,0,1,100.0,0.0,0.0,4.0,0.0,CREATURES,None
+20,Ancient Grudge,Jund,7,0,2,0,2,0.0,28.6,0.0,0.0,0.29,SIDEBOARDS,STR
+84,Blood Fountain,Jund,7,5,0,0,5,71.4,0.0,0.0,1.14,0.0,OTHER SPELLS,None
+92,Bojuka Bog,Jund,7,1,0,0,1,14.3,0.0,0.0,0.14,0.0,LANDS,GH
+100,Breath Weapon,Jund,7,0,4,0,4,0.0,57.1,0.0,0.0,1.14,OTHER SPELLS,BW
+107,Call Damage Control,Jund,7,1,0,0,1,14.3,0.0,0.0,0.14,0.0,OTHER SPELLS,None
+108,Campfire,Jund,7,0,1,0,1,0.0,14.3,0.0,0.0,0.29,OTHER SPELLS,None
+112,Cast Down,Jund,7,7,0,0,7,100.0,0.0,0.0,4.0,0.0,OTHER SPELLS,STR
+113,Cast into the Fire,Jund,7,0,2,0,2,0.0,28.6,0.0,0.0,0.57,OTHER SPELLS,STR
+128,Cleansing Wildfire,Jund,7,7,0,0,7,100.0,0.0,0.0,4.0,0.0,OTHER SPELLS,STR
+158,Crypt Rats,Jund,7,1,0,0,1,14.3,0.0,0.0,0.14,0.0,CREATURES,BW
+163,Cut Down,Jund,7,0,1,0,1,0.0,14.3,0.0,0.0,0.43,OTHER SPELLS,STR
+207,Drossforge Bridge,Jund,7,7,0,0,7,100.0,0.0,0.0,4.0,0.0,LANDS,None
+211,Duress,Jund,7,0,5,0,5,0.0,71.4,0.0,0.0,2.14,OTHER SPELLS,HD
+242,Eviscerator's Insight,Jund,7,7,0,0,7,100.0,0.0,0.0,2.0,0.0,OTHER SPELLS,None
+247,Extract a Confession,Jund,7,0,1,0,1,0.0,14.3,0.0,0.0,0.14,OTHER SPELLS,STR
+250,Faerie Macabre,Jund,7,0,3,0,3,0.0,42.9,0.0,0.0,0.57,CREATURES,GH
+256,Fanatical Offering,Jund,7,6,0,0,6,85.7,0.0,0.0,3.14,0.0,OTHER SPELLS,None
+267,Fiery Cannonade,Jund,7,0,2,0,2,0.0,28.6,0.0,0.0,0.57,OTHER SPELLS,BW
+287,Forest,Jund,7,7,0,0,7,100.0,0.0,0.0,2.0,0.0,LANDS,None
+300,Galvanic Blast,Jund,7,1,0,0,1,14.3,0.0,0.0,0.43,0.0,OTHER SPELLS,STR
+315,Gixian Infiltrator,Jund,7,1,0,0,1,14.3,0.0,0.0,0.29,0.0,CREATURES,None
+328,Go for the Throat,Jund,7,1,0,0,1,14.3,0.0,0.0,0.14,0.0,OTHER SPELLS,STR
+375,Heritage Reclamation,Jund,7,1,0,0,1,14.3,0.0,0.0,0.14,0.0,OTHER SPELLS,STR
+395,Ichor Wellspring,Jund,7,7,0,0,7,100.0,0.0,0.0,3.43,0.0,OTHER SPELLS,None
+428,Krark-Clan Shaman,Jund,7,4,0,2,6,57.1,0.0,28.6,2.14,0.43,CREATURES,BW
+440,Lembas,Jund,7,7,0,0,7,100.0,0.0,0.0,2.29,0.0,OTHER SPELLS,None
+462,Makeshift Munitions,Jund,7,6,0,0,6,85.7,0.0,0.0,0.86,0.0,OTHER SPELLS,STR
+493,Moment's Peace,Jund,7,0,1,0,1,0.0,14.3,0.0,0.0,0.14,OTHER SPELLS,None
+501,Mountain,Jund,7,7,0,0,7,100.0,0.0,0.0,1.29,0.0,LANDS,None
+524,Nihil Spellbomb,Jund,7,5,0,2,7,71.4,0.0,28.6,3.0,0.29,OTHER SPELLS,GH
+532,Nyxborn Hydra,Jund,7,6,0,0,6,85.7,0.0,0.0,1.0,0.0,CREATURES,None
+585,Pulse of Murasa,Jund,7,5,0,0,5,71.4,0.0,0.0,0.71,0.0,OTHER SPELLS,None
+588,Pyroblast,Jund,7,0,5,0,5,0.0,71.4,0.0,0.0,1.86,SIDEBOARDS,A
+616,Reckoner's Bargain,Jund,7,1,0,0,1,14.3,0.0,0.0,0.57,0.0,OTHER SPELLS,None
+618,Red Elemental Blast,Jund,7,0,2,0,2,0.0,28.6,0.0,0.0,0.57,SIDEBOARDS,A
+620,Refurbished Familiar,Jund,7,7,0,0,7,100.0,0.0,0.0,4.0,0.0,CREATURES,HD
+710,Slagwoods Bridge,Jund,7,7,0,0,7,100.0,0.0,0.0,4.0,0.0,LANDS,None
+726,Snuff Out,Jund,7,1,0,0,1,14.3,0.0,0.0,0.14,0.0,OTHER SPELLS,STR
+764,Suffocating Fumes,Jund,7,1,0,0,1,14.3,0.0,0.0,0.14,0.0,OTHER SPELLS,BW
+774,Swamp,Jund,7,7,0,0,7,100.0,0.0,0.0,3.0,0.0,LANDS,None
+790,Terminate,Jund,7,0,1,0,1,0.0,14.3,0.0,0.0,0.14,SIDEBOARDS,STR
+816,Torch the Tower,Jund,7,1,1,0,2,14.3,14.3,0.0,0.29,0.14,OTHER SPELLS,STR
+819,Toxin Analysis,Jund,7,5,0,0,5,71.4,0.0,0.0,1.29,0.0,OTHER SPELLS,None
+829,Troublemaker Ouphe,Jund,7,0,4,1,5,0.0,57.1,14.3,0.14,1.43,CREATURES,STR
+833,Twisted Landscape,Jund,7,7,0,0,7,100.0,0.0,0.0,4.0,0.0,LANDS,None
+857,Vandalblast,Jund,7,0,3,0,3,0.0,42.9,0.0,0.0,0.57,OTHER SPELLS,STR
+860,Vault of Whispers,Jund,7,7,0,0,7,100.0,0.0,0.0,2.0,0.0,LANDS,None
+876,Weather the Storm,Jund,7,0,7,0,7,0.0,100.0,0.0,0.0,3.29,OTHER SPELLS,None
+895,Writhing Chrysalis,Jund,7,7,0,0,7,100.0,0.0,0.0,4.0,0.0,CREATURES,None
+19,Ancient Den,Mardu Aggro,3,2,0,0,2,66.7,0.0,0.0,1.67,0.0,LANDS,None
+80,Black Mage's Rod,Mardu Aggro,3,1,0,0,1,33.3,0.0,0.0,1.0,0.0,OTHER SPELLS,None
+84,Blood Fountain,Mardu Aggro,3,1,0,0,1,33.3,0.0,0.0,1.0,0.0,OTHER SPELLS,None
+92,Bojuka Bog,Mardu Aggro,3,1,0,0,1,33.3,0.0,0.0,0.33,0.0,LANDS,GH
+113,Cast into the Fire,Mardu Aggro,3,0,2,0,2,0.0,66.7,0.0,0.0,1.0,OTHER SPELLS,STR
+128,Cleansing Wildfire,Mardu Aggro,3,2,0,0,2,66.7,0.0,0.0,2.67,0.0,OTHER SPELLS,STR
+194,Dispatch,Mardu Aggro,3,2,0,0,2,66.7,0.0,0.0,2.67,0.0,OTHER SPELLS,STR
+198,Divest,Mardu Aggro,3,0,1,0,1,0.0,33.3,0.0,0.0,0.33,SIDEBOARDS,HD
+207,Drossforge Bridge,Mardu Aggro,3,3,0,0,3,100.0,0.0,0.0,3.67,0.0,LANDS,None
+211,Duress,Mardu Aggro,3,0,0,1,1,0.0,0.0,33.3,0.33,0.33,OTHER SPELLS,HD
+221,Electrickery,Mardu Aggro,3,0,1,0,1,0.0,33.3,0.0,0.0,1.0,OTHER SPELLS,BW
+246,Experimental Synthesizer,Mardu Aggro,3,2,0,0,2,66.7,0.0,0.0,2.67,0.0,OTHER SPELLS,None
+300,Galvanic Blast,Mardu Aggro,3,3,0,0,3,100.0,0.0,0.0,4.0,0.0,OTHER SPELLS,STR
+310,Giant's Boulder,Mardu Aggro,3,2,0,0,2,66.7,0.0,0.0,1.0,0.0,OTHER SPELLS,STR
+321,Glint Hawk,Mardu Aggro,3,3,0,0,3,100.0,0.0,0.0,4.0,0.0,CREATURES,None
+340,Goldmire Bridge,Mardu Aggro,3,2,0,0,2,66.7,0.0,0.0,2.33,0.0,LANDS,None
+344,Gorilla Shaman,Mardu Aggro,3,0,1,0,1,0.0,33.3,0.0,0.0,0.67,SIDEBOARDS,STR
+348,Great Furnace,Mardu Aggro,3,2,0,0,2,66.7,0.0,0.0,1.67,0.0,LANDS,None
+427,Kor Skyfisher,Mardu Aggro,3,3,0,0,3,100.0,0.0,0.0,4.0,0.0,CREATURES,None
+428,Krark-Clan Shaman,Mardu Aggro,3,0,0,1,1,0.0,0.0,33.3,0.33,0.67,CREATURES,BW
+440,Lembas,Mardu Aggro,3,2,0,0,2,66.7,0.0,0.0,2.33,0.0,OTHER SPELLS,None
+445,Lightning Bolt,Mardu Aggro,3,2,0,0,2,66.7,0.0,0.0,1.33,0.0,OTHER SPELLS,STR
+462,Makeshift Munitions,Mardu Aggro,3,1,0,1,2,33.3,0.0,33.3,0.67,0.33,OTHER SPELLS,STR
+476,Melded Moxite,Mardu Aggro,3,1,0,0,1,33.3,0.0,0.0,1.0,0.0,OTHER SPELLS,None
+501,Mountain,Mardu Aggro,3,2,0,0,2,66.7,0.0,0.0,2.0,0.0,LANDS,None
+510,Myr Enforcer,Mardu Aggro,3,1,0,0,1,33.3,0.0,0.0,0.33,0.0,CREATURES,None
+519,Navigator's Compass,Mardu Aggro,3,0,1,0,1,0.0,33.3,0.0,0.0,0.67,OTHER SPELLS,None
+524,Nihil Spellbomb,Mardu Aggro,3,1,2,0,3,33.3,66.7,0.0,0.33,1.67,OTHER SPELLS,GH
+574,Plains,Mardu Aggro,3,2,0,0,2,66.7,0.0,0.0,1.0,0.0,LANDS,None
+582,Prismatic Strands,Mardu Aggro,3,0,1,0,1,0.0,33.3,0.0,0.0,0.33,OTHER SPELLS,None
+586,Pursue the Past,Mardu Aggro,3,1,0,0,1,33.3,0.0,0.0,1.33,0.0,OTHER SPELLS,None
+588,Pyroblast,Mardu Aggro,3,0,3,0,3,0.0,100.0,0.0,0.0,3.33,SIDEBOARDS,A
+593,Ragged Short Spear,Mardu Aggro,3,1,0,0,1,33.3,0.0,0.0,1.33,0.0,OTHER SPELLS,None
+616,Reckoner's Bargain,Mardu Aggro,3,1,0,0,1,33.3,0.0,0.0,1.33,0.0,OTHER SPELLS,None
+620,Refurbished Familiar,Mardu Aggro,3,3,0,0,3,100.0,0.0,0.0,4.0,0.0,CREATURES,HD
+644,Rustvale Bridge,Mardu Aggro,3,3,0,0,3,100.0,0.0,0.0,4.0,0.0,LANDS,None
+689,Shattered Landscape,Mardu Aggro,3,1,0,0,1,33.3,0.0,0.0,0.33,0.0,LANDS,None
+720,Sneaky Snacker,Mardu Aggro,3,1,0,0,1,33.3,0.0,0.0,1.33,0.0,CREATURES,None
+748,Standard Bearer,Mardu Aggro,3,0,1,0,1,0.0,33.3,0.0,0.0,0.67,SIDEBOARDS,None
+774,Swamp,Mardu Aggro,3,2,0,0,2,66.7,0.0,0.0,1.67,0.0,LANDS,None
+802,Thraben Charm,Mardu Aggro,3,0,1,0,1,0.0,33.3,0.0,0.0,0.67,OTHER SPELLS,STR
+813,Tithing Blade,Mardu Aggro,3,1,2,0,3,33.3,66.7,0.0,1.33,1.33,OTHER SPELLS,STR
+819,Toxin Analysis,Mardu Aggro,3,0,1,0,1,0.0,33.3,0.0,0.0,0.67,OTHER SPELLS,None
+857,Vandalblast,Mardu Aggro,3,0,2,0,2,0.0,66.7,0.0,0.0,1.0,OTHER SPELLS,STR
+860,Vault of Whispers,Mardu Aggro,3,2,0,0,2,66.7,0.0,0.0,1.0,0.0,LANDS,None
+878,Well-Worn Spatula,Mardu Aggro,3,0,1,0,1,0.0,33.3,0.0,0.0,0.33,OTHER SPELLS,None
+7,Accursed Marauder,Mono Black Aggro,12,3,4,0,7,25.0,33.3,0.0,0.5,1.08,CREATURES,STR
+25,Apostle's Blessing,Mono Black Aggro,12,0,1,0,1,0.0,8.3,0.0,0.0,0.17,OTHER SPELLS,None
+87,Bloodthrone Vampire,Mono Black Aggro,12,7,0,0,7,58.3,0.0,0.0,2.08,0.0,CREATURES,None
+89,Blue Elemental Blast,Mono Black Aggro,12,0,1,0,1,0.0,8.3,0.0,0.0,0.17,SIDEBOARDS,A
+92,Bojuka Bog,Mono Black Aggro,12,6,0,0,6,50.0,0.0,0.0,1.08,0.0,LANDS,GH
+108,Campfire,Mono Black Aggro,12,0,1,0,1,0.0,8.3,0.0,0.0,0.17,OTHER SPELLS,None
+110,Carrion Feeder,Mono Black Aggro,12,7,0,0,7,58.3,0.0,0.0,2.33,0.0,CREATURES,None
+112,Cast Down,Mono Black Aggro,12,4,0,0,4,33.3,0.0,0.0,0.92,0.0,OTHER SPELLS,STR
+119,Chittering Rats,Mono Black Aggro,12,4,0,0,4,33.3,0.0,0.0,1.33,0.0,CREATURES,HD
+143,Contaminated Ground,Mono Black Aggro,12,0,1,0,1,0.0,8.3,0.0,0.0,0.17,SIDEBOARDS,STR
+145,Corrupted Conviction,Mono Black Aggro,12,3,0,0,3,25.0,0.0,0.0,0.58,0.0,OTHER SPELLS,None
+157,Crypt Incursion,Mono Black Aggro,12,0,3,0,3,0.0,25.0,0.0,0.0,0.5,OTHER SPELLS,GH
+158,Crypt Rats,Mono Black Aggro,12,2,0,2,4,16.7,0.0,16.7,0.58,0.17,CREATURES,BW
+161,Cuombajj Witches,Mono Black Aggro,12,4,0,0,4,33.3,0.0,0.0,1.33,0.0,CREATURES,STR
+164,Dark Ritual,Mono Black Aggro,12,3,0,0,3,25.0,0.0,0.0,0.67,0.0,OTHER SPELLS,None
+168,Dauthi Slayer,Mono Black Aggro,12,1,0,0,1,8.3,0.0,0.0,0.25,0.0,CREATURES,None
+176,Defile,Mono Black Aggro,12,5,0,0,5,41.7,0.0,0.0,1.67,0.0,OTHER SPELLS,STR
+195,Dispel,Mono Black Aggro,12,0,0,1,1,0.0,0.0,8.3,0.17,0.17,OTHER SPELLS,A
+208,Drown in Sorrow,Mono Black Aggro,12,0,7,0,7,0.0,58.3,0.0,0.0,1.17,OTHER SPELLS,BW
+211,Duress,Mono Black Aggro,12,3,2,1,6,25.0,16.7,8.3,0.92,0.67,OTHER SPELLS,HD
+244,Exhume,Mono Black Aggro,12,2,0,0,2,16.7,0.0,0.0,0.5,0.0,OTHER SPELLS,None
+247,Extract a Confession,Mono Black Aggro,12,0,5,0,5,0.0,41.7,0.0,0.0,0.92,OTHER SPELLS,STR
+250,Faerie Macabre,Mono Black Aggro,12,1,1,3,5,8.3,8.3,25.0,0.67,0.42,CREATURES,GH
+281,Fling,Mono Black Aggro,12,1,0,0,1,8.3,0.0,0.0,0.08,0.0,OTHER SPELLS,STR
+347,Gray Merchant of Asphodel,Mono Black Aggro,12,5,0,0,5,41.7,0.0,0.0,1.67,0.0,CREATURES,None
+350,Greedy Freebooter,Mono Black Aggro,12,1,0,0,1,8.3,0.0,0.0,0.33,0.0,CREATURES,None
+402,Infestation Sage,Mono Black Aggro,12,7,0,0,7,58.3,0.0,0.0,2.25,0.0,CREATURES,None
+471,Mask of Law and Grace,Mono Black Aggro,12,0,1,0,1,0.0,8.3,0.0,0.0,0.17,SIDEBOARDS,None
+480,Mesmeric Fiend,Mono Black Aggro,12,0,6,0,6,0.0,50.0,0.0,0.0,1.42,CREATURES,HD
+498,Mortician Beetle,Mono Black Aggro,12,7,0,0,7,58.3,0.0,0.0,2.33,0.0,CREATURES,None
+503,Mukotai Ambusher,Mono Black Aggro,12,1,0,0,1,8.3,0.0,0.0,0.33,0.0,CREATURES,None
+521,Nested Shambler,Mono Black Aggro,12,7,0,0,7,58.3,0.0,0.0,2.33,0.0,CREATURES,None
+523,Nezumi Linkbreaker,Mono Black Aggro,12,7,0,0,7,58.3,0.0,0.0,2.25,0.0,CREATURES,None
+524,Nihil Spellbomb,Mono Black Aggro,12,0,4,0,4,0.0,33.3,0.0,0.0,0.5,OTHER SPELLS,GH
+549,Oubliette,Mono Black Aggro,12,1,0,0,1,8.3,0.0,0.0,0.17,0.0,OTHER SPELLS,STR
+562,Perigee Beckoner,Mono Black Aggro,12,1,0,1,2,8.3,0.0,8.3,0.58,0.08,CREATURES,None
+566,Pestilence,Mono Black Aggro,12,4,0,0,4,33.3,0.0,0.0,0.33,0.0,OTHER SPELLS,BW
+602,Raven of Fell Omens,Mono Black Aggro,12,1,0,0,1,8.3,0.0,0.0,0.33,0.0,CREATURES,None
+610,Reaping the Graves,Mono Black Aggro,12,2,0,0,2,16.7,0.0,0.0,0.33,0.0,OTHER SPELLS,None
+635,Rite of Consumption,Mono Black Aggro,12,6,0,0,6,50.0,0.0,0.0,1.0,0.0,OTHER SPELLS,None
+640,Rotten Reunion,Mono Black Aggro,12,0,6,0,6,0.0,50.0,0.0,0.0,1.33,SIDEBOARDS,GH
+647,Sadistic Glee,Mono Black Aggro,12,3,0,0,3,25.0,0.0,0.0,0.5,0.0,OTHER SPELLS,None
+659,Scarblade's Malice,Mono Black Aggro,12,1,0,0,1,8.3,0.0,0.0,0.17,0.0,OTHER SPELLS,None
+685,Shadow Alley Denizen,Mono Black Aggro,12,1,0,0,1,8.3,0.0,0.0,0.17,0.0,CREATURES,None
+686,Shambling Ghast,Mono Black Aggro,12,5,0,1,6,41.7,0.0,8.3,1.58,0.17,CREATURES,None
+701,Sign in Blood,Mono Black Aggro,12,4,0,0,4,33.3,0.0,0.0,1.33,0.0,OTHER SPELLS,None
+726,Snuff Out,Mono Black Aggro,12,5,2,0,7,41.7,16.7,0.0,1.0,0.33,OTHER SPELLS,STR
+738,Spinning Darkness,Mono Black Aggro,12,0,2,0,2,0.0,16.7,0.0,0.0,0.17,OTHER SPELLS,STR
+764,Suffocating Fumes,Mono Black Aggro,12,0,2,0,2,0.0,16.7,0.0,0.0,0.42,OTHER SPELLS,BW
+770,Supernatural Stamina,Mono Black Aggro,12,7,0,0,7,58.3,0.0,0.0,2.0,0.0,OTHER SPELLS,None
+774,Swamp,Mono Black Aggro,12,12,0,0,12,100.0,0.0,0.0,15.42,0.0,LANDS,None
+778,Sylvok Lifestaff,Mono Black Aggro,12,0,5,0,5,0.0,41.7,0.0,0.0,0.67,SIDEBOARDS,None
+789,Temur Battle Rage,Mono Black Aggro,12,1,0,0,1,8.3,0.0,0.0,0.08,0.0,OTHER SPELLS,None
+794,Thorn of the Black Rose,Mono Black Aggro,12,4,1,0,5,33.3,8.3,0.0,0.67,0.33,CREATURES,None
+813,Tithing Blade,Mono Black Aggro,12,4,0,0,4,33.3,0.0,0.0,1.0,0.0,OTHER SPELLS,STR
+819,Toxin Analysis,Mono Black Aggro,12,0,1,1,2,0.0,8.3,8.3,0.25,0.25,OTHER SPELLS,None
+820,Tragic Slip,Mono Black Aggro,12,0,4,2,6,0.0,33.3,16.7,0.25,1.0,OTHER SPELLS,STR
+826,Trespasser's Curse,Mono Black Aggro,12,0,3,0,3,0.0,25.0,0.0,0.0,0.58,SIDEBOARDS,None
+828,Troll of Khazad-dûm,Mono Black Aggro,12,5,0,0,5,41.7,0.0,0.0,1.67,0.0,CREATURES,None
+839,Unearth,Mono Black Aggro,12,4,0,0,4,33.3,0.0,0.0,0.92,0.0,OTHER SPELLS,None
+841,Unexpected Fangs,Mono Black Aggro,12,0,3,0,3,0.0,25.0,0.0,0.0,0.5,OTHER SPELLS,None
+856,Vampiric Link,Mono Black Aggro,12,0,3,0,3,0.0,25.0,0.0,0.0,0.42,SIDEBOARDS,None
+863,Vermin Gorger,Mono Black Aggro,12,0,1,0,1,0.0,8.3,0.0,0.0,0.17,SIDEBOARDS,None
+864,Village Rites,Mono Black Aggro,12,7,0,0,7,58.3,0.0,0.0,2.17,0.0,OTHER SPELLS,None
+885,Witch's Cottage,Mono Black Aggro,12,4,0,0,4,33.3,0.0,0.0,0.92,0.0,LANDS,None
+892,Wrench Mind,Mono Black Aggro,12,0,3,0,3,0.0,25.0,0.0,0.0,0.75,SIDEBOARDS,HD
+24,Annul,Mono Blue Aggro,36,0,32,0,32,0.0,88.9,0.0,0.0,3.0,SIDEBOARDS,A
+37,Arms of Hadar,Mono Blue Aggro,36,0,2,0,2,0.0,5.6,0.0,0.0,0.11,OTHER SPELLS,BW
+38,Artful Dodge,Mono Blue Aggro,36,3,1,0,4,8.3,2.8,0.0,0.17,0.03,OTHER SPELLS,None
+54,Baleful Strix,Mono Blue Aggro,36,1,0,0,1,2.8,0.0,0.0,0.11,0.0,CREATURES,None
+88,Blossombind,Mono Blue Aggro,36,0,1,0,1,0.0,2.8,0.0,0.0,0.03,SIDEBOARDS,None
+89,Blue Elemental Blast,Mono Blue Aggro,36,0,32,0,32,0.0,88.9,0.0,0.0,2.83,SIDEBOARDS,A
+94,Boomerang,Mono Blue Aggro,36,1,0,0,1,2.8,0.0,0.0,0.11,0.0,OTHER SPELLS,None
+98,Brainstorm,Mono Blue Aggro,36,27,0,0,27,75.0,0.0,0.0,3.0,0.0,OTHER SPELLS,None
+102,Brinebarrow Intruder,Mono Blue Aggro,36,9,0,0,9,25.0,0.0,0.0,0.83,0.0,CREATURES,None
+112,Cast Down,Mono Blue Aggro,36,2,0,0,2,5.6,0.0,0.0,0.17,0.0,OTHER SPELLS,STR
+141,Contaminated Aquifer,Mono Blue Aggro,36,2,0,0,2,5.6,0.0,0.0,0.22,0.0,LANDS,None
+146,Counterspell,Mono Blue Aggro,36,36,0,0,36,100.0,0.0,0.0,4.0,0.0,OTHER SPELLS,A
+156,Cryoshatter,Mono Blue Aggro,36,5,0,2,7,13.9,0.0,5.6,0.58,0.06,OTHER SPELLS,STR
+159,Cryptic Serpent,Mono Blue Aggro,36,27,0,0,27,75.0,0.0,0.0,3.0,0.0,CREATURES,None
+173,Deem Inferior,Mono Blue Aggro,36,21,0,0,21,58.3,0.0,0.0,1.56,0.0,OTHER SPELLS,None
+174,Deep Analysis,Mono Blue Aggro,36,19,0,0,19,52.8,0.0,0.0,0.56,0.0,OTHER SPELLS,None
+178,Delver of Secrets,Mono Blue Aggro,36,27,0,0,27,75.0,0.0,0.0,3.0,0.0,CREATURES,None
+180,Deprive,Mono Blue Aggro,36,2,0,0,2,5.6,0.0,0.0,0.08,0.0,OTHER SPELLS,A
+195,Dispel,Mono Blue Aggro,36,16,7,7,30,44.4,19.4,19.4,1.39,0.58,OTHER SPELLS,A
+200,Dragon Wings,Mono Blue Aggro,36,0,1,0,1,0.0,2.8,0.0,0.0,0.03,SIDEBOARDS,None
+218,Echoing Truth,Mono Blue Aggro,36,0,2,0,2,0.0,5.6,0.0,0.0,0.14,OTHER SPELLS,None
+232,Envelop,Mono Blue Aggro,36,0,19,0,19,0.0,52.8,0.0,0.0,0.81,OTHER SPELLS,A
+248,Fade Away,Mono Blue Aggro,36,0,1,0,1,0.0,2.8,0.0,0.0,0.06,SIDEBOARDS,BW
+251,Faerie Miscreant,Mono Blue Aggro,36,8,0,0,8,22.2,0.0,0.0,0.89,0.0,CREATURES,None
+252,Faerie Seer,Mono Blue Aggro,36,9,0,0,9,25.0,0.0,0.0,1.0,0.0,CREATURES,None
+284,Force Spike,Mono Blue Aggro,36,8,0,0,8,22.2,0.0,0.0,0.64,0.0,OTHER SPELLS,A
+362,Gut Shot,Mono Blue Aggro,36,0,24,0,24,0.0,66.7,0.0,0.0,1.81,SIDEBOARDS,STR
+368,Harrier Strix,Mono Blue Aggro,36,7,0,0,7,19.4,0.0,0.0,0.39,0.0,CREATURES,None
+388,Humbling Elder,Mono Blue Aggro,36,2,0,0,2,5.6,0.0,0.0,0.11,0.0,CREATURES,None
+390,Hydroblast,Mono Blue Aggro,36,0,32,0,32,0.0,88.9,0.0,0.0,2.92,SIDEBOARDS,A
+407,Island,Mono Blue Aggro,36,36,0,0,36,100.0,0.0,0.0,16.22,0.0,LANDS,None
+455,Lórien Revealed,Mono Blue Aggro,36,29,0,0,29,80.6,0.0,0.0,3.19,0.0,OTHER SPELLS,None
+477,Memory Lapse,Mono Blue Aggro,36,1,0,0,1,2.8,0.0,0.0,0.06,0.0,OTHER SPELLS,A
+479,Mental Note,Mono Blue Aggro,36,27,0,0,27,75.0,0.0,0.0,3.0,0.0,OTHER SPELLS,None
+497,Moon-Circuit Hacker,Mono Blue Aggro,36,9,0,0,9,25.0,0.0,0.0,1.0,0.0,CREATURES,None
+506,Murmuring Mystic,Mono Blue Aggro,36,8,13,2,23,22.2,36.1,5.6,0.47,0.67,CREATURES,None
+525,Ninja of the Deep Hours,Mono Blue Aggro,36,9,0,0,9,25.0,0.0,0.0,0.97,0.0,CREATURES,None
+534,Of One Mind,Mono Blue Aggro,36,7,0,0,7,19.4,0.0,0.0,0.72,0.0,OTHER SPELLS,None
+571,Piracy Charm,Mono Blue Aggro,36,0,2,0,2,0.0,5.6,0.0,0.0,0.11,SIDEBOARDS,HD
+573,Pixie Illusionist,Mono Blue Aggro,36,1,0,0,1,2.8,0.0,0.0,0.08,0.0,CREATURES,None
+575,Plunder the Trollshaws,Mono Blue Aggro,36,2,0,0,2,5.6,0.0,0.0,0.06,0.0,OTHER SPELLS,None
+577,Ponder,Mono Blue Aggro,36,27,0,0,27,75.0,0.0,0.0,2.22,0.0,OTHER SPELLS,None
+621,Relic of Progenitus,Mono Blue Aggro,36,0,4,0,4,0.0,11.1,0.0,0.0,0.25,OTHER SPELLS,GH
+670,Sea's Claim,Mono Blue Aggro,36,0,1,0,1,0.0,2.8,0.0,0.0,0.06,SIDEBOARDS,STR
+684,Sewer-veillance Cam,Mono Blue Aggro,36,8,0,0,8,22.2,0.0,0.0,0.61,0.0,OTHER SPELLS,None
+711,Sleep of the Dead,Mono Blue Aggro,36,25,0,0,25,69.4,0.0,0.0,1.36,0.0,OTHER SPELLS,None
+716,Smoke Shroud,Mono Blue Aggro,36,1,0,0,1,2.8,0.0,0.0,0.03,0.0,OTHER SPELLS,None
+719,Snap,Mono Blue Aggro,36,1,0,0,1,2.8,0.0,0.0,0.08,0.0,OTHER SPELLS,None
+726,Snuff Out,Mono Blue Aggro,36,2,0,0,2,5.6,0.0,0.0,0.22,0.0,OTHER SPELLS,STR
+731,Spell Pierce,Mono Blue Aggro,36,11,0,0,11,30.6,0.0,0.0,0.53,0.0,OTHER SPELLS,A
+732,Spellstutter Sprite,Mono Blue Aggro,36,9,0,0,9,25.0,0.0,0.0,1.0,0.0,CREATURES,A
+743,Spreading Seas,Mono Blue Aggro,36,0,2,0,2,0.0,5.6,0.0,0.0,0.11,SIDEBOARDS,STR
+751,Steel Sabotage,Mono Blue Aggro,36,0,14,0,14,0.0,38.9,0.0,0.0,1.08,SIDEBOARDS,A
+759,Stormbound Geist,Mono Blue Aggro,36,0,1,0,1,0.0,2.8,0.0,0.0,0.06,SIDEBOARDS,None
+794,Thorn of the Black Rose,Mono Blue Aggro,36,2,0,0,2,5.6,0.0,0.0,0.11,0.0,CREATURES,None
+799,Thought Scour,Mono Blue Aggro,36,27,0,0,27,75.0,0.0,0.0,3.0,0.0,OTHER SPELLS,None
+814,Tolarian Terror,Mono Blue Aggro,36,27,0,0,27,75.0,0.0,0.0,3.0,0.0,CREATURES,None
+817,Tormod's Crypt,Mono Blue Aggro,36,0,1,0,1,0.0,2.8,0.0,0.0,0.08,SIDEBOARDS,GH
+836,Unable to Scream,Mono Blue Aggro,36,0,2,0,2,0.0,5.6,0.0,0.0,0.11,SIDEBOARDS,STR
+845,Unsummon,Mono Blue Aggro,36,1,0,0,1,2.8,0.0,0.0,0.08,0.0,OTHER SPELLS,None
+859,Vapor Snag,Mono Blue Aggro,36,3,0,0,3,8.3,0.0,0.0,0.17,0.0,OTHER SPELLS,None
+866,Viridian Longbow,Mono Blue Aggro,36,0,1,0,1,0.0,2.8,0.0,0.0,0.03,OTHER SPELLS,STR
+886,Witness Protection,Mono Blue Aggro,36,0,1,0,1,0.0,2.8,0.0,0.0,0.06,SIDEBOARDS,None
+1,Abandon Attachments,Mono Blue Terror,23,1,0,0,1,4.3,0.0,0.0,0.13,0.0,OTHER SPELLS,None
+24,Annul,Mono Blue Terror,23,0,23,0,23,0.0,100.0,0.0,0.0,3.87,SIDEBOARDS,A
+38,Artful Dodge,Mono Blue Terror,23,11,0,0,11,47.8,0.0,0.0,0.91,0.0,OTHER SPELLS,None
+89,Blue Elemental Blast,Mono Blue Terror,23,0,21,0,21,0.0,91.3,0.0,0.0,3.17,SIDEBOARDS,A
+98,Brainstorm,Mono Blue Terror,23,23,0,0,23,100.0,0.0,0.0,4.0,0.0,OTHER SPELLS,None
+108,Campfire,Mono Blue Terror,23,0,1,0,1,0.0,4.3,0.0,0.0,0.04,OTHER SPELLS,None
+146,Counterspell,Mono Blue Terror,23,23,0,0,23,100.0,0.0,0.0,4.0,0.0,OTHER SPELLS,A
+159,Cryptic Serpent,Mono Blue Terror,23,23,0,0,23,100.0,0.0,0.0,3.91,0.0,CREATURES,None
+173,Deem Inferior,Mono Blue Terror,23,19,0,0,19,82.6,0.0,0.0,1.74,0.0,OTHER SPELLS,None
+174,Deep Analysis,Mono Blue Terror,23,9,0,0,9,39.1,0.0,0.0,0.48,0.0,OTHER SPELLS,None
+178,Delver of Secrets,Mono Blue Terror,23,2,0,0,2,8.7,0.0,0.0,0.17,0.0,CREATURES,None
+180,Deprive,Mono Blue Terror,23,6,2,0,8,26.1,8.7,0.0,0.26,0.17,OTHER SPELLS,A
+195,Dispel,Mono Blue Terror,23,21,1,0,22,91.3,4.3,0.0,2.78,0.09,OTHER SPELLS,A
+218,Echoing Truth,Mono Blue Terror,23,1,0,0,1,4.3,0.0,0.0,0.04,0.0,OTHER SPELLS,None
+232,Envelop,Mono Blue Terror,23,0,8,0,8,0.0,34.8,0.0,0.0,0.52,OTHER SPELLS,A
+284,Force Spike,Mono Blue Terror,23,6,0,0,6,26.1,0.0,0.0,0.96,0.0,OTHER SPELLS,A
+362,Gut Shot,Mono Blue Terror,23,0,21,0,21,0.0,91.3,0.0,0.0,3.13,SIDEBOARDS,STR
+390,Hydroblast,Mono Blue Terror,23,0,20,0,20,0.0,87.0,0.0,0.0,3.13,SIDEBOARDS,A
+407,Island,Mono Blue Terror,23,23,0,0,23,100.0,0.0,0.0,15.0,0.0,LANDS,None
+455,Lórien Revealed,Mono Blue Terror,23,23,0,0,23,100.0,0.0,0.0,4.0,0.0,OTHER SPELLS,None
+479,Mental Note,Mono Blue Terror,23,23,0,0,23,100.0,0.0,0.0,3.96,0.0,OTHER SPELLS,None
+506,Murmuring Mystic,Mono Blue Terror,23,13,0,0,13,56.5,0.0,0.0,1.0,0.0,CREATURES,None
+571,Piracy Charm,Mono Blue Terror,23,0,1,0,1,0.0,4.3,0.0,0.0,0.13,SIDEBOARDS,HD
+575,Plunder the Trollshaws,Mono Blue Terror,23,2,0,0,2,8.7,0.0,0.0,0.13,0.0,OTHER SPELLS,None
+577,Ponder,Mono Blue Terror,23,22,0,0,22,95.7,0.0,0.0,3.43,0.0,OTHER SPELLS,None
+578,Preordain,Mono Blue Terror,23,13,0,0,13,56.5,0.0,0.0,1.96,0.0,OTHER SPELLS,None
+711,Sleep of the Dead,Mono Blue Terror,23,23,0,0,23,100.0,0.0,0.0,1.96,0.0,OTHER SPELLS,None
+720,Sneaky Snacker,Mono Blue Terror,23,2,0,0,2,8.7,0.0,0.0,0.35,0.0,CREATURES,None
+729,Soul-Guide Lantern,Mono Blue Terror,23,0,1,0,1,0.0,4.3,0.0,0.0,0.17,OTHER SPELLS,GH
+731,Spell Pierce,Mono Blue Terror,23,6,0,0,6,26.1,0.0,0.0,0.43,0.0,OTHER SPELLS,A
+743,Spreading Seas,Mono Blue Terror,23,0,3,0,3,0.0,13.0,0.0,0.0,0.43,SIDEBOARDS,STR
+751,Steel Sabotage,Mono Blue Terror,23,0,2,0,2,0.0,8.7,0.0,0.0,0.13,SIDEBOARDS,A
+799,Thought Scour,Mono Blue Terror,23,23,0,0,23,100.0,0.0,0.0,4.0,0.0,OTHER SPELLS,None
+814,Tolarian Terror,Mono Blue Terror,23,23,0,0,23,100.0,0.0,0.0,4.0,0.0,CREATURES,None
+832,Twinned Vision,Mono Blue Terror,23,2,0,0,2,8.7,0.0,0.0,0.3,0.0,OTHER SPELLS,None
+859,Vapor Snag,Mono Blue Terror,23,1,0,0,1,4.3,0.0,0.0,0.09,0.0,OTHER SPELLS,None
+28,Arbor Elf,Mono Green Aggro,2,1,0,0,1,50.0,0.0,0.0,2.0,0.0,CREATURES,None
+48,Avacyn's Pilgrim,Mono Green Aggro,2,0,1,0,1,0.0,50.0,0.0,0.0,1.0,SIDEBOARDS,None
+49,Avenging Hunter,Mono Green Aggro,2,1,0,0,1,50.0,0.0,0.0,2.0,0.0,CREATURES,None
+130,Cloakwood Swarmkeeper,Mono Green Aggro,2,1,0,0,1,50.0,0.0,0.0,2.0,0.0,CREATURES,None
+209,Druid's Deliverance,Mono Green Aggro,2,0,1,0,1,0.0,50.0,0.0,0.0,0.5,SIDEBOARDS,None
+216,Echoing Courage,Mono Green Aggro,2,1,0,0,1,50.0,0.0,0.0,2.0,0.0,OTHER SPELLS,None
+225,Elvish Mystic,Mono Green Aggro,2,1,0,0,1,50.0,0.0,0.0,1.0,0.0,CREATURES,None
+233,Ephemerate,Mono Green Aggro,2,1,0,0,1,50.0,0.0,0.0,1.0,0.0,OTHER SPELLS,None
+235,Escape Tunnel,Mono Green Aggro,2,1,0,0,1,50.0,0.0,0.0,1.0,0.0,LANDS,None
+276,Fists of Ironwood,Mono Green Aggro,2,1,0,0,1,50.0,0.0,0.0,2.0,0.0,OTHER SPELLS,None
+287,Forest,Mono Green Aggro,2,2,0,0,2,100.0,0.0,0.0,12.0,0.0,LANDS,None
+304,Generous Ent,Mono Green Aggro,2,1,0,0,1,50.0,0.0,0.0,2.0,0.0,CREATURES,None
+319,Glimmer Bairn,Mono Green Aggro,2,1,0,0,1,50.0,0.0,0.0,2.0,0.0,CREATURES,None
+343,Goliath Paladin,Mono Green Aggro,2,1,0,0,1,50.0,0.0,0.0,2.0,0.0,CREATURES,None
+375,Heritage Reclamation,Mono Green Aggro,2,0,1,0,1,0.0,50.0,0.0,0.0,1.0,OTHER SPELLS,STR
+412,Jaspera Sentinel,Mono Green Aggro,2,1,0,0,1,50.0,0.0,0.0,2.0,0.0,CREATURES,None
+424,Khalni Garden,Mono Green Aggro,2,1,0,0,1,50.0,0.0,0.0,2.0,0.0,LANDS,None
+439,Lead the Stampede,Mono Green Aggro,2,1,0,0,1,50.0,0.0,0.0,1.0,0.0,OTHER SPELLS,None
+460,Magnify,Mono Green Aggro,2,0,1,0,1,0.0,50.0,0.0,0.0,1.5,SIDEBOARDS,None
+473,Masked Vandal,Mono Green Aggro,2,0,1,0,1,0.0,50.0,0.0,0.0,1.0,CREATURES,STR
+483,Might of the Masses,Mono Green Aggro,2,2,0,0,2,100.0,0.0,0.0,2.5,0.0,OTHER SPELLS,None
+561,Pegasus Guardian,Mono Green Aggro,2,1,0,0,1,50.0,0.0,0.0,2.0,0.0,CREATURES,None
+574,Plains,Mono Green Aggro,2,1,0,0,1,50.0,0.0,0.0,0.5,0.0,LANDS,None
+579,Priest of Titania,Mono Green Aggro,2,1,0,0,1,50.0,0.0,0.0,2.0,0.0,CREATURES,None
+580,Primordial Pachyderm,Mono Green Aggro,2,0,1,0,1,0.0,50.0,0.0,0.0,2.0,CREATURES,None
+582,Prismatic Strands,Mono Green Aggro,2,0,1,0,1,0.0,50.0,0.0,0.0,1.5,OTHER SPELLS,None
+589,Quirion Ranger,Mono Green Aggro,2,1,0,0,1,50.0,0.0,0.0,2.0,0.0,CREATURES,None
+591,Radiant Grove,Mono Green Aggro,2,1,0,0,1,50.0,0.0,0.0,0.5,0.0,LANDS,None
+598,Ram Through,Mono Green Aggro,2,0,1,0,1,0.0,50.0,0.0,0.0,1.5,OTHER SPELLS,STR
+601,Rancor,Mono Green Aggro,2,1,0,0,1,50.0,0.0,0.0,1.0,0.0,OTHER SPELLS,None
+651,Salt Road Packbeast,Mono Green Aggro,2,1,0,0,1,50.0,0.0,0.0,1.5,0.0,CREATURES,None
+655,Saproling Migration,Mono Green Aggro,2,1,0,0,1,50.0,0.0,0.0,2.0,0.0,OTHER SPELLS,None
+660,Scatter the Seeds,Mono Green Aggro,2,1,0,0,1,50.0,0.0,0.0,2.0,0.0,OTHER SPELLS,None
+736,Spidersilk Armor,Mono Green Aggro,2,0,1,0,1,0.0,50.0,0.0,0.0,1.0,SIDEBOARDS,None
+745,Sprout,Mono Green Aggro,2,1,0,0,1,50.0,0.0,0.0,1.5,0.0,OTHER SPELLS,None
+746,Sprout Swarm,Mono Green Aggro,2,1,0,0,1,50.0,0.0,0.0,2.0,0.0,OTHER SPELLS,None
+748,Standard Bearer,Mono Green Aggro,2,0,1,0,1,0.0,50.0,0.0,0.0,1.0,SIDEBOARDS,None
+802,Thraben Charm,Mono Green Aggro,2,0,1,0,1,0.0,50.0,0.0,0.0,1.0,OTHER SPELLS,STR
+865,Vines of Vastwood,Mono Green Aggro,2,1,0,0,1,50.0,0.0,0.0,1.5,0.0,OTHER SPELLS,None
+869,Vitality Charm,Mono Green Aggro,2,1,0,0,1,50.0,0.0,0.0,1.0,0.0,OTHER SPELLS,None
+876,Weather the Storm,Mono Green Aggro,2,0,1,0,1,0.0,50.0,0.0,0.0,2.0,OTHER SPELLS,None
+884,Winding Way,Mono Green Aggro,2,1,0,0,1,50.0,0.0,0.0,2.0,0.0,OTHER SPELLS,None
+9,Adventurer's Inn,Orzhov Aggro,7,1,0,0,1,14.3,0.0,0.0,0.14,0.0,LANDS,None
+19,Ancient Den,Orzhov Aggro,7,7,0,0,7,100.0,0.0,0.0,3.86,0.0,LANDS,None
+37,Arms of Hadar,Orzhov Aggro,7,0,7,0,7,0.0,100.0,0.0,0.0,1.71,OTHER SPELLS,BW
+84,Blood Fountain,Orzhov Aggro,7,2,0,0,2,28.6,0.0,0.0,0.29,0.0,OTHER SPELLS,None
+92,Bojuka Bog,Orzhov Aggro,7,6,0,0,6,85.7,0.0,0.0,1.29,0.0,LANDS,GH
+108,Campfire,Orzhov Aggro,7,0,1,0,1,0.0,14.3,0.0,0.0,0.29,OTHER SPELLS,None
+123,Circle of Protection: Blue,Orzhov Aggro,7,0,2,0,2,0.0,28.6,0.0,0.0,0.29,SIDEBOARDS,None
+125,Circle of Protection: Red,Orzhov Aggro,7,0,3,0,3,0.0,42.9,0.0,0.0,0.43,SIDEBOARDS,None
+143,Contaminated Ground,Orzhov Aggro,7,0,1,0,1,0.0,14.3,0.0,0.0,0.14,SIDEBOARDS,STR
+163,Cut Down,Orzhov Aggro,7,2,0,0,2,28.6,0.0,0.0,0.57,0.0,OTHER SPELLS,STR
+194,Dispatch,Orzhov Aggro,7,7,0,0,7,100.0,0.0,0.0,4.0,0.0,OTHER SPELLS,STR
+211,Duress,Orzhov Aggro,7,0,4,0,4,0.0,57.1,0.0,0.0,2.14,OTHER SPELLS,HD
+212,Dust to Dust,Orzhov Aggro,7,0,7,0,7,0.0,100.0,0.0,0.0,3.0,SIDEBOARDS,STR
+242,Eviscerator's Insight,Orzhov Aggro,7,6,0,0,6,85.7,0.0,0.0,1.71,0.0,OTHER SPELLS,None
+250,Faerie Macabre,Orzhov Aggro,7,0,2,0,2,0.0,28.6,0.0,0.0,0.29,CREATURES,GH
+256,Fanatical Offering,Orzhov Aggro,7,2,0,0,2,28.6,0.0,0.0,0.57,0.0,OTHER SPELLS,None
+321,Glint Hawk,Orzhov Aggro,7,7,0,0,7,100.0,0.0,0.0,4.0,0.0,CREATURES,None
+340,Goldmire Bridge,Orzhov Aggro,7,7,0,0,7,100.0,0.0,0.0,3.14,0.0,LANDS,None
+351,Grim Bauble,Orzhov Aggro,7,2,0,4,6,28.6,0.0,57.1,1.43,0.57,OTHER SPELLS,STR
+418,Kabira Crossroads,Orzhov Aggro,7,3,0,0,3,42.9,0.0,0.0,0.43,0.0,LANDS,None
+427,Kor Skyfisher,Orzhov Aggro,7,7,0,0,7,100.0,0.0,0.0,4.0,0.0,CREATURES,None
+440,Lembas,Orzhov Aggro,7,7,0,0,7,100.0,0.0,0.0,3.71,0.0,OTHER SPELLS,None
+503,Mukotai Ambusher,Orzhov Aggro,7,5,1,1,7,71.4,14.3,14.3,1.29,0.43,CREATURES,None
+519,Navigator's Compass,Orzhov Aggro,7,0,3,0,3,0.0,42.9,0.0,0.0,0.71,OTHER SPELLS,None
+528,Novice Inspector,Orzhov Aggro,7,3,0,0,3,42.9,0.0,0.0,1.14,0.0,CREATURES,None
+538,Omen of the Dead,Orzhov Aggro,7,7,0,0,7,100.0,0.0,0.0,1.29,0.0,OTHER SPELLS,None
+547,"Oroku Saki, Shredder Rising",Orzhov Aggro,7,7,0,0,7,100.0,0.0,0.0,1.86,0.0,CREATURES,None
+548,Orzhov Basilica,Orzhov Aggro,7,6,0,0,6,85.7,0.0,0.0,3.0,0.0,LANDS,None
+558,Pattern Buffer Preservation,Orzhov Aggro,7,1,0,0,1,14.3,0.0,0.0,0.57,0.0,OTHER SPELLS,None
+574,Plains,Orzhov Aggro,7,7,0,0,7,100.0,0.0,0.0,2.0,0.0,LANDS,None
+590,Radiant Fountain,Orzhov Aggro,7,2,0,0,2,28.6,0.0,0.0,0.29,0.0,LANDS,None
+610,Reaping the Graves,Orzhov Aggro,7,0,1,0,1,0.0,14.3,0.0,0.0,0.14,OTHER SPELLS,None
+620,Refurbished Familiar,Orzhov Aggro,7,7,0,0,7,100.0,0.0,0.0,4.0,0.0,CREATURES,HD
+621,Relic of Progenitus,Orzhov Aggro,7,0,1,0,1,0.0,14.3,0.0,0.0,0.14,OTHER SPELLS,GH
+630,Revoke Existence,Orzhov Aggro,7,0,0,2,2,0.0,0.0,28.6,0.29,0.57,OTHER SPELLS,STR
+665,Scoured Barrens,Orzhov Aggro,7,4,0,0,4,57.1,0.0,0.0,0.86,0.0,LANDS,None
+729,Soul-Guide Lantern,Orzhov Aggro,7,2,2,1,5,28.6,28.6,14.3,0.86,0.71,OTHER SPELLS,GH
+764,Suffocating Fumes,Orzhov Aggro,7,3,0,2,5,42.9,0.0,28.6,0.71,0.29,OTHER SPELLS,BW
+774,Swamp,Orzhov Aggro,7,6,0,0,6,85.7,0.0,0.0,1.43,0.0,LANDS,None
+788,Temporal Intervention,Orzhov Aggro,7,0,3,0,3,0.0,42.9,0.0,0.0,1.0,SIDEBOARDS,HD
+794,Thorn of the Black Rose,Orzhov Aggro,7,0,5,0,5,0.0,71.4,0.0,0.0,0.71,CREATURES,None
+802,Thraben Charm,Orzhov Aggro,7,3,0,4,7,42.9,0.0,57.1,1.86,1.0,OTHER SPELLS,STR
+803,Thraben Inspector,Orzhov Aggro,7,7,0,0,7,100.0,0.0,0.0,3.43,0.0,CREATURES,None
+813,Tithing Blade,Orzhov Aggro,7,4,0,3,7,57.1,0.0,42.9,2.57,0.43,OTHER SPELLS,STR
+860,Vault of Whispers,Orzhov Aggro,7,7,0,0,7,100.0,0.0,0.0,3.43,0.0,LANDS,None
+5,Abundant Growth,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.8,0.0,OTHER SPELLS,None
+13,Airlift Chaplain,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.4,0.0,CREATURES,None
+25,Apostle's Blessing,Other - Combo,5,0,1,0,1,0.0,20.0,0.0,0.0,0.8,OTHER SPELLS,None
+37,Arms of Hadar,Other - Combo,5,0,1,0,1,0.0,20.0,0.0,0.0,0.4,OTHER SPELLS,BW
+53,Azure Fleet Admiral,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.2,0.0,CREATURES,None
+54,Baleful Strix,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.8,0.0,CREATURES,None
+55,Balustrade Spy,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.2,0.0,CREATURES,None
+56,Banishing Knack,Other - Combo,5,2,0,0,2,40.0,0.0,0.0,0.6,0.0,OTHER SPELLS,None
+64,Battle Screech,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.8,0.0,OTHER SPELLS,None
+73,Benevolent Bodyguard,Other - Combo,5,0,1,0,1,0.0,20.0,0.0,0.0,0.4,SIDEBOARDS,None
+84,Blood Fountain,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.4,0.0,OTHER SPELLS,None
+89,Blue Elemental Blast,Other - Combo,5,0,3,0,3,0.0,60.0,0.0,0.0,1.6,SIDEBOARDS,A
+92,Bojuka Bog,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.2,0.0,LANDS,GH
+93,Bonder's Ornament,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.4,0.0,OTHER SPELLS,None
+97,Bountiful Landscape,Other - Combo,5,2,0,0,2,40.0,0.0,0.0,1.6,0.0,LANDS,None
+98,Brainstorm,Other - Combo,5,3,0,0,3,60.0,0.0,0.0,1.0,0.0,OTHER SPELLS,None
+100,Breath Weapon,Other - Combo,5,1,1,0,2,20.0,20.0,0.0,0.4,0.4,OTHER SPELLS,BW
+108,Campfire,Other - Combo,5,1,1,0,2,20.0,20.0,0.0,0.2,0.4,OTHER SPELLS,None
+127,Citadel Gate,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.6,0.0,LANDS,None
+141,Contaminated Aquifer,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.2,0.0,LANDS,None
+146,Counterspell,Other - Combo,5,2,0,0,2,40.0,0.0,0.0,1.6,0.0,OTHER SPELLS,A
+149,Crawl from the Cellar,Other - Combo,5,0,1,0,1,0.0,20.0,0.0,0.0,0.2,SIDEBOARDS,None
+151,Crimson Fleet Commodore,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.2,0.0,CREATURES,None
+155,Cryogen Relic,Other - Combo,5,2,0,0,2,40.0,0.0,0.0,1.6,0.0,OTHER SPELLS,None
+167,Daru Spiritualist,Other - Combo,5,2,0,0,2,40.0,0.0,0.0,1.6,0.0,CREATURES,None
+171,Deceptive Landscape,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.8,0.0,LANDS,None
+185,Devoted Druid,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.8,0.0,CREATURES,None
+186,Devour Flesh,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.8,0.0,OTHER SPELLS,None
+195,Dispel,Other - Combo,5,2,1,0,3,40.0,20.0,0.0,0.8,0.4,OTHER SPELLS,A
+208,Drown in Sorrow,Other - Combo,5,0,1,0,1,0.0,20.0,0.0,0.0,0.2,OTHER SPELLS,BW
+211,Duress,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.8,0.0,OTHER SPELLS,HD
+212,Dust to Dust,Other - Combo,5,0,1,0,1,0.0,20.0,0.0,0.0,0.6,SIDEBOARDS,STR
+235,Escape Tunnel,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.8,0.0,LANDS,None
+242,Eviscerator's Insight,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.4,0.0,OTHER SPELLS,None
+250,Faerie Macabre,Other - Combo,5,0,1,0,1,0.0,20.0,0.0,0.0,0.6,CREATURES,GH
+256,Fanatical Offering,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.8,0.0,OTHER SPELLS,None
+275,First Day of Class,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.2,0.0,OTHER SPELLS,None
+285,Foreboding Landscape,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.2,0.0,LANDS,None
+287,Forest,Other - Combo,5,3,0,0,3,60.0,0.0,0.0,1.2,0.0,LANDS,None
+304,Generous Ent,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.2,0.0,CREATURES,None
+355,Guac & Marshmallow Pizza,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.6,0.0,OTHER SPELLS,None
+378,Highland Forest,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.2,0.0,LANDS,None
+382,Holy Light,Other - Combo,5,0,1,0,1,0.0,20.0,0.0,0.0,0.2,SIDEBOARDS,BW
+390,Hydroblast,Other - Combo,5,0,2,0,2,0.0,40.0,0.0,0.0,1.0,SIDEBOARDS,A
+393,Ice Tunnel,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.4,0.0,LANDS,None
+407,Island,Other - Combo,5,2,0,0,2,40.0,0.0,0.0,2.0,0.0,LANDS,None
+408,It'll Quench Ya!,Other - Combo,5,0,1,0,1,0.0,20.0,0.0,0.0,0.2,SIDEBOARDS,A
+424,Khalni Garden,Other - Combo,5,2,0,0,2,40.0,0.0,0.0,1.6,0.0,LANDS,None
+440,Lembas,Other - Combo,5,2,0,0,2,40.0,0.0,0.0,1.0,0.0,OTHER SPELLS,None
+445,Lightning Bolt,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.6,0.0,OTHER SPELLS,STR
+451,Lose Focus,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.2,0.0,OTHER SPELLS,A
+454,Lunarch Veteran,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.8,0.0,CREATURES,None
+455,Lórien Revealed,Other - Combo,5,3,0,0,3,60.0,0.0,0.0,2.0,0.0,OTHER SPELLS,None
+463,Malevolent Rumble,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.8,0.0,OTHER SPELLS,None
+469,Martyr of Sands,Other - Combo,5,0,1,0,1,0.0,20.0,0.0,0.0,0.8,SIDEBOARDS,None
+473,Masked Vandal,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.4,0.0,CREATURES,STR
+486,Mistvault Bridge,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.6,0.0,LANDS,None
+490,Mogis's Favor,Other - Combo,5,0,1,0,1,0.0,20.0,0.0,0.0,0.2,SIDEBOARDS,None
+492,Molten Tributary,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.2,0.0,LANDS,None
+501,Mountain,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.2,0.0,LANDS,None
+502,Muddle the Mixture,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.2,0.0,OTHER SPELLS,A
+506,Murmuring Mystic,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.6,0.0,CREATURES,None
+514,Mystical Teachings,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.4,0.0,OTHER SPELLS,None
+520,Negate,Other - Combo,5,1,1,0,2,20.0,20.0,0.0,0.2,0.4,OTHER SPELLS,A
+524,Nihil Spellbomb,Other - Combo,5,0,1,1,2,0.0,20.0,20.0,0.4,0.6,OTHER SPELLS,GH
+527,Nomads en-Kor,Other - Combo,5,2,0,0,2,40.0,0.0,0.0,1.6,0.0,CREATURES,None
+544,Orim's Cure,Other - Combo,5,0,1,0,1,0.0,20.0,0.0,0.0,0.8,SIDEBOARDS,None
+548,Orzhov Basilica,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.2,0.0,LANDS,None
+552,Pactdoll Terror,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.8,0.0,CREATURES,None
+557,Patient Instructor,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.8,0.0,CREATURES,None
+564,Perilous Research,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.8,0.0,OTHER SPELLS,None
+574,Plains,Other - Combo,5,2,0,0,2,40.0,0.0,0.0,2.4,0.0,LANDS,None
+577,Ponder,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.8,0.0,OTHER SPELLS,None
+578,Preordain,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.4,0.0,OTHER SPELLS,None
+582,Prismatic Strands,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.8,0.0,OTHER SPELLS,None
+585,Pulse of Murasa,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.2,0.0,OTHER SPELLS,None
+588,Pyroblast,Other - Combo,5,0,1,0,1,0.0,20.0,0.0,0.0,0.8,SIDEBOARDS,A
+591,Radiant Grove,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.8,0.0,LANDS,None
+618,Red Elemental Blast,Other - Combo,5,0,2,0,2,0.0,40.0,0.0,0.0,0.6,SIDEBOARDS,A
+620,Refurbished Familiar,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.8,0.0,CREATURES,HD
+621,Relic of Progenitus,Other - Combo,5,0,0,1,1,0.0,0.0,20.0,0.4,0.2,OTHER SPELLS,GH
+627,Retraction Helix,Other - Combo,5,2,0,0,2,40.0,0.0,0.0,0.8,0.0,OTHER SPELLS,None
+634,Rimewood Falls,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.2,0.0,LANDS,None
+649,Sagu Wildling,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.2,0.0,CREATURES,None
+674,Seat of the Synod,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.4,0.0,LANDS,None
+681,Selesnya Sanctuary,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.2,0.0,LANDS,None
+684,Sewer-veillance Cam,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.8,0.0,OTHER SPELLS,None
+692,Sheltering Word,Other - Combo,5,2,0,0,2,40.0,0.0,0.0,1.4,0.0,OTHER SPELLS,None
+708,Skred,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.8,0.0,OTHER SPELLS,STR
+721,Snow-Covered Forest,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.2,0.0,LANDS,None
+722,Snow-Covered Island,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,1.2,0.0,LANDS,None
+723,Snow-Covered Mountain,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.4,0.0,LANDS,None
+726,Snuff Out,Other - Combo,5,0,1,0,1,0.0,20.0,0.0,0.0,0.6,OTHER SPELLS,STR
+729,Soul-Guide Lantern,Other - Combo,5,0,1,0,1,0.0,20.0,0.0,0.0,0.4,OTHER SPELLS,GH
+741,Spirit en-Kor,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.4,0.0,CREATURES,None
+748,Standard Bearer,Other - Combo,5,0,1,0,1,0.0,20.0,0.0,0.0,0.4,SIDEBOARDS,None
+774,Swamp,Other - Combo,5,2,0,0,2,40.0,0.0,0.0,0.8,0.0,LANDS,None
+780,Tamiyo's Safekeeping,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.2,0.0,OTHER SPELLS,None
+782,Tangled Islet,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.2,0.0,LANDS,None
+784,Task Force,Other - Combo,5,2,0,0,2,40.0,0.0,0.0,1.4,0.0,CREATURES,None
+823,Transmutation,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.2,0.0,OTHER SPELLS,None
+825,Treefolk Umbra,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.6,0.0,OTHER SPELLS,None
+842,Unfathomable Truths,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.6,0.0,OTHER SPELLS,None
+857,Vandalblast,Other - Combo,5,0,2,0,2,0.0,40.0,0.0,0.0,0.6,OTHER SPELLS,STR
+860,Vault of Whispers,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.4,0.0,LANDS,None
+861,Vedalken Engineer,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.8,0.0,CREATURES,None
+871,Volatile Fjord,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.6,0.0,LANDS,None
+876,Weather the Storm,Other - Combo,5,0,2,0,2,0.0,40.0,0.0,0.0,1.2,OTHER SPELLS,None
+877,Wedding Invitation,Other - Combo,5,1,0,0,1,20.0,0.0,0.0,0.2,0.0,OTHER SPELLS,None
+895,Writhing Chrysalis,Other - Combo,5,2,0,0,2,40.0,0.0,0.0,1.6,0.0,CREATURES,None
+24,Annul,Other - Control,4,0,3,0,3,0.0,75.0,0.0,0.0,1.75,SIDEBOARDS,A
+37,Arms of Hadar,Other - Control,4,0,0,1,1,0.0,0.0,25.0,0.25,0.25,OTHER SPELLS,BW
+41,Ash Barrens,Other - Control,4,1,0,0,1,25.0,0.0,0.0,0.25,0.0,LANDS,None
+49,Avenging Hunter,Other - Control,4,2,0,0,2,50.0,0.0,0.0,0.75,0.0,CREATURES,None
+53,Azure Fleet Admiral,Other - Control,4,1,0,0,1,25.0,0.0,0.0,0.5,0.0,CREATURES,None
+54,Baleful Strix,Other - Control,4,3,0,0,3,75.0,0.0,0.0,3.0,0.0,CREATURES,None
+71,Bender's Waterskin,Other - Control,4,1,0,0,1,25.0,0.0,0.0,0.25,0.0,OTHER SPELLS,None
+92,Bojuka Bog,Other - Control,4,2,0,0,2,50.0,0.0,0.0,1.0,0.0,LANDS,GH
+93,Bonder's Ornament,Other - Control,4,3,0,0,3,75.0,0.0,0.0,1.25,0.0,OTHER SPELLS,None
+97,Bountiful Landscape,Other - Control,4,1,0,0,1,25.0,0.0,0.0,0.5,0.0,LANDS,None
+98,Brainstorm,Other - Control,4,1,0,0,1,25.0,0.0,0.0,1.0,0.0,OTHER SPELLS,None
+100,Breath Weapon,Other - Control,4,2,0,1,3,50.0,0.0,25.0,1.5,0.25,OTHER SPELLS,BW
+108,Campfire,Other - Control,4,2,0,1,3,50.0,0.0,25.0,1.25,0.25,OTHER SPELLS,None
+112,Cast Down,Other - Control,4,2,0,0,2,50.0,0.0,0.0,1.0,0.0,OTHER SPELLS,STR
+113,Cast into the Fire,Other - Control,4,1,0,0,1,25.0,0.0,0.0,0.5,0.0,OTHER SPELLS,STR
+141,Contaminated Aquifer,Other - Control,4,2,0,0,2,50.0,0.0,0.0,1.25,0.0,LANDS,None
+146,Counterspell,Other - Control,4,3,0,0,3,75.0,0.0,0.0,3.0,0.0,OTHER SPELLS,A
+163,Cut Down,Other - Control,4,1,0,0,1,25.0,0.0,0.0,0.25,0.0,OTHER SPELLS,STR
+189,Dimir Aqueduct,Other - Control,4,2,0,0,2,50.0,0.0,0.0,0.75,0.0,LANDS,None
+195,Dispel,Other - Control,4,1,0,0,1,25.0,0.0,0.0,0.25,0.0,OTHER SPELLS,A
+217,Echoing Decay,Other - Control,4,1,0,0,1,25.0,0.0,0.0,0.25,0.0,OTHER SPELLS,BW
+232,Envelop,Other - Control,4,0,1,0,1,0.0,25.0,0.0,0.0,0.25,OTHER SPELLS,A
+247,Extract a Confession,Other - Control,4,1,2,0,3,25.0,50.0,0.0,0.25,1.0,OTHER SPELLS,STR
+250,Faerie Macabre,Other - Control,4,0,1,0,1,0.0,25.0,0.0,0.0,0.5,CREATURES,GH
+283,Foil,Other - Control,4,1,0,0,1,25.0,0.0,0.0,0.25,0.0,OTHER SPELLS,A
+285,Foreboding Landscape,Other - Control,4,1,0,0,1,25.0,0.0,0.0,1.0,0.0,LANDS,None
+287,Forest,Other - Control,4,1,0,0,1,25.0,0.0,0.0,0.25,0.0,LANDS,None
+304,Generous Ent,Other - Control,4,1,0,0,1,25.0,0.0,0.0,0.75,0.0,CREATURES,None
+305,Geothermal Bog,Other - Control,4,1,0,0,1,25.0,0.0,0.0,0.25,0.0,LANDS,None
+310,Giant's Boulder,Other - Control,4,1,0,0,1,25.0,0.0,0.0,0.5,0.0,OTHER SPELLS,STR
+375,Heritage Reclamation,Other - Control,4,1,0,0,1,25.0,0.0,0.0,0.25,0.0,OTHER SPELLS,STR
+378,Highland Forest,Other - Control,4,1,0,0,1,25.0,0.0,0.0,0.25,0.0,LANDS,None
+390,Hydroblast,Other - Control,4,0,4,0,4,0.0,100.0,0.0,0.0,3.5,SIDEBOARDS,A
+393,Ice Tunnel,Other - Control,4,1,0,0,1,25.0,0.0,0.0,0.5,0.0,LANDS,None
+407,Island,Other - Control,4,2,0,0,2,50.0,0.0,0.0,2.5,0.0,LANDS,None
+445,Lightning Bolt,Other - Control,4,1,0,0,1,25.0,0.0,0.0,0.75,0.0,OTHER SPELLS,STR
+451,Lose Focus,Other - Control,4,3,0,0,3,75.0,0.0,0.0,1.0,0.0,OTHER SPELLS,A
+455,Lórien Revealed,Other - Control,4,3,0,0,3,75.0,0.0,0.0,3.0,0.0,OTHER SPELLS,None
+493,Moment's Peace,Other - Control,4,0,1,0,1,0.0,25.0,0.0,0.0,0.75,OTHER SPELLS,None
+501,Mountain,Other - Control,4,1,0,0,1,25.0,0.0,0.0,0.25,0.0,LANDS,None
+506,Murmuring Mystic,Other - Control,4,4,0,0,4,100.0,0.0,0.0,1.5,0.0,CREATURES,None
+524,Nihil Spellbomb,Other - Control,4,1,0,1,2,25.0,0.0,25.0,0.75,0.25,OTHER SPELLS,GH
+532,Nyxborn Hydra,Other - Control,4,1,0,0,1,25.0,0.0,0.0,0.25,0.0,CREATURES,None
+535,Okiba-Gang Shinobi,Other - Control,4,0,1,0,1,0.0,25.0,0.0,0.0,0.25,CREATURES,HD
+575,Plunder the Trollshaws,Other - Control,4,4,0,0,4,100.0,0.0,0.0,3.5,0.0,OTHER SPELLS,None
+577,Ponder,Other - Control,4,2,0,0,2,50.0,0.0,0.0,1.5,0.0,OTHER SPELLS,None
+581,Prismari Campus,Other - Control,4,1,0,0,1,25.0,0.0,0.0,0.25,0.0,LANDS,None
+585,Pulse of Murasa,Other - Control,4,1,0,0,1,25.0,0.0,0.0,0.5,0.0,OTHER SPELLS,None
+588,Pyroblast,Other - Control,4,0,3,0,3,0.0,75.0,0.0,0.0,2.25,SIDEBOARDS,A
+618,Red Elemental Blast,Other - Control,4,0,1,0,1,0.0,25.0,0.0,0.0,0.25,SIDEBOARDS,A
+621,Relic of Progenitus,Other - Control,4,0,1,0,1,0.0,25.0,0.0,0.0,0.5,OTHER SPELLS,GH
+634,Rimewood Falls,Other - Control,4,2,0,0,2,50.0,0.0,0.0,0.75,0.0,LANDS,None
+677,Seething Landscape,Other - Control,4,1,0,0,1,25.0,0.0,0.0,0.75,0.0,LANDS,None
+708,Skred,Other - Control,4,2,0,0,2,50.0,0.0,0.0,2.0,0.0,OTHER SPELLS,STR
+721,Snow-Covered Forest,Other - Control,4,2,0,0,2,50.0,0.0,0.0,0.75,0.0,LANDS,None
+722,Snow-Covered Island,Other - Control,4,2,0,0,2,50.0,0.0,0.0,2.0,0.0,LANDS,None
+723,Snow-Covered Mountain,Other - Control,4,2,0,0,2,50.0,0.0,0.0,1.25,0.0,LANDS,None
+725,Snow-Covered Swamp,Other - Control,4,1,0,0,1,25.0,0.0,0.0,0.5,0.0,LANDS,None
+726,Snuff Out,Other - Control,4,3,0,0,3,75.0,0.0,0.0,2.5,0.0,OTHER SPELLS,STR
+731,Spell Pierce,Other - Control,4,1,0,0,1,25.0,0.0,0.0,0.5,0.0,OTHER SPELLS,A
+733,Spider Manifestation,Other - Control,4,1,0,0,1,25.0,0.0,0.0,1.0,0.0,CREATURES,None
+764,Suffocating Fumes,Other - Control,4,1,0,0,1,25.0,0.0,0.0,0.25,0.0,OTHER SPELLS,BW
+765,Sulfurous Blast,Other - Control,4,1,0,0,1,25.0,0.0,0.0,0.25,0.0,OTHER SPELLS,BW
+766,Sulfurous Mire,Other - Control,4,1,0,0,1,25.0,0.0,0.0,0.25,0.0,LANDS,None
+771,Suplex,Other - Control,4,1,0,0,1,25.0,0.0,0.0,0.25,0.0,OTHER SPELLS,STR
+774,Swamp,Other - Control,4,2,0,0,2,50.0,0.0,0.0,0.75,0.0,LANDS,None
+782,Tangled Islet,Other - Control,4,1,0,0,1,25.0,0.0,0.0,0.25,0.0,LANDS,None
+794,Thorn of the Black Rose,Other - Control,4,2,0,0,2,50.0,0.0,0.0,1.0,0.0,CREATURES,None
+828,Troll of Khazad-dûm,Other - Control,4,2,0,0,2,50.0,0.0,0.0,1.5,0.0,CREATURES,None
+842,Unfathomable Truths,Other - Control,4,1,0,0,1,25.0,0.0,0.0,0.5,0.0,OTHER SPELLS,None
+846,Unwind,Other - Control,4,1,0,0,1,25.0,0.0,0.0,0.25,0.0,OTHER SPELLS,A
+857,Vandalblast,Other - Control,4,0,3,0,3,0.0,75.0,0.0,0.0,1.75,OTHER SPELLS,STR
+866,Viridian Longbow,Other - Control,4,1,0,0,1,25.0,0.0,0.0,0.25,0.0,OTHER SPELLS,STR
+871,Volatile Fjord,Other - Control,4,3,0,0,3,75.0,0.0,0.0,1.5,0.0,LANDS,None
+876,Weather the Storm,Other - Control,4,0,2,0,2,0.0,50.0,0.0,0.0,1.25,OTHER SPELLS,None
+889,Woodland Chasm,Other - Control,4,1,0,0,1,25.0,0.0,0.0,0.25,0.0,LANDS,None
+895,Writhing Chrysalis,Other - Control,4,2,0,0,2,50.0,0.0,0.0,2.0,0.0,CREATURES,None
+24,Annul,Persistent Petitioners,8,0,3,0,3,0.0,37.5,0.0,0.0,1.25,SIDEBOARDS,A
+70,Bellowing Crier,Persistent Petitioners,8,2,0,0,2,25.0,0.0,0.0,0.88,0.0,CREATURES,None
+76,Bind the Monster,Persistent Petitioners,8,0,1,0,1,0.0,12.5,0.0,0.0,0.25,SIDEBOARDS,STR
+89,Blue Elemental Blast,Persistent Petitioners,8,0,1,0,1,0.0,12.5,0.0,0.0,0.5,SIDEBOARDS,A
+132,Cloistered Telepath,Persistent Petitioners,8,2,0,0,2,25.0,0.0,0.0,0.75,0.0,CREATURES,None
+140,Conduit Pylons,Persistent Petitioners,8,1,0,0,1,12.5,0.0,0.0,0.25,0.0,LANDS,None
+174,Deep Analysis,Persistent Petitioners,8,1,0,0,1,12.5,0.0,0.0,0.5,0.0,OTHER SPELLS,None
+177,Deglamer,Persistent Petitioners,8,0,1,0,1,0.0,12.5,0.0,0.0,0.5,SIDEBOARDS,STR
+195,Dispel,Persistent Petitioners,8,0,2,0,2,0.0,25.0,0.0,0.0,0.38,OTHER SPELLS,A
+250,Faerie Macabre,Persistent Petitioners,8,0,6,0,6,0.0,75.0,0.0,0.0,2.88,CREATURES,GH
+270,Firdoch Core,Persistent Petitioners,8,1,0,0,1,12.5,0.0,0.0,0.25,0.0,OTHER SPELLS,None
+286,Forecasting Fortune Teller,Persistent Petitioners,8,2,0,0,2,25.0,0.0,0.0,0.75,0.0,CREATURES,None
+287,Forest,Persistent Petitioners,8,8,0,0,8,100.0,0.0,0.0,2.62,0.0,LANDS,None
+304,Generous Ent,Persistent Petitioners,8,8,0,0,8,100.0,0.0,0.0,3.38,0.0,CREATURES,None
+323,Glistener Seer,Persistent Petitioners,8,8,0,0,8,100.0,0.0,0.0,4.0,0.0,CREATURES,None
+326,Gnaw to the Bone,Persistent Petitioners,8,2,0,6,8,25.0,0.0,75.0,3.12,0.75,OTHER SPELLS,None
+390,Hydroblast,Persistent Petitioners,8,0,6,0,6,0.0,75.0,0.0,0.0,2.88,SIDEBOARDS,A
+407,Island,Persistent Petitioners,8,8,0,0,8,100.0,0.0,0.0,10.25,0.0,LANDS,None
+439,Lead the Stampede,Persistent Petitioners,8,4,0,0,4,50.0,0.0,0.0,1.0,0.0,OTHER SPELLS,None
+473,Masked Vandal,Persistent Petitioners,8,4,0,4,8,50.0,0.0,50.0,3.38,0.5,CREATURES,STR
+493,Moment's Peace,Persistent Petitioners,8,0,7,0,7,0.0,87.5,0.0,0.0,3.12,OTHER SPELLS,None
+500,Mothdust Changeling,Persistent Petitioners,8,7,0,0,7,87.5,0.0,0.0,3.38,0.0,CREATURES,None
+517,Nature's Claim,Persistent Petitioners,8,0,1,0,1,0.0,12.5,0.0,0.0,0.38,SIDEBOARDS,STR
+534,Of One Mind,Persistent Petitioners,8,1,0,0,1,12.5,0.0,0.0,0.25,0.0,OTHER SPELLS,None
+565,Persistent Petitioners,Persistent Petitioners,8,8,0,0,8,100.0,0.0,0.0,10.75,0.0,CREATURES,None
+576,Pond Prophet,Persistent Petitioners,8,8,0,0,8,100.0,0.0,0.0,4.0,0.0,CREATURES,None
+621,Relic of Progenitus,Persistent Petitioners,8,0,2,0,2,0.0,25.0,0.0,0.0,0.62,OTHER SPELLS,GH
+634,Rimewood Falls,Persistent Petitioners,8,4,0,0,4,50.0,0.0,0.0,1.0,0.0,LANDS,None
+653,Sandstorm,Persistent Petitioners,8,0,1,0,1,0.0,12.5,0.0,0.0,0.25,SIDEBOARDS,BW
+699,Sibsig Appraiser,Persistent Petitioners,8,1,0,0,1,12.5,0.0,0.0,0.5,0.0,CREATURES,None
+704,Simic Growth Chamber,Persistent Petitioners,8,7,0,0,7,87.5,0.0,0.0,1.5,0.0,LANDS,None
+732,Spellstutter Sprite,Persistent Petitioners,8,0,1,4,5,0.0,12.5,50.0,1.5,0.75,CREATURES,A
+782,Tangled Islet,Persistent Petitioners,8,4,0,0,4,50.0,0.0,0.0,0.88,0.0,LANDS,None
+797,Thornwood Falls,Persistent Petitioners,8,4,0,0,4,50.0,0.0,0.0,1.0,0.0,LANDS,None
+804,Three Tree Mascot,Persistent Petitioners,8,1,0,0,1,12.5,0.0,0.0,0.25,0.0,CREATURES,None
+844,Universal Automaton,Persistent Petitioners,8,4,0,0,4,50.0,0.0,0.0,0.5,0.0,CREATURES,None
+884,Winding Way,Persistent Petitioners,8,7,0,0,7,87.5,0.0,0.0,3.5,0.0,OTHER SPELLS,None
+1,Abandon Attachments,RG Ruby Storm,38,0,36,0,36,0.0,94.7,0.0,0.0,1.0,OTHER SPELLS,None
+12,Airbending Lesson,RG Ruby Storm,38,0,1,0,1,0.0,2.6,0.0,0.0,0.03,SIDEBOARDS,None
+75,Big Score,RG Ruby Storm,38,31,0,0,31,81.6,0.0,0.0,2.08,0.0,OTHER SPELLS,None
+78,Bitter Reunion,RG Ruby Storm,38,13,0,0,13,34.2,0.0,0.0,0.34,0.0,OTHER SPELLS,None
+153,Crossover Collaboration,RG Ruby Storm,38,36,0,0,36,94.7,0.0,0.0,3.08,0.0,OTHER SPELLS,None
+182,Desperate Ritual,RG Ruby Storm,38,36,0,1,37,94.7,0.0,2.6,3.53,0.03,OTHER SPELLS,None
+220,Electric Revelation,RG Ruby Storm,38,5,0,0,5,13.2,0.0,0.0,0.37,0.0,OTHER SPELLS,None
+272,Firebending Lesson,RG Ruby Storm,38,0,27,0,27,0.0,71.1,0.0,0.0,0.71,SIDEBOARDS,STR
+275,First Day of Class,RG Ruby Storm,38,38,0,0,38,100.0,0.0,0.0,2.08,0.0,OTHER SPELLS,None
+279,Flaring Pain,RG Ruby Storm,38,0,33,0,33,0.0,86.8,0.0,0.0,0.87,OTHER SPELLS,None
+281,Fling,RG Ruby Storm,38,0,11,0,11,0.0,28.9,0.0,0.0,0.29,OTHER SPELLS,STR
+287,Forest,RG Ruby Storm,38,3,0,0,3,7.9,0.0,0.0,0.11,0.0,LANDS,None
+306,Geothermal Crevice,RG Ruby Storm,38,35,0,0,35,92.1,0.0,0.0,3.68,0.0,LANDS,None
+320,Glimpse the Impossible,RG Ruby Storm,38,38,0,0,38,100.0,0.0,0.0,4.0,0.0,OTHER SPELLS,None
+329,Goblin Anarchomancer,RG Ruby Storm,38,38,0,0,38,100.0,0.0,0.0,4.0,0.0,CREATURES,None
+354,Gruul Turf,RG Ruby Storm,38,1,33,3,37,2.6,86.8,7.9,0.13,1.58,LANDS,None
+363,Guttersnipe,RG Ruby Storm,38,1,3,0,4,2.6,7.9,0.0,0.05,0.13,CREATURES,None
+376,Hickory Woodlot,RG Ruby Storm,38,38,0,0,38,100.0,0.0,0.0,3.89,0.0,LANDS,None
+408,It'll Quench Ya!,RG Ruby Storm,38,0,18,0,18,0.0,47.4,0.0,0.0,0.47,SIDEBOARDS,A
+432,Land Grant,RG Ruby Storm,38,2,0,0,2,5.3,0.0,0.0,0.18,0.0,OTHER SPELLS,None
+436,Laughing Mad,RG Ruby Storm,38,1,0,0,1,2.6,0.0,0.0,0.08,0.0,OTHER SPELLS,None
+453,Lotus Petal,RG Ruby Storm,38,0,0,1,1,0.0,0.0,2.6,0.03,0.08,OTHER SPELLS,None
+465,Manamorphose,RG Ruby Storm,38,38,0,0,38,100.0,0.0,0.0,4.0,0.0,OTHER SPELLS,None
+501,Mountain,RG Ruby Storm,38,30,0,0,30,78.9,0.0,0.0,3.66,0.0,LANDS,None
+543,Origin of Metalbending,RG Ruby Storm,38,0,38,0,38,0.0,100.0,0.0,0.0,1.0,SIDEBOARDS,STR
+572,Pirate's Pillage,RG Ruby Storm,38,1,0,0,1,2.6,0.0,0.0,0.11,0.0,OTHER SPELLS,None
+588,Pyroblast,RG Ruby Storm,38,0,36,0,36,0.0,94.7,0.0,0.0,3.68,SIDEBOARDS,A
+614,Reckless Impulse,RG Ruby Storm,38,36,1,0,37,94.7,2.6,0.0,2.45,0.08,OTHER SPELLS,None
+618,Red Elemental Blast,RG Ruby Storm,38,0,33,0,33,0.0,86.8,0.0,0.0,2.05,SIDEBOARDS,A
+652,Sandstone Needle,RG Ruby Storm,38,38,0,0,38,100.0,0.0,0.0,4.0,0.0,LANDS,None
+661,Scattershot,RG Ruby Storm,38,0,9,0,9,0.0,23.7,0.0,0.0,0.24,SIDEBOARDS,BW
+678,Seething Song,RG Ruby Storm,38,38,0,0,38,100.0,0.0,0.0,4.0,0.0,OTHER SPELLS,None
+679,Seize the Storm,RG Ruby Storm,38,38,0,0,38,100.0,0.0,0.0,2.03,0.0,OTHER SPELLS,None
+723,Snow-Covered Mountain,RG Ruby Storm,38,8,0,0,8,21.1,0.0,0.0,1.05,0.0,LANDS,None
+733,Spider Manifestation,RG Ruby Storm,38,0,0,1,1,0.0,0.0,2.6,0.03,0.03,CREATURES,None
+796,Thornscape Familiar,RG Ruby Storm,38,38,0,0,38,100.0,0.0,0.0,4.0,0.0,CREATURES,None
+810,Tinder Farm,RG Ruby Storm,38,4,0,0,4,10.5,0.0,0.0,0.16,0.0,LANDS,None
+832,Twinned Vision,RG Ruby Storm,38,34,0,0,34,89.5,0.0,0.0,3.5,0.0,OTHER SPELLS,None
+857,Vandalblast,RG Ruby Storm,38,0,1,0,1,0.0,2.6,0.0,0.0,0.03,OTHER SPELLS,STR
+875,Waterbending Lesson,RG Ruby Storm,38,0,5,0,5,0.0,13.2,0.0,0.0,0.13,SIDEBOARDS,None
+876,Weather the Storm,RG Ruby Storm,38,1,36,0,37,2.6,94.7,0.0,0.05,2.37,OTHER SPELLS,None
+888,Wooded Ridgeline,RG Ruby Storm,38,2,0,0,2,5.3,0.0,0.0,0.13,0.0,LANDS,None
+893,Wrenn's Resolve,RG Ruby Storm,38,37,0,0,37,97.4,0.0,0.0,3.21,0.0,OTHER SPELLS,None
+895,Writhing Chrysalis,RG Ruby Storm,38,0,2,0,2,0.0,5.3,0.0,0.0,0.21,CREATURES,None
+15,Alms of the Vein,Rakdos Aggro,13,13,0,0,13,100.0,0.0,0.0,3.92,0.0,OTHER SPELLS,None
+55,Balustrade Spy,Rakdos Aggro,13,0,1,0,1,0.0,7.7,0.0,0.0,0.08,CREATURES,None
+61,Barren Moor,Rakdos Aggro,13,1,0,0,1,7.7,0.0,0.0,0.08,0.0,LANDS,None
+85,Bloodfell Caves,Rakdos Aggro,13,1,0,0,1,7.7,0.0,0.0,0.08,0.0,LANDS,None
+92,Bojuka Bog,Rakdos Aggro,13,5,0,0,5,38.5,0.0,0.0,0.46,0.0,LANDS,GH
+100,Breath Weapon,Rakdos Aggro,13,0,4,0,4,0.0,30.8,0.0,0.0,0.62,OTHER SPELLS,BW
+112,Cast Down,Rakdos Aggro,13,0,1,0,1,0.0,7.7,0.0,0.0,0.15,OTHER SPELLS,STR
+113,Cast into the Fire,Rakdos Aggro,13,0,7,0,7,0.0,53.8,0.0,0.0,1.38,OTHER SPELLS,STR
+128,Cleansing Wildfire,Rakdos Aggro,13,0,1,0,1,0.0,7.7,0.0,0.0,0.23,OTHER SPELLS,STR
+143,Contaminated Ground,Rakdos Aggro,13,0,2,0,2,0.0,15.4,0.0,0.0,0.38,SIDEBOARDS,STR
+165,Dark Withering,Rakdos Aggro,13,0,6,0,6,0.0,46.2,0.0,0.0,1.08,SIDEBOARDS,STR
+179,Demand Answers,Rakdos Aggro,13,1,0,0,1,7.7,0.0,0.0,0.08,0.0,OTHER SPELLS,None
+207,Drossforge Bridge,Rakdos Aggro,13,4,0,0,4,30.8,0.0,0.0,1.08,0.0,LANDS,None
+211,Duress,Rakdos Aggro,13,0,6,0,6,0.0,46.2,0.0,0.0,1.08,OTHER SPELLS,HD
+221,Electrickery,Rakdos Aggro,13,0,1,0,1,0.0,7.7,0.0,0.0,0.15,OTHER SPELLS,BW
+229,End the Festivities,Rakdos Aggro,13,3,1,0,4,23.1,7.7,0.0,0.31,0.08,OTHER SPELLS,BW
+234,Erebor Flamesmith,Rakdos Aggro,13,1,0,0,1,7.7,0.0,0.0,0.23,0.0,CREATURES,None
+247,Extract a Confession,Rakdos Aggro,13,0,11,0,11,0.0,84.6,0.0,0.0,2.0,OTHER SPELLS,STR
+250,Faerie Macabre,Rakdos Aggro,13,0,6,0,6,0.0,46.2,0.0,0.0,0.92,CREATURES,GH
+254,Faithless Looting,Rakdos Aggro,13,13,0,0,13,100.0,0.0,0.0,3.92,0.0,OTHER SPELLS,None
+267,Fiery Cannonade,Rakdos Aggro,13,0,1,0,1,0.0,7.7,0.0,0.0,0.23,OTHER SPELLS,BW
+268,Fiery Temper,Rakdos Aggro,13,12,0,0,12,92.3,0.0,0.0,3.69,0.0,OTHER SPELLS,STR
+279,Flaring Pain,Rakdos Aggro,13,0,1,0,1,0.0,7.7,0.0,0.0,0.08,OTHER SPELLS,None
+300,Galvanic Blast,Rakdos Aggro,13,5,0,0,5,38.5,0.0,0.0,1.54,0.0,OTHER SPELLS,STR
+337,Goblin Tomb Raider,Rakdos Aggro,13,1,0,0,1,7.7,0.0,0.0,0.31,0.0,CREATURES,None
+345,Grab the Prize,Rakdos Aggro,13,13,0,0,13,100.0,0.0,0.0,4.0,0.0,OTHER SPELLS,None
+348,Great Furnace,Rakdos Aggro,13,5,0,0,5,38.5,0.0,0.0,1.54,0.0,LANDS,None
+379,Highway Robbery,Rakdos Aggro,13,9,0,0,9,69.2,0.0,0.0,2.31,0.0,OTHER SPELLS,None
+404,Insolent Neonate,Rakdos Aggro,13,1,0,0,1,7.7,0.0,0.0,0.15,0.0,CREATURES,None
+411,Jagged Barrens,Rakdos Aggro,13,13,0,0,13,100.0,0.0,0.0,3.92,0.0,LANDS,None
+426,Kitchen Imp,Rakdos Aggro,13,13,0,0,13,100.0,0.0,0.0,4.0,0.0,CREATURES,None
+428,Krark-Clan Shaman,Rakdos Aggro,13,0,1,0,1,0.0,7.7,0.0,0.0,0.23,CREATURES,BW
+445,Lightning Bolt,Rakdos Aggro,13,11,1,0,12,84.6,7.7,0.0,3.38,0.23,OTHER SPELLS,STR
+459,Magmatic Sinkhole,Rakdos Aggro,13,0,1,0,1,0.0,7.7,0.0,0.0,0.15,SIDEBOARDS,None
+476,Melded Moxite,Rakdos Aggro,13,1,0,0,1,7.7,0.0,0.0,0.31,0.0,OTHER SPELLS,None
+501,Mountain,Rakdos Aggro,13,13,0,0,13,100.0,0.0,0.0,5.62,0.0,LANDS,None
+524,Nihil Spellbomb,Rakdos Aggro,13,0,10,0,10,0.0,76.9,0.0,0.0,1.62,OTHER SPELLS,GH
+588,Pyroblast,Rakdos Aggro,13,0,3,0,3,0.0,23.1,0.0,0.0,0.46,SIDEBOARDS,A
+595,Rakdos Carnarium,Rakdos Aggro,13,7,0,0,7,53.8,0.0,0.0,0.69,0.0,LANDS,None
+607,Razortrap Gorge,Rakdos Aggro,13,9,0,0,9,69.2,0.0,0.0,1.69,0.0,LANDS,None
+618,Red Elemental Blast,Rakdos Aggro,13,0,2,0,2,0.0,15.4,0.0,0.0,0.31,SIDEBOARDS,A
+620,Refurbished Familiar,Rakdos Aggro,13,1,0,0,1,7.7,0.0,0.0,0.23,0.0,CREATURES,HD
+637,Rites of Initiation,Rakdos Aggro,13,0,1,0,1,0.0,7.7,0.0,0.0,0.23,OTHER SPELLS,None
+658,Sazacap's Brew,Rakdos Aggro,13,3,0,0,3,23.1,0.0,0.0,0.46,0.0,OTHER SPELLS,None
+666,Scrapwork Mutt,Rakdos Aggro,13,1,0,0,1,7.7,0.0,0.0,0.15,0.0,CREATURES,None
+715,Smash to Smithereens,Rakdos Aggro,13,0,10,0,10,0.0,76.9,0.0,0.0,2.0,SIDEBOARDS,STR
+720,Sneaky Snacker,Rakdos Aggro,13,13,0,0,13,100.0,0.0,0.0,4.0,0.0,CREATURES,None
+760,Stormshriek Feral,Rakdos Aggro,13,2,0,0,2,15.4,0.0,0.0,0.15,0.0,CREATURES,None
+774,Swamp,Rakdos Aggro,13,9,0,0,9,69.2,0.0,0.0,2.46,0.0,LANDS,None
+775,"Swarm, Being of Bees",Rakdos Aggro,13,1,0,0,1,7.7,0.0,0.0,0.08,0.0,CREATURES,None
+785,Tectonic Hazard,Rakdos Aggro,13,3,1,0,4,23.1,7.7,0.0,0.31,0.15,OTHER SPELLS,BW
+790,Terminate,Rakdos Aggro,13,0,1,0,1,0.0,7.7,0.0,0.0,0.08,SIDEBOARDS,STR
+817,Tormod's Crypt,Rakdos Aggro,13,0,1,0,1,0.0,7.7,0.0,0.0,0.23,SIDEBOARDS,GH
+819,Toxin Analysis,Rakdos Aggro,13,0,1,0,1,0.0,7.7,0.0,0.0,0.23,OTHER SPELLS,None
+826,Trespasser's Curse,Rakdos Aggro,13,0,3,0,3,0.0,23.1,0.0,0.0,0.46,SIDEBOARDS,None
+855,Vampire's Kiss,Rakdos Aggro,13,13,0,0,13,100.0,0.0,0.0,3.77,0.0,OTHER SPELLS,None
+857,Vandalblast,Rakdos Aggro,13,0,1,0,1,0.0,7.7,0.0,0.0,0.15,OTHER SPELLS,STR
+860,Vault of Whispers,Rakdos Aggro,13,5,0,0,5,38.5,0.0,0.0,1.46,0.0,LANDS,None
+872,Voldaren Epicure,Rakdos Aggro,13,13,0,0,13,100.0,0.0,0.0,3.62,0.0,CREATURES,None
+8,Acorn Harvest,Reanimator,4,1,0,0,1,25.0,0.0,0.0,0.5,0.0,OTHER SPELLS,None
+20,Ancient Grudge,Reanimator,4,0,3,0,3,0.0,75.0,0.0,0.0,2.5,SIDEBOARDS,STR
+67,"Bebop, Warthog Warrior",Reanimator,4,1,0,0,1,25.0,0.0,0.0,0.5,0.0,CREATURES,None
+81,Blanchwood Prowler,Reanimator,4,1,0,0,1,25.0,0.0,0.0,1.0,0.0,CREATURES,None
+92,Bojuka Bog,Reanimator,4,1,0,0,1,25.0,0.0,0.0,0.5,0.0,LANDS,GH
+112,Cast Down,Reanimator,4,0,1,0,1,0.0,25.0,0.0,0.0,0.75,OTHER SPELLS,STR
+116,Chainer's Edict,Reanimator,4,1,0,0,1,25.0,0.0,0.0,0.5,0.0,OTHER SPELLS,STR
+119,Chittering Rats,Reanimator,4,1,0,0,1,25.0,0.0,0.0,1.0,0.0,CREATURES,HD
+120,Choking Sands,Reanimator,4,1,0,0,1,25.0,0.0,0.0,0.75,0.0,OTHER SPELLS,None
+126,Circle of the Land Druid,Reanimator,4,3,0,0,3,75.0,0.0,0.0,2.25,0.0,CREATURES,None
+135,Coffin Purge,Reanimator,4,0,1,0,1,0.0,25.0,0.0,0.0,0.5,SIDEBOARDS,GH
+140,Conduit Pylons,Reanimator,4,1,0,0,1,25.0,0.0,0.0,0.5,0.0,LANDS,None
+163,Cut Down,Reanimator,4,1,0,0,1,25.0,0.0,0.0,0.75,0.0,OTHER SPELLS,STR
+164,Dark Ritual,Reanimator,4,1,0,0,1,25.0,0.0,0.0,1.0,0.0,OTHER SPELLS,None
+203,Dread Return,Reanimator,4,3,0,0,3,75.0,0.0,0.0,3.0,0.0,OTHER SPELLS,None
+208,Drown in Sorrow,Reanimator,4,0,1,0,1,0.0,25.0,0.0,0.0,0.5,OTHER SPELLS,BW
+211,Duress,Reanimator,4,0,1,0,1,0.0,25.0,0.0,0.0,0.75,OTHER SPELLS,HD
+241,Evil Presence,Reanimator,4,0,1,0,1,0.0,25.0,0.0,0.0,1.0,SIDEBOARDS,STR
+244,Exhume,Reanimator,4,2,0,0,2,50.0,0.0,0.0,2.0,0.0,OTHER SPELLS,None
+250,Faerie Macabre,Reanimator,4,0,1,0,1,0.0,25.0,0.0,0.0,0.75,CREATURES,GH
+257,Fang Dragon,Reanimator,4,0,2,0,2,0.0,50.0,0.0,0.0,1.5,CREATURES,None
+279,Flaring Pain,Reanimator,4,0,3,0,3,0.0,75.0,0.0,0.0,0.75,OTHER SPELLS,None
+287,Forest,Reanimator,4,3,0,0,3,75.0,0.0,0.0,3.5,0.0,LANDS,None
+304,Generous Ent,Reanimator,4,3,0,0,3,75.0,0.0,0.0,3.0,0.0,CREATURES,None
+305,Geothermal Bog,Reanimator,4,1,0,0,1,25.0,0.0,0.0,0.25,0.0,LANDS,None
+326,Gnaw to the Bone,Reanimator,4,1,1,1,3,25.0,25.0,25.0,1.25,1.25,OTHER SPELLS,None
+361,Gurmag Angler,Reanimator,4,1,0,0,1,25.0,0.0,0.0,0.25,0.0,CREATURES,None
+370,Haunted Mire,Reanimator,4,3,0,0,3,75.0,0.0,0.0,0.75,0.0,LANDS,None
+380,Holdout Settlement,Reanimator,4,2,0,0,2,50.0,0.0,0.0,1.75,0.0,LANDS,None
+394,Icequake,Reanimator,4,1,0,0,1,25.0,0.0,0.0,1.0,0.0,OTHER SPELLS,STR
+424,Khalni Garden,Reanimator,4,2,0,0,2,50.0,0.0,0.0,2.0,0.0,LANDS,None
+452,Lotleth Giant,Reanimator,4,3,0,0,3,75.0,0.0,0.0,2.75,0.0,CREATURES,None
+463,Malevolent Rumble,Reanimator,4,3,0,0,3,75.0,0.0,0.0,3.0,0.0,OTHER SPELLS,None
+473,Masked Vandal,Reanimator,4,2,0,0,2,50.0,0.0,0.0,1.25,0.0,CREATURES,STR
+491,Molten Gatekeeper,Reanimator,4,2,0,0,2,50.0,0.0,0.0,2.0,0.0,CREATURES,None
+493,Moment's Peace,Reanimator,4,0,1,0,1,0.0,25.0,0.0,0.0,0.75,OTHER SPELLS,None
+494,Momentary Blink,Reanimator,4,0,2,0,2,0.0,50.0,0.0,0.0,1.25,SIDEBOARDS,None
+499,Mortuary Mire,Reanimator,4,1,0,0,1,25.0,0.0,0.0,0.5,0.0,LANDS,None
+560,Peat Bog,Reanimator,4,1,0,0,1,25.0,0.0,0.0,0.75,0.0,LANDS,None
+600,Rancid Earth,Reanimator,4,1,0,0,1,25.0,0.0,0.0,1.0,0.0,OTHER SPELLS,STR
+604,Ray of Revelation,Reanimator,4,0,1,0,1,0.0,25.0,0.0,0.0,0.75,SIDEBOARDS,STR
+640,Rotten Reunion,Reanimator,4,0,2,0,2,0.0,50.0,0.0,0.0,1.5,SIDEBOARDS,GH
+657,Satyr Wayfinder,Reanimator,4,3,0,0,3,75.0,0.0,0.0,3.0,0.0,CREATURES,None
+666,Scrapwork Mutt,Reanimator,4,3,0,0,3,75.0,0.0,0.0,3.0,0.0,CREATURES,None
+701,Sign in Blood,Reanimator,4,1,0,0,1,25.0,0.0,0.0,1.0,0.0,OTHER SPELLS,None
+726,Snuff Out,Reanimator,4,1,1,0,2,25.0,25.0,0.0,0.75,0.5,OTHER SPELLS,STR
+756,Stinkweed Imp,Reanimator,4,3,0,0,3,75.0,0.0,0.0,3.0,0.0,CREATURES,None
+773,Survivors' Encampment,Reanimator,4,2,0,0,2,50.0,0.0,0.0,1.25,0.0,LANDS,None
+774,Swamp,Reanimator,4,2,0,0,2,50.0,0.0,0.0,3.75,0.0,LANDS,None
+794,Thorn of the Black Rose,Reanimator,4,1,0,0,1,25.0,0.0,0.0,0.25,0.0,CREATURES,None
+818,Town Greeter,Reanimator,4,2,0,0,2,50.0,0.0,0.0,2.0,0.0,CREATURES,None
+828,Troll of Khazad-dûm,Reanimator,4,2,0,0,2,50.0,0.0,0.0,2.0,0.0,CREATURES,None
+888,Wooded Ridgeline,Reanimator,4,3,0,0,3,75.0,0.0,0.0,0.75,0.0,LANDS,None
+59,Barkform Harvester,Reaping the Song,1,1,0,0,1,100.0,0.0,0.0,1.0,0.0,CREATURES,None
+61,Barren Moor,Reaping the Song,1,1,0,0,1,100.0,0.0,0.0,4.0,0.0,LANDS,None
+106,Cabal Ritual,Reaping the Song,1,1,0,0,1,100.0,0.0,0.0,3.0,0.0,OTHER SPELLS,None
+118,Chitin Gravestalker,Reaping the Song,1,0,1,0,1,0.0,100.0,0.0,0.0,4.0,SIDEBOARDS,None
+164,Dark Ritual,Reaping the Song,1,1,0,0,1,100.0,0.0,0.0,4.0,0.0,OTHER SPELLS,None
+201,Drannith Healer,Reaping the Song,1,1,0,0,1,100.0,0.0,0.0,4.0,0.0,CREATURES,None
+202,Drannith Stinger,Reaping the Song,1,1,0,0,1,100.0,0.0,0.0,4.0,0.0,CREATURES,None
+211,Duress,Reaping the Song,1,0,1,0,1,0.0,100.0,0.0,0.0,2.0,OTHER SPELLS,HD
+250,Faerie Macabre,Reaping the Song,1,0,1,0,1,0.0,100.0,0.0,0.0,2.0,CREATURES,GH
+348,Great Furnace,Reaping the Song,1,1,0,0,1,100.0,0.0,0.0,4.0,0.0,LANDS,None
+387,Horror of the Broken Lands,Reaping the Song,1,1,0,0,1,100.0,0.0,0.0,2.0,0.0,CREATURES,None
+400,Imposing Vantasaur,Reaping the Song,1,1,0,0,1,100.0,0.0,0.0,4.0,0.0,CREATURES,None
+453,Lotus Petal,Reaping the Song,1,0,0,1,1,0.0,0.0,100.0,3.0,1.0,OTHER SPELLS,None
+495,Monstrous Carabid,Reaping the Song,1,1,0,0,1,100.0,0.0,0.0,2.0,0.0,CREATURES,None
+553,"Page, Loose Leaf",Reaping the Song,1,1,0,0,1,100.0,0.0,0.0,4.0,0.0,CREATURES,None
+588,Pyroblast,Reaping the Song,1,0,1,0,1,0.0,100.0,0.0,0.0,3.0,SIDEBOARDS,A
+610,Reaping the Graves,Reaping the Song,1,1,0,0,1,100.0,0.0,0.0,4.0,0.0,OTHER SPELLS,None
+641,Rowan's Grim Search,Reaping the Song,1,1,0,0,1,100.0,0.0,0.0,4.0,0.0,OTHER SPELLS,None
+693,Shenanigans,Reaping the Song,1,1,0,0,1,100.0,0.0,0.0,1.0,0.0,OTHER SPELLS,STR
+700,Siege Smash,Reaping the Song,1,0,1,0,1,0.0,100.0,0.0,0.0,2.0,SIDEBOARDS,STR
+728,Songs of the Damned,Reaping the Song,1,1,0,0,1,100.0,0.0,0.0,4.0,0.0,OTHER SPELLS,None
+762,Street Wraith,Reaping the Song,1,1,0,0,1,100.0,0.0,0.0,4.0,0.0,CREATURES,None
+774,Swamp,Reaping the Song,1,0,1,0,1,0.0,100.0,0.0,0.0,1.0,LANDS,None
+860,Vault of Whispers,Reaping the Song,1,1,0,0,1,100.0,0.0,0.0,4.0,0.0,LANDS,None
+3,Abrade,Red Deck Wins,46,0,1,0,1,0.0,2.2,0.0,0.0,0.02,SIDEBOARDS,STR
+90,Boarding Action,Red Deck Wins,46,1,0,0,1,2.2,0.0,0.0,0.07,0.0,OTHER SPELLS,None
+104,Burning-Tree Emissary,Red Deck Wins,46,41,0,0,41,89.1,0.0,0.0,3.57,0.0,CREATURES,None
+108,Campfire,Red Deck Wins,46,0,1,0,1,0.0,2.2,0.0,0.0,0.02,OTHER SPELLS,None
+113,Cast into the Fire,Red Deck Wins,46,0,38,0,38,0.0,82.6,0.0,0.0,2.2,OTHER SPELLS,STR
+115,Chain Lightning,Red Deck Wins,46,30,0,0,30,65.2,0.0,0.0,1.41,0.0,OTHER SPELLS,STR
+128,Cleansing Wildfire,Red Deck Wins,46,0,3,0,3,0.0,6.5,0.0,0.0,0.2,OTHER SPELLS,STR
+131,Clockwork Percussionist,Red Deck Wins,46,45,0,0,45,97.8,0.0,0.0,3.91,0.0,CREATURES,None
+151,Crimson Fleet Commodore,Red Deck Wins,46,0,1,0,1,0.0,2.2,0.0,0.0,0.02,CREATURES,None
+199,Dragon Fodder,Red Deck Wins,46,1,0,0,1,2.2,0.0,0.0,0.07,0.0,OTHER SPELLS,None
+221,Electrickery,Red Deck Wins,46,0,1,0,1,0.0,2.2,0.0,0.0,0.04,OTHER SPELLS,BW
+229,End the Festivities,Red Deck Wins,46,3,30,7,40,6.5,65.2,15.2,0.33,1.89,OTHER SPELLS,BW
+235,Escape Tunnel,Red Deck Wins,46,1,0,0,1,2.2,0.0,0.0,0.02,0.0,LANDS,None
+246,Experimental Synthesizer,Red Deck Wins,46,25,0,0,25,54.3,0.0,0.0,1.48,0.0,OTHER SPELLS,None
+250,Faerie Macabre,Red Deck Wins,46,0,4,0,4,0.0,8.7,0.0,0.0,0.11,CREATURES,GH
+273,Fireblast,Red Deck Wins,46,20,0,1,21,43.5,0.0,2.2,0.52,0.02,OTHER SPELLS,STR
+279,Flaring Pain,Red Deck Wins,46,0,13,0,13,0.0,28.3,0.0,0.0,0.46,OTHER SPELLS,None
+280,Flash of Defiance,Red Deck Wins,46,0,9,0,9,0.0,19.6,0.0,0.0,0.22,SIDEBOARDS,None
+288,Forgotten Cave,Red Deck Wins,46,1,0,0,1,2.2,0.0,0.0,0.02,0.0,LANDS,None
+289,Foundry Street Denizen,Red Deck Wins,46,1,0,0,1,2.2,0.0,0.0,0.09,0.0,CREATURES,None
+293,Frenzied Goblin,Red Deck Wins,46,1,0,0,1,2.2,0.0,0.0,0.02,0.0,CREATURES,None
+300,Galvanic Blast,Red Deck Wins,46,45,0,0,45,97.8,0.0,0.0,3.91,0.0,OTHER SPELLS,STR
+314,Gingerbrute,Red Deck Wins,46,13,0,0,13,28.3,0.0,0.0,0.78,0.0,CREATURES,None
+332,Goblin Bushwhacker,Red Deck Wins,46,45,0,0,45,97.8,0.0,0.0,3.87,0.0,CREATURES,None
+333,Goblin Caves,Red Deck Wins,46,0,1,0,1,0.0,2.2,0.0,0.0,0.04,SIDEBOARDS,None
+334,Goblin Grenade,Red Deck Wins,46,0,0,1,1,0.0,0.0,2.2,0.04,0.02,OTHER SPELLS,None
+335,Goblin Instigator,Red Deck Wins,46,1,0,0,1,2.2,0.0,0.0,0.09,0.0,CREATURES,None
+336,Goblin Sledder,Red Deck Wins,46,1,0,0,1,2.2,0.0,0.0,0.07,0.0,CREATURES,None
+337,Goblin Tomb Raider,Red Deck Wins,46,45,0,0,45,97.8,0.0,0.0,3.91,0.0,CREATURES,None
+338,Goblin War Strike,Red Deck Wins,46,1,0,0,1,2.2,0.0,0.0,0.04,0.0,OTHER SPELLS,None
+344,Gorilla Shaman,Red Deck Wins,46,0,4,0,4,0.0,8.7,0.0,0.0,0.13,SIDEBOARDS,STR
+348,Great Furnace,Red Deck Wins,46,45,0,0,45,97.8,0.0,0.0,3.91,0.0,LANDS,None
+379,Highway Robbery,Red Deck Wins,46,1,0,0,1,2.2,0.0,0.0,0.09,0.0,OTHER SPELLS,None
+406,Inventor's Axe,Red Deck Wins,46,24,0,0,24,52.2,0.0,0.0,1.8,0.0,OTHER SPELLS,None
+417,K'un-Lun Warrior,Red Deck Wins,46,1,0,0,1,2.2,0.0,0.0,0.09,0.0,CREATURES,None
+423,Kessig Flamebreather,Red Deck Wins,46,1,0,0,1,2.2,0.0,0.0,0.09,0.0,CREATURES,None
+429,Krenko's Command,Red Deck Wins,46,1,0,0,1,2.2,0.0,0.0,0.07,0.0,OTHER SPELLS,None
+437,Lava Dart,Red Deck Wins,46,1,0,0,1,2.2,0.0,0.0,0.07,0.0,OTHER SPELLS,STR
+445,Lightning Bolt,Red Deck Wins,46,45,0,0,45,97.8,0.0,0.0,3.91,0.0,OTHER SPELLS,STR
+488,Mogg Raider,Red Deck Wins,46,1,0,0,1,2.2,0.0,0.0,0.07,0.0,CREATURES,None
+489,Mogg War Marshal,Red Deck Wins,46,1,0,0,1,2.2,0.0,0.0,0.09,0.0,CREATURES,None
+501,Mountain,Red Deck Wins,46,46,0,0,46,100.0,0.0,0.0,13.91,0.0,LANDS,None
+526,No Admittance,Red Deck Wins,46,4,0,0,4,8.7,0.0,0.0,0.3,0.0,OTHER SPELLS,None
+588,Pyroblast,Red Deck Wins,46,0,27,0,27,0.0,58.7,0.0,0.0,1.85,SIDEBOARDS,A
+596,Rally at the Hornburg,Red Deck Wins,46,42,0,0,42,91.3,0.0,0.0,3.65,0.0,OTHER SPELLS,None
+605,Raze,Red Deck Wins,46,0,13,0,13,0.0,28.3,0.0,0.0,0.85,SIDEBOARDS,STR
+611,Reckless Abandon,Red Deck Wins,46,1,0,0,1,2.2,0.0,0.0,0.07,0.0,OTHER SPELLS,STR
+614,Reckless Impulse,Red Deck Wins,46,26,0,0,26,56.5,0.0,0.0,1.78,0.0,OTHER SPELLS,None
+615,Reckless Lackey,Red Deck Wins,46,3,0,0,3,6.5,0.0,0.0,0.26,0.0,CREATURES,None
+618,Red Elemental Blast,Red Deck Wins,46,0,35,0,35,0.0,76.1,0.0,0.0,2.41,SIDEBOARDS,A
+621,Relic of Progenitus,Red Deck Wins,46,0,28,0,28,0.0,60.9,0.0,0.0,1.61,OTHER SPELLS,GH
+673,Searing Blaze,Red Deck Wins,46,1,3,0,4,2.2,6.5,0.0,0.02,0.11,OTHER SPELLS,STR
+715,Smash to Smithereens,Red Deck Wins,46,0,29,0,29,0.0,63.0,0.0,0.0,1.65,SIDEBOARDS,STR
+729,Soul-Guide Lantern,Red Deck Wins,46,0,7,0,7,0.0,15.2,0.0,0.0,0.33,OTHER SPELLS,GH
+730,Sparksmith,Red Deck Wins,46,1,0,0,1,2.2,0.0,0.0,0.02,0.0,CREATURES,None
+771,Suplex,Red Deck Wins,46,0,4,2,6,0.0,8.7,4.3,0.04,0.17,OTHER SPELLS,STR
+776,Sweatworks Brawler,Red Deck Wins,46,2,0,0,2,4.3,0.0,0.0,0.09,0.0,CREATURES,None
+778,Sylvok Lifestaff,Red Deck Wins,46,0,1,0,1,0.0,2.2,0.0,0.0,0.04,SIDEBOARDS,None
+785,Tectonic Hazard,Red Deck Wins,46,0,5,0,5,0.0,10.9,0.0,0.0,0.2,OTHER SPELLS,BW
+792,Thermo-Alchemist,Red Deck Wins,46,1,0,0,1,2.2,0.0,0.0,0.07,0.0,CREATURES,None
+808,Thunderous Wrath,Red Deck Wins,46,1,0,0,1,2.2,0.0,0.0,0.02,0.0,OTHER SPELLS,None
+817,Tormod's Crypt,Red Deck Wins,46,0,6,0,6,0.0,13.0,0.0,0.0,0.33,SIDEBOARDS,GH
+857,Vandalblast,Red Deck Wins,46,0,2,0,2,0.0,4.3,0.0,0.0,0.07,OTHER SPELLS,STR
+872,Voldaren Epicure,Red Deck Wins,46,45,0,0,45,97.8,0.0,0.0,3.91,0.0,CREATURES,None
+893,Wrenn's Resolve,Red Deck Wins,46,25,0,0,25,54.3,0.0,0.0,1.46,0.0,OTHER SPELLS,None
+1,Abandon Attachments,Tireless Tribe,12,7,0,0,7,58.3,0.0,0.0,0.92,0.0,OTHER SPELLS,None
+47,Aurora Eidolon,Tireless Tribe,12,12,0,0,12,100.0,0.0,0.0,4.0,0.0,CREATURES,None
+64,Battle Screech,Tireless Tribe,12,3,0,0,3,25.0,0.0,0.0,1.0,0.0,OTHER SPELLS,None
+78,Bitter Reunion,Tireless Tribe,12,4,0,0,4,33.3,0.0,0.0,0.33,0.0,OTHER SPELLS,None
+95,Boros Garrison,Tireless Tribe,12,12,0,0,12,100.0,0.0,0.0,2.0,0.0,LANDS,None
+100,Breath Weapon,Tireless Tribe,12,0,4,0,4,0.0,33.3,0.0,0.0,0.83,OTHER SPELLS,BW
+113,Cast into the Fire,Tireless Tribe,12,0,4,0,4,0.0,33.3,0.0,0.0,0.67,OTHER SPELLS,STR
+221,Electrickery,Tireless Tribe,12,0,1,0,1,0.0,8.3,0.0,0.0,0.08,OTHER SPELLS,BW
+235,Escape Tunnel,Tireless Tribe,12,12,0,0,12,100.0,0.0,0.0,4.0,0.0,LANDS,None
+254,Faithless Looting,Tireless Tribe,12,1,0,0,1,8.3,0.0,0.0,0.25,0.0,OTHER SPELLS,None
+266,Fields of Strife,Tireless Tribe,12,7,0,0,7,58.3,0.0,0.0,0.58,0.0,LANDS,None
+267,Fiery Cannonade,Tireless Tribe,12,0,3,0,3,0.0,25.0,0.0,0.0,0.5,OTHER SPELLS,BW
+279,Flaring Pain,Tireless Tribe,12,0,9,0,9,0.0,75.0,0.0,0.0,0.75,OTHER SPELLS,None
+281,Fling,Tireless Tribe,12,8,0,0,8,66.7,0.0,0.0,0.75,0.0,OTHER SPELLS,STR
+294,Frilled Deathspitter,Tireless Tribe,12,2,0,0,2,16.7,0.0,0.0,0.67,0.0,CREATURES,None
+360,Guilty Conscience,Tireless Tribe,12,2,0,0,2,16.7,0.0,0.0,0.33,0.0,OTHER SPELLS,None
+403,Inside Out,Tireless Tribe,12,12,0,0,12,100.0,0.0,0.0,4.0,0.0,OTHER SPELLS,None
+444,Lightning Axe,Tireless Tribe,12,2,0,0,2,16.7,0.0,0.0,0.42,0.0,OTHER SPELLS,STR
+445,Lightning Bolt,Tireless Tribe,12,6,0,0,6,50.0,0.0,0.0,1.75,0.0,OTHER SPELLS,STR
+450,Loran's Escape,Tireless Tribe,12,4,0,5,9,33.3,0.0,41.7,1.92,0.5,OTHER SPELLS,None
+454,Lunarch Veteran,Tireless Tribe,12,3,0,0,3,25.0,0.0,0.0,0.5,0.0,CREATURES,None
+458,Magmakin Artillerist,Tireless Tribe,12,6,0,0,6,50.0,0.0,0.0,1.5,0.0,CREATURES,None
+501,Mountain,Tireless Tribe,12,12,0,0,12,100.0,0.0,0.0,4.33,0.0,LANDS,None
+533,Obsidian Acolyte,Tireless Tribe,12,0,10,0,10,0.0,83.3,0.0,0.0,1.5,SIDEBOARDS,None
+574,Plains,Tireless Tribe,12,12,0,0,12,100.0,0.0,0.0,4.33,0.0,LANDS,None
+582,Prismatic Strands,Tireless Tribe,12,1,4,7,12,8.3,33.3,58.3,1.17,1.58,OTHER SPELLS,None
+586,Pursue the Past,Tireless Tribe,12,12,0,0,12,100.0,0.0,0.0,4.0,0.0,OTHER SPELLS,None
+588,Pyroblast,Tireless Tribe,12,0,9,0,9,0.0,75.0,0.0,0.0,2.0,SIDEBOARDS,A
+618,Red Elemental Blast,Tireless Tribe,12,0,11,0,11,0.0,91.7,0.0,0.0,2.33,SIDEBOARDS,A
+637,Rites of Initiation,Tireless Tribe,12,3,0,0,3,25.0,0.0,0.0,0.5,0.0,OTHER SPELLS,None
+654,Sandstorm Eidolon,Tireless Tribe,12,12,0,0,12,100.0,0.0,0.0,1.92,0.0,CREATURES,None
+680,Sejiri Steppe,Tireless Tribe,12,1,0,0,1,8.3,0.0,0.0,0.08,0.0,LANDS,None
+690,Shattering Blow,Tireless Tribe,12,0,1,0,1,0.0,8.3,0.0,0.0,0.17,SIDEBOARDS,STR
+693,Shenanigans,Tireless Tribe,12,0,3,0,3,0.0,25.0,0.0,0.0,0.5,OTHER SPELLS,STR
+700,Siege Smash,Tireless Tribe,12,0,4,0,4,0.0,33.3,0.0,0.0,0.83,SIDEBOARDS,STR
+720,Sneaky Snacker,Tireless Tribe,12,9,0,0,9,75.0,0.0,0.0,3.0,0.0,CREATURES,None
+740,Spirit Mascot,Tireless Tribe,12,4,0,0,4,33.3,0.0,0.0,1.17,0.0,CREATURES,None
+747,Squadron Hawk,Tireless Tribe,12,3,0,0,3,25.0,0.0,0.0,1.0,0.0,CREATURES,None
+748,Standard Bearer,Tireless Tribe,12,0,1,0,1,0.0,8.3,0.0,0.0,0.17,SIDEBOARDS,None
+802,Thraben Charm,Tireless Tribe,12,2,9,0,11,16.7,75.0,0.0,0.33,1.75,OTHER SPELLS,STR
+805,Thrilling Discovery,Tireless Tribe,12,12,0,0,12,100.0,0.0,0.0,4.0,0.0,OTHER SPELLS,None
+812,Tireless Tribe,Tireless Tribe,12,12,0,0,12,100.0,0.0,0.0,4.0,0.0,CREATURES,None
+832,Twinned Vision,Tireless Tribe,12,6,0,0,6,50.0,0.0,0.0,1.25,0.0,OTHER SPELLS,None
+857,Vandalblast,Tireless Tribe,12,0,9,0,9,0.0,75.0,0.0,0.0,0.83,OTHER SPELLS,STR
+883,Wind-Scarred Crag,Tireless Tribe,12,12,0,0,12,100.0,0.0,0.0,4.0,0.0,LANDS,None
+6,Accumulated Knowledge,Turbo Fog,17,1,0,0,1,5.9,0.0,0.0,0.24,0.0,OTHER SPELLS,None
+29,Arboreal Grazer,Turbo Fog,17,1,0,0,1,5.9,0.0,0.0,0.24,0.0,CREATURES,None
+30,Arcane Denial,Turbo Fog,17,11,0,0,11,64.7,0.0,0.0,2.53,0.0,OTHER SPELLS,A
+53,Azure Fleet Admiral,Turbo Fog,17,1,0,0,1,5.9,0.0,0.0,0.06,0.0,CREATURES,None
+62,Basilisk Gate,Turbo Fog,17,6,0,0,6,35.3,0.0,0.0,0.35,0.0,LANDS,None
+69,Behold the Multiverse,Turbo Fog,17,11,0,0,11,64.7,0.0,0.0,2.47,0.0,OTHER SPELLS,None
+79,Black Dragon Gate,Turbo Fog,17,6,0,0,6,35.3,0.0,0.0,1.29,0.0,LANDS,None
+89,Blue Elemental Blast,Turbo Fog,17,0,13,0,13,0.0,76.5,0.0,0.0,1.82,SIDEBOARDS,A
+92,Bojuka Bog,Turbo Fog,17,7,0,10,17,41.2,0.0,58.8,1.29,0.59,LANDS,GH
+108,Campfire,Turbo Fog,17,7,0,5,12,41.2,0.0,29.4,1.47,0.29,OTHER SPELLS,None
+134,Coalition Honor Guard,Turbo Fog,17,0,2,0,2,0.0,11.8,0.0,0.0,0.24,SIDEBOARDS,None
+146,Counterspell,Turbo Fog,17,3,1,2,6,17.6,5.9,11.8,0.29,0.24,OTHER SPELLS,A
+152,Crop Rotation,Turbo Fog,17,2,0,0,2,11.8,0.0,0.0,0.12,0.0,OTHER SPELLS,None
+158,Crypt Rats,Turbo Fog,17,6,0,0,6,35.3,0.0,0.0,1.06,0.0,CREATURES,BW
+163,Cut Down,Turbo Fog,17,0,3,0,3,0.0,17.6,0.0,0.0,0.65,OTHER SPELLS,STR
+174,Deep Analysis,Turbo Fog,17,1,0,0,1,5.9,0.0,0.0,0.06,0.0,OTHER SPELLS,None
+181,Desert,Turbo Fog,17,2,0,3,5,11.8,0.0,17.6,0.76,0.18,LANDS,None
+189,Dimir Aqueduct,Turbo Fog,17,2,0,0,2,11.8,0.0,0.0,0.18,0.0,LANDS,None
+195,Dispel,Turbo Fog,17,0,1,0,1,0.0,5.9,0.0,0.0,0.18,OTHER SPELLS,A
+196,Disrupt,Turbo Fog,17,1,0,0,1,5.9,0.0,0.0,0.12,0.0,OTHER SPELLS,A
+211,Duress,Turbo Fog,17,0,3,0,3,0.0,17.6,0.0,0.0,0.41,OTHER SPELLS,HD
+218,Echoing Truth,Turbo Fog,17,5,0,0,5,29.4,0.0,0.0,0.29,0.0,OTHER SPELLS,None
+227,Embrace the Paradox,Turbo Fog,17,4,1,0,5,23.5,5.9,0.0,0.76,0.06,OTHER SPELLS,None
+232,Envelop,Turbo Fog,17,0,3,0,3,0.0,17.6,0.0,0.0,0.18,OTHER SPELLS,A
+240,Eureka Moment,Turbo Fog,17,1,0,0,1,5.9,0.0,0.0,0.12,0.0,OTHER SPELLS,None
+242,Eviscerator's Insight,Turbo Fog,17,6,0,0,6,35.3,0.0,0.0,1.41,0.0,OTHER SPELLS,None
+247,Extract a Confession,Turbo Fog,17,0,1,0,1,0.0,5.9,0.0,0.0,0.18,OTHER SPELLS,STR
+250,Faerie Macabre,Turbo Fog,17,0,14,0,14,0.0,82.4,0.0,0.0,1.59,CREATURES,GH
+253,Faerie Trickery,Turbo Fog,17,0,5,0,5,0.0,29.4,0.0,0.0,0.29,SIDEBOARDS,A
+256,Fanatical Offering,Turbo Fog,17,6,0,0,6,35.3,0.0,0.0,1.41,0.0,OTHER SPELLS,None
+282,Fog,Turbo Fog,17,13,0,1,14,76.5,0.0,5.9,1.41,0.06,OTHER SPELLS,None
+287,Forest,Turbo Fog,17,16,0,0,16,94.1,0.0,0.0,2.24,0.0,LANDS,None
+311,Gigadrowse,Turbo Fog,17,2,2,0,4,11.8,11.8,0.0,0.18,0.12,OTHER SPELLS,None
+342,Golgari Rot Farm,Turbo Fog,17,7,0,0,7,41.2,0.0,0.0,0.47,0.0,LANDS,None
+352,Grip of Amnesia,Turbo Fog,17,0,1,1,2,0.0,5.9,5.9,0.06,0.12,OTHER SPELLS,None
+353,Growth Spiral,Turbo Fog,17,6,0,0,6,35.3,0.0,0.0,1.35,0.0,OTHER SPELLS,None
+373,Heap Gate,Turbo Fog,17,6,0,0,6,35.3,0.0,0.0,1.41,0.0,LANDS,None
+374,Heaped Harvest,Turbo Fog,17,3,0,0,3,17.6,0.0,0.0,0.18,0.0,OTHER SPELLS,None
+375,Heritage Reclamation,Turbo Fog,17,0,2,0,2,0.0,11.8,0.0,0.0,0.18,OTHER SPELLS,STR
+390,Hydroblast,Turbo Fog,17,0,15,0,15,0.0,88.2,0.0,0.0,3.06,SIDEBOARDS,A
+393,Ice Tunnel,Turbo Fog,17,1,0,0,1,5.9,0.0,0.0,0.06,0.0,LANDS,None
+395,Ichor Wellspring,Turbo Fog,17,6,0,0,6,35.3,0.0,0.0,1.41,0.0,OTHER SPELLS,None
+407,Island,Turbo Fog,17,11,0,0,11,64.7,0.0,0.0,3.41,0.0,LANDS,None
+421,Keep Watch,Turbo Fog,17,3,0,0,3,17.6,0.0,0.0,0.47,0.0,OTHER SPELLS,None
+424,Khalni Garden,Turbo Fog,17,6,0,0,6,35.3,0.0,0.0,1.12,0.0,LANDS,None
+434,Last Rites,Turbo Fog,17,0,2,0,2,0.0,11.8,0.0,0.0,0.12,SIDEBOARDS,None
+440,Lembas,Turbo Fog,17,6,0,0,6,35.3,0.0,0.0,1.06,0.0,OTHER SPELLS,None
+455,Lórien Revealed,Turbo Fog,17,11,0,0,11,64.7,0.0,0.0,2.59,0.0,OTHER SPELLS,None
+466,Manor Gate,Turbo Fog,17,6,0,0,6,35.3,0.0,0.0,0.88,0.0,LANDS,None
+478,Memory Leak,Turbo Fog,17,1,1,0,2,5.9,5.9,0.0,0.18,0.12,OTHER SPELLS,None
+493,Moment's Peace,Turbo Fog,17,17,0,0,17,100.0,0.0,0.0,4.0,0.0,OTHER SPELLS,None
+506,Murmuring Mystic,Turbo Fog,17,0,8,0,8,0.0,47.1,0.0,0.0,1.0,CREATURES,None
+524,Nihil Spellbomb,Turbo Fog,17,6,3,0,9,35.3,17.6,0.0,0.71,0.29,OTHER SPELLS,GH
+539,Oona's Grace,Turbo Fog,17,4,1,0,5,23.5,5.9,0.0,0.24,0.06,OTHER SPELLS,None
+542,Opt,Turbo Fog,17,5,0,0,5,29.4,0.0,0.0,0.29,0.0,OTHER SPELLS,None
+555,Paradox Gardens,Turbo Fog,17,3,0,0,3,17.6,0.0,0.0,0.29,0.0,LANDS,None
+566,Pestilence,Turbo Fog,17,0,1,0,1,0.0,5.9,0.0,0.0,0.12,OTHER SPELLS,BW
+568,Pieces of the Puzzle,Turbo Fog,17,1,0,0,1,5.9,0.0,0.0,0.06,0.0,OTHER SPELLS,None
+575,Plunder the Trollshaws,Turbo Fog,17,11,0,0,11,64.7,0.0,0.0,2.59,0.0,OTHER SPELLS,None
+588,Pyroblast,Turbo Fog,17,0,5,0,5,0.0,29.4,0.0,0.0,0.82,SIDEBOARDS,A
+590,Radiant Fountain,Turbo Fog,17,5,0,0,5,29.4,0.0,0.0,0.59,0.0,LANDS,None
+616,Reckoner's Bargain,Turbo Fog,17,3,0,0,3,17.6,0.0,0.0,0.35,0.0,OTHER SPELLS,None
+621,Relic of Progenitus,Turbo Fog,17,0,4,0,4,0.0,23.5,0.0,0.0,0.35,OTHER SPELLS,GH
+626,Respite,Turbo Fog,17,10,0,0,10,58.8,0.0,0.0,0.59,0.0,OTHER SPELLS,None
+640,Rotten Reunion,Turbo Fog,17,0,1,0,1,0.0,5.9,0.0,0.0,0.12,SIDEBOARDS,GH
+648,Sagittars' Volley,Turbo Fog,17,0,5,0,5,0.0,29.4,0.0,0.0,0.29,SIDEBOARDS,None
+704,Simic Growth Chamber,Turbo Fog,17,11,0,0,11,64.7,0.0,0.0,2.59,0.0,LANDS,None
+751,Steel Sabotage,Turbo Fog,17,0,5,0,5,0.0,29.4,0.0,0.0,0.29,SIDEBOARDS,A
+761,Stream of Thought,Turbo Fog,17,17,0,0,17,100.0,0.0,0.0,1.65,0.0,OTHER SPELLS,None
+774,Swamp,Turbo Fog,17,6,0,0,6,35.3,0.0,0.0,1.35,0.0,LANDS,None
+781,Tangle,Turbo Fog,17,15,0,0,15,88.2,0.0,0.0,2.53,0.0,OTHER SPELLS,None
+782,Tangled Islet,Turbo Fog,17,11,0,0,11,64.7,0.0,0.0,1.18,0.0,LANDS,None
+797,Thornwood Falls,Turbo Fog,17,11,0,0,11,64.7,0.0,0.0,2.35,0.0,LANDS,None
+800,Thought Vessel,Turbo Fog,17,6,0,0,6,35.3,0.0,0.0,0.35,0.0,OTHER SPELLS,None
+819,Toxin Analysis,Turbo Fog,17,6,0,0,6,35.3,0.0,0.0,0.35,0.0,OTHER SPELLS,None
+829,Troublemaker Ouphe,Turbo Fog,17,0,5,0,5,0.0,29.4,0.0,0.0,0.65,CREATURES,STR
+857,Vandalblast,Turbo Fog,17,0,2,0,2,0.0,11.8,0.0,0.0,0.24,OTHER SPELLS,STR
+862,Vendetta,Turbo Fog,17,0,2,0,2,0.0,11.8,0.0,0.0,0.12,SIDEBOARDS,STR
+876,Weather the Storm,Turbo Fog,17,17,0,0,17,100.0,0.0,0.0,3.94,0.0,OTHER SPELLS,None
+24,Annul,UR Control,15,0,12,0,12,0.0,80.0,0.0,0.0,1.93,SIDEBOARDS,A
+44,Augur of Bolas,UR Control,15,9,0,0,9,60.0,0.0,0.0,2.27,0.0,CREATURES,None
+53,Azure Fleet Admiral,UR Control,15,7,0,0,7,46.7,0.0,0.0,0.67,0.0,CREATURES,None
+89,Blue Elemental Blast,UR Control,15,0,2,0,2,0.0,13.3,0.0,0.0,0.47,SIDEBOARDS,A
+98,Brainstorm,UR Control,15,8,0,0,8,53.3,0.0,0.0,1.8,0.0,OTHER SPELLS,None
+100,Breath Weapon,UR Control,15,11,1,2,14,73.3,6.7,13.3,1.73,0.27,OTHER SPELLS,BW
+108,Campfire,UR Control,15,7,5,2,14,46.7,33.3,13.3,1.13,0.73,OTHER SPELLS,None
+113,Cast into the Fire,UR Control,15,2,1,3,6,13.3,6.7,20.0,0.33,0.4,OTHER SPELLS,STR
+146,Counterspell,UR Control,15,15,0,0,15,100.0,0.0,0.0,4.0,0.0,OTHER SPELLS,A
+151,Crimson Fleet Commodore,UR Control,15,6,1,0,7,40.0,6.7,0.0,0.47,0.07,CREATURES,None
+195,Dispel,UR Control,15,7,0,1,8,46.7,0.0,6.7,0.93,0.07,OTHER SPELLS,A
+205,Dreams of Laguna,UR Control,15,1,0,0,1,6.7,0.0,0.0,0.27,0.0,OTHER SPELLS,None
+232,Envelop,UR Control,15,0,9,0,9,0.0,60.0,0.0,0.0,1.2,OTHER SPELLS,A
+251,Faerie Miscreant,UR Control,15,1,0,0,1,6.7,0.0,0.0,0.27,0.0,CREATURES,None
+252,Faerie Seer,UR Control,15,2,0,0,2,13.3,0.0,0.0,0.53,0.0,CREATURES,None
+301,Galvanic Discharge,UR Control,15,7,0,0,7,46.7,0.0,0.0,1.87,0.0,OTHER SPELLS,STR
+390,Hydroblast,UR Control,15,0,14,0,14,0.0,93.3,0.0,0.0,2.87,SIDEBOARDS,A
+445,Lightning Bolt,UR Control,15,1,0,0,1,6.7,0.0,0.0,0.2,0.0,OTHER SPELLS,STR
+451,Lose Focus,UR Control,15,4,0,0,4,26.7,0.0,0.0,0.27,0.0,OTHER SPELLS,A
+455,Lórien Revealed,UR Control,15,15,0,0,15,100.0,0.0,0.0,4.0,0.0,OTHER SPELLS,None
+497,Moon-Circuit Hacker,UR Control,15,2,0,0,2,13.3,0.0,0.0,0.2,0.0,CREATURES,None
+506,Murmuring Mystic,UR Control,15,13,0,0,13,86.7,0.0,0.0,2.4,0.0,CREATURES,None
+525,Ninja of the Deep Hours,UR Control,15,2,0,0,2,13.3,0.0,0.0,0.33,0.0,CREATURES,None
+563,Perilous Landscape,UR Control,15,11,0,0,11,73.3,0.0,0.0,1.93,0.0,LANDS,None
+575,Plunder the Trollshaws,UR Control,15,14,0,0,14,93.3,0.0,0.0,3.07,0.0,OTHER SPELLS,None
+577,Ponder,UR Control,15,1,0,0,1,6.7,0.0,0.0,0.27,0.0,OTHER SPELLS,None
+578,Preordain,UR Control,15,12,0,0,12,80.0,0.0,0.0,3.07,0.0,OTHER SPELLS,None
+588,Pyroblast,UR Control,15,0,15,0,15,0.0,100.0,0.0,0.0,3.47,SIDEBOARDS,A
+621,Relic of Progenitus,UR Control,15,0,2,0,2,0.0,13.3,0.0,0.0,0.4,OTHER SPELLS,GH
+677,Seething Landscape,UR Control,15,4,0,0,4,26.7,0.0,0.0,0.53,0.0,LANDS,None
+708,Skred,UR Control,15,15,0,0,15,100.0,0.0,0.0,4.0,0.0,OTHER SPELLS,STR
+722,Snow-Covered Island,UR Control,15,15,0,0,15,100.0,0.0,0.0,9.27,0.0,LANDS,None
+723,Snow-Covered Mountain,UR Control,15,15,0,0,15,100.0,0.0,0.0,2.8,0.0,LANDS,None
+729,Soul-Guide Lantern,UR Control,15,1,8,1,10,6.7,53.3,6.7,0.2,1.2,OTHER SPELLS,GH
+731,Spell Pierce,UR Control,15,8,0,0,8,53.3,0.0,0.0,1.4,0.0,OTHER SPELLS,A
+732,Spellstutter Sprite,UR Control,15,2,0,0,2,13.3,0.0,0.0,0.53,0.0,CREATURES,A
+771,Suplex,UR Control,15,7,0,0,7,46.7,0.0,0.0,1.6,0.0,OTHER SPELLS,STR
+814,Tolarian Terror,UR Control,15,7,0,0,7,46.7,0.0,0.0,1.87,0.0,CREATURES,None
+832,Twinned Vision,UR Control,15,7,0,0,7,46.7,0.0,0.0,1.87,0.0,OTHER SPELLS,None
+853,Utter Insignificance,UR Control,15,0,1,0,1,0.0,6.7,0.0,0.0,0.13,SIDEBOARDS,None
+857,Vandalblast,UR Control,15,0,14,0,14,0.0,93.3,0.0,0.0,1.8,OTHER SPELLS,STR
+871,Volatile Fjord,UR Control,15,15,0,0,15,100.0,0.0,0.0,3.93,0.0,LANDS,None
+7,Accursed Marauder,Urzatron,50,0,1,0,1,0.0,2.0,0.0,0.0,0.06,CREATURES,STR
+20,Ancient Grudge,Urzatron,50,0,12,0,12,0.0,24.0,0.0,0.0,0.42,SIDEBOARDS,STR
+21,Ancient Stirrings,Urzatron,50,27,0,0,27,54.0,0.0,0.0,2.08,0.0,OTHER SPELLS,None
+23,Annoyed Altisaur,Urzatron,50,5,0,0,5,10.0,0.0,0.0,0.26,0.0,CREATURES,None
+37,Arms of Hadar,Urzatron,50,0,1,0,1,0.0,2.0,0.0,0.0,0.06,OTHER SPELLS,BW
+42,Ashnod's Altar,Urzatron,50,5,0,0,5,10.0,0.0,0.0,0.3,0.0,OTHER SPELLS,None
+49,Avenging Hunter,Urzatron,50,2,0,0,2,4.0,0.0,0.0,0.14,0.0,CREATURES,None
+55,Balustrade Spy,Urzatron,50,0,4,0,4,0.0,8.0,0.0,0.0,0.16,CREATURES,None
+60,Barrels of Blasting Jelly,Urzatron,50,33,0,0,33,66.0,0.0,0.0,1.74,0.0,OTHER SPELLS,STR
+84,Blood Fountain,Urzatron,50,4,0,1,5,8.0,0.0,2.0,0.1,0.02,OTHER SPELLS,None
+89,Blue Elemental Blast,Urzatron,50,0,23,0,23,0.0,46.0,0.0,0.0,1.4,SIDEBOARDS,A
+91,Boarding Party,Urzatron,50,8,0,0,8,16.0,0.0,0.0,0.58,0.0,CREATURES,None
+92,Bojuka Bog,Urzatron,50,39,0,5,44,78.0,0.0,10.0,0.9,0.1,LANDS,GH
+93,Bonder's Ornament,Urzatron,50,43,0,0,43,86.0,0.0,0.0,1.88,0.0,OTHER SPELLS,None
+96,Boulderbranch Golem,Urzatron,50,16,0,0,16,32.0,0.0,0.0,0.86,0.0,CREATURES,None
+98,Brainstorm,Urzatron,50,1,0,0,1,2.0,0.0,0.0,0.02,0.0,OTHER SPELLS,None
+99,Bramble Wurm,Urzatron,50,39,6,4,49,78.0,12.0,8.0,3.16,0.52,CREATURES,None
+100,Breath Weapon,Urzatron,50,5,20,11,36,10.0,40.0,22.0,0.52,1.68,OTHER SPELLS,BW
+107,Call Damage Control,Urzatron,50,4,12,1,17,8.0,24.0,2.0,0.1,0.54,OTHER SPELLS,None
+109,Candy Trail,Urzatron,50,20,0,0,20,40.0,0.0,0.0,1.34,0.0,OTHER SPELLS,None
+112,Cast Down,Urzatron,50,7,2,0,9,14.0,4.0,0.0,0.44,0.08,OTHER SPELLS,STR
+113,Cast into the Fire,Urzatron,50,0,1,0,1,0.0,2.0,0.0,0.0,0.04,OTHER SPELLS,STR
+121,Chromatic Star,Urzatron,50,1,0,0,1,2.0,0.0,0.0,0.08,0.0,OTHER SPELLS,None
+124,Circle of Protection: Green,Urzatron,50,0,1,0,1,0.0,2.0,0.0,0.0,0.04,SIDEBOARDS,None
+134,Coalition Honor Guard,Urzatron,50,0,11,0,11,0.0,22.0,0.0,0.0,0.42,SIDEBOARDS,None
+140,Conduit Pylons,Urzatron,50,33,0,0,33,66.0,0.0,0.0,1.14,0.0,LANDS,None
+152,Crop Rotation,Urzatron,50,39,0,1,40,78.0,0.0,2.0,1.72,0.02,OTHER SPELLS,None
+155,Cryogen Relic,Urzatron,50,5,0,0,5,10.0,0.0,0.0,0.3,0.0,OTHER SPELLS,None
+158,Crypt Rats,Urzatron,50,1,0,2,3,2.0,0.0,4.0,0.14,0.04,CREATURES,BW
+160,Crystal Grotto,Urzatron,50,8,0,0,8,16.0,0.0,0.0,0.3,0.0,LANDS,None
+162,Custodi Squire,Urzatron,50,3,0,0,3,6.0,0.0,0.0,0.06,0.0,CREATURES,None
+163,Cut Down,Urzatron,50,0,1,0,1,0.0,2.0,0.0,0.0,0.04,OTHER SPELLS,STR
+181,Desert,Urzatron,50,1,0,0,1,2.0,0.0,0.0,0.06,0.0,LANDS,None
+191,Dinrova Horror,Urzatron,50,1,0,0,1,2.0,0.0,0.0,0.02,0.0,CREATURES,HD
+194,Dispatch,Urzatron,50,1,0,0,1,2.0,0.0,0.0,0.08,0.0,OTHER SPELLS,STR
+197,Disturbed Burial,Urzatron,50,1,5,0,6,2.0,10.0,0.0,0.02,0.1,OTHER SPELLS,None
+215,Earth Rift,Urzatron,50,0,1,0,1,0.0,2.0,0.0,0.0,0.04,SIDEBOARDS,STR
+221,Electrickery,Urzatron,50,0,1,0,1,0.0,2.0,0.0,0.0,0.04,OTHER SPELLS,BW
+230,Energy Refractor,Urzatron,50,11,0,0,11,22.0,0.0,0.0,0.22,0.0,OTHER SPELLS,None
+232,Envelop,Urzatron,50,0,2,0,2,0.0,4.0,0.0,0.0,0.04,OTHER SPELLS,A
+233,Ephemerate,Urzatron,50,7,0,0,7,14.0,0.0,0.0,0.14,0.0,OTHER SPELLS,None
+242,Eviscerator's Insight,Urzatron,50,6,0,0,6,12.0,0.0,0.0,0.38,0.0,OTHER SPELLS,None
+243,Exclude,Urzatron,50,1,0,0,1,2.0,0.0,0.0,0.02,0.0,OTHER SPELLS,A
+245,Expedition Map,Urzatron,50,50,0,0,50,100.0,0.0,0.0,3.98,0.0,OTHER SPELLS,None
+247,Extract a Confession,Urzatron,50,0,2,0,2,0.0,4.0,0.0,0.0,0.08,OTHER SPELLS,STR
+250,Faerie Macabre,Urzatron,50,0,4,0,4,0.0,8.0,0.0,0.0,0.18,CREATURES,GH
+258,Fanged Flames,Urzatron,50,0,1,0,1,0.0,2.0,0.0,0.0,0.06,OTHER SPELLS,STR
+259,Fangren Marauder,Urzatron,50,1,2,1,4,2.0,4.0,2.0,0.1,0.12,CREATURES,None
+267,Fiery Cannonade,Urzatron,50,0,4,3,7,0.0,8.0,6.0,0.08,0.3,OTHER SPELLS,BW
+279,Flaring Pain,Urzatron,50,0,1,0,1,0.0,2.0,0.0,0.0,0.02,OTHER SPELLS,None
+287,Forest,Urzatron,50,34,0,0,34,68.0,0.0,0.0,1.44,0.0,LANDS,None
+304,Generous Ent,Urzatron,50,23,0,0,23,46.0,0.0,0.0,0.96,0.0,CREATURES,None
+309,Ghostly Flicker,Urzatron,50,16,0,0,16,32.0,0.0,0.0,1.0,0.0,OTHER SPELLS,None
+310,Giant's Boulder,Urzatron,50,50,0,0,50,100.0,0.0,0.0,4.0,0.0,OTHER SPELLS,STR
+341,Golem Foundry,Urzatron,50,5,0,0,5,10.0,0.0,0.0,0.3,0.0,OTHER SPELLS,None
+369,Haunted Fengraf,Urzatron,50,26,0,0,26,52.0,0.0,0.0,0.52,0.0,LANDS,None
+375,Heritage Reclamation,Urzatron,50,1,1,0,2,2.0,2.0,0.0,0.02,0.04,OTHER SPELLS,STR
+377,Hidden Grotto,Urzatron,50,10,0,0,10,20.0,0.0,0.0,0.36,0.0,LANDS,None
+390,Hydroblast,Urzatron,50,0,19,0,19,0.0,38.0,0.0,0.0,1.28,SIDEBOARDS,A
+395,Ichor Wellspring,Urzatron,50,2,0,0,2,4.0,0.0,0.0,0.08,0.0,OTHER SPELLS,None
+401,Impulse,Urzatron,50,2,0,0,2,4.0,0.0,0.0,0.14,0.0,OTHER SPELLS,None
+407,Island,Urzatron,50,16,0,0,16,32.0,0.0,0.0,0.7,0.0,LANDS,None
+419,Kaervek's Torch,Urzatron,50,19,5,0,24,38.0,10.0,0.0,0.38,0.1,OTHER SPELLS,STR
+440,Lembas,Urzatron,50,6,0,0,6,12.0,0.0,0.0,0.44,0.0,OTHER SPELLS,None
+455,Lórien Revealed,Urzatron,50,6,0,0,6,12.0,0.0,0.0,0.32,0.0,OTHER SPELLS,None
+456,Maelstrom Colossus,Urzatron,50,23,0,0,23,46.0,0.0,0.0,1.84,0.0,CREATURES,None
+463,Malevolent Rumble,Urzatron,50,8,0,0,8,16.0,0.0,0.0,0.62,0.0,OTHER SPELLS,None
+480,Mesmeric Fiend,Urzatron,50,0,1,0,1,0.0,2.0,0.0,0.0,0.04,CREATURES,HD
+487,Mnemonic Wall,Urzatron,50,7,0,0,7,14.0,0.0,0.0,0.34,0.0,CREATURES,None
+492,Molten Tributary,Urzatron,50,2,0,0,2,4.0,0.0,0.0,0.04,0.0,LANDS,None
+493,Moment's Peace,Urzatron,50,7,15,2,24,14.0,30.0,4.0,0.4,0.92,OTHER SPELLS,None
+504,Mulldrifter,Urzatron,50,15,0,0,15,30.0,0.0,0.0,0.92,0.0,CREATURES,None
+505,Multani's Decree,Urzatron,50,0,1,0,1,0.0,2.0,0.0,0.0,0.04,SIDEBOARDS,BW
+506,Murmuring Mystic,Urzatron,50,1,0,0,1,2.0,0.0,0.0,0.02,0.0,CREATURES,None
+511,Myr Kinsmith,Urzatron,50,4,0,0,4,8.0,0.0,0.0,0.12,0.0,CREATURES,None
+512,Myr Retriever,Urzatron,50,5,0,0,5,10.0,0.0,0.0,0.4,0.0,CREATURES,None
+513,Mysidian Elder,Urzatron,50,6,0,0,6,12.0,0.0,0.0,0.42,0.0,CREATURES,None
+514,Mystical Teachings,Urzatron,50,7,0,0,7,14.0,0.0,0.0,0.28,0.0,OTHER SPELLS,None
+520,Negate,Urzatron,50,0,1,0,1,0.0,2.0,0.0,0.0,0.04,OTHER SPELLS,A
+524,Nihil Spellbomb,Urzatron,50,0,4,0,4,0.0,8.0,0.0,0.0,0.22,OTHER SPELLS,GH
+532,Nyxborn Hydra,Urzatron,50,6,0,0,6,12.0,0.0,0.0,0.42,0.0,CREATURES,None
+552,Pactdoll Terror,Urzatron,50,2,0,0,2,4.0,0.0,0.0,0.04,0.0,CREATURES,None
+569,Pilfer,Urzatron,50,0,5,0,5,0.0,10.0,0.0,0.0,0.28,SIDEBOARDS,HD
+570,Pinnacle Kill-Ship,Urzatron,50,18,0,1,19,36.0,0.0,2.0,1.3,0.02,OTHER SPELLS,STR
+575,Plunder the Trollshaws,Urzatron,50,4,0,0,4,8.0,0.0,0.0,0.26,0.0,OTHER SPELLS,None
+580,Primordial Pachyderm,Urzatron,50,1,0,0,1,2.0,0.0,0.0,0.08,0.0,CREATURES,None
+583,Prohibit,Urzatron,50,7,0,0,7,14.0,0.0,0.0,0.14,0.0,OTHER SPELLS,A
+584,Prophetic Prism,Urzatron,50,20,0,0,20,40.0,0.0,0.0,1.3,0.0,OTHER SPELLS,None
+585,Pulse of Murasa,Urzatron,50,14,3,0,17,28.0,6.0,0.0,0.32,0.1,OTHER SPELLS,None
+588,Pyroblast,Urzatron,50,0,5,0,5,0.0,10.0,0.0,0.0,0.3,SIDEBOARDS,A
+598,Ram Through,Urzatron,50,1,0,0,1,2.0,0.0,0.0,0.04,0.0,OTHER SPELLS,STR
+618,Red Elemental Blast,Urzatron,50,0,4,0,4,0.0,8.0,0.0,0.0,0.24,SIDEBOARDS,A
+621,Relic of Progenitus,Urzatron,50,2,17,1,20,4.0,34.0,2.0,0.12,1.02,OTHER SPELLS,GH
+623,Remote Isle,Urzatron,50,2,0,0,2,4.0,0.0,0.0,0.04,0.0,LANDS,None
+628,Return to Dust,Urzatron,50,1,1,0,2,2.0,2.0,0.0,0.02,0.02,OTHER SPELLS,STR
+629,Reverent Silence,Urzatron,50,0,3,0,3,0.0,6.0,0.0,0.0,0.1,SIDEBOARDS,BW
+638,Rolling Thunder,Urzatron,50,3,1,0,4,6.0,2.0,0.0,0.06,0.02,OTHER SPELLS,STR
+639,Rooftop Percher,Urzatron,50,14,0,0,14,28.0,0.0,0.0,0.68,0.0,CREATURES,None
+643,Rush of Knowledge,Urzatron,50,1,0,0,1,2.0,0.0,0.0,0.06,0.0,OTHER SPELLS,None
+664,Scour from Existence,Urzatron,50,1,3,0,4,2.0,6.0,0.0,0.04,0.14,OTHER SPELLS,STR
+683,Serene Heart,Urzatron,50,0,3,0,3,0.0,6.0,0.0,0.0,0.1,SIDEBOARDS,BW
+713,Slippery Karst,Urzatron,50,2,0,0,2,4.0,0.0,0.0,0.04,0.0,LANDS,None
+714,Smash to Dust,Urzatron,50,0,3,0,3,0.0,6.0,0.0,0.0,0.12,SIDEBOARDS,BW
+719,Snap,Urzatron,50,2,0,0,2,4.0,0.0,0.0,0.12,0.0,OTHER SPELLS,None
+729,Soul-Guide Lantern,Urzatron,50,3,2,0,5,6.0,4.0,0.0,0.12,0.12,OTHER SPELLS,GH
+748,Standard Bearer,Urzatron,50,0,1,0,1,0.0,2.0,0.0,0.0,0.04,SIDEBOARDS,None
+758,Stonehorn Dignitary,Urzatron,50,1,1,5,7,2.0,2.0,10.0,0.12,0.14,CREATURES,None
+768,Summon: Fat Chocobo,Urzatron,50,1,0,0,1,2.0,0.0,0.0,0.02,0.0,CREATURES,None
+772,Surveillance Room,Urzatron,50,2,0,0,2,4.0,0.0,0.0,0.06,0.0,LANDS,None
+774,Swamp,Urzatron,50,1,0,0,1,2.0,0.0,0.0,0.02,0.0,LANDS,None
+778,Sylvok Lifestaff,Urzatron,50,0,1,0,1,0.0,2.0,0.0,0.0,0.02,SIDEBOARDS,None
+780,Tamiyo's Safekeeping,Urzatron,50,0,7,0,7,0.0,14.0,0.0,0.0,0.3,OTHER SPELLS,None
+782,Tangled Islet,Urzatron,50,6,0,0,6,12.0,0.0,0.0,0.12,0.0,LANDS,None
+794,Thorn of the Black Rose,Urzatron,50,2,0,0,2,4.0,0.0,0.0,0.04,0.0,CREATURES,None
+802,Thraben Charm,Urzatron,50,0,4,0,4,0.0,8.0,0.0,0.0,0.08,OTHER SPELLS,STR
+813,Tithing Blade,Urzatron,50,0,2,0,2,0.0,4.0,0.0,0.0,0.08,OTHER SPELLS,STR
+817,Tormod's Crypt,Urzatron,50,0,1,0,1,0.0,2.0,0.0,0.0,0.04,SIDEBOARDS,GH
+834,Ulamog's Crusher,Urzatron,50,2,2,0,4,4.0,4.0,0.0,0.08,0.06,CREATURES,None
+842,Unfathomable Truths,Urzatron,50,24,0,0,24,48.0,0.0,0.0,1.38,0.0,OTHER SPELLS,None
+846,Unwind,Urzatron,50,7,0,0,7,14.0,0.0,0.0,0.14,0.0,OTHER SPELLS,A
+848,Urza's Mine,Urzatron,50,50,0,0,50,100.0,0.0,0.0,4.0,0.0,LANDS,None
+849,Urza's Power Plant,Urzatron,50,50,0,0,50,100.0,0.0,0.0,4.0,0.0,LANDS,None
+850,Urza's Tower,Urzatron,50,50,0,0,50,100.0,0.0,0.0,4.0,0.0,LANDS,None
+857,Vandalblast,Urzatron,50,0,36,0,36,0.0,72.0,0.0,0.0,1.36,OTHER SPELLS,STR
+868,Visionary's Dance,Urzatron,50,6,0,0,6,12.0,0.0,0.0,0.38,0.0,OTHER SPELLS,None
+876,Weather the Storm,Urzatron,50,4,8,8,20,8.0,16.0,16.0,0.48,0.64,OTHER SPELLS,None
+880,Whispersilk Cloak,Urzatron,50,0,3,0,3,0.0,6.0,0.0,0.0,0.06,SIDEBOARDS,None
+887,Wizard's Rockets,Urzatron,50,3,0,0,3,6.0,0.0,0.0,0.18,0.0,OTHER SPELLS,None
+888,Wooded Ridgeline,Urzatron,50,2,0,0,2,4.0,0.0,0.0,0.04,0.0,LANDS,None
+890,Workshop Assistant,Urzatron,50,2,0,0,2,4.0,0.0,0.0,0.08,0.0,CREATURES,None
+894,Wretched Gryff,Urzatron,50,1,0,0,1,2.0,0.0,0.0,0.04,0.0,CREATURES,None
+895,Writhing Chrysalis,Urzatron,50,4,0,0,4,8.0,0.0,0.0,0.32,0.0,CREATURES,None
+7,Accursed Marauder,Walls Combo,4,0,1,0,1,0.0,25.0,0.0,0.0,0.75,CREATURES,STR
+49,Avenging Hunter,Walls Combo,4,0,1,1,2,0.0,25.0,25.0,0.25,1.0,CREATURES,None
+50,Axebane Guardian,Walls Combo,4,3,0,0,3,75.0,0.0,0.0,3.0,0.0,CREATURES,None
+55,Balustrade Spy,Walls Combo,4,1,0,0,1,25.0,0.0,0.0,1.0,0.0,CREATURES,None
+66,Beastrider Vanguard,Walls Combo,4,2,0,0,2,50.0,0.0,0.0,0.75,0.0,CREATURES,None
+86,Bloodrite Invoker,Walls Combo,4,1,0,0,1,25.0,0.0,0.0,0.25,0.0,CREATURES,None
+150,Crimson Acolyte,Walls Combo,4,0,2,0,2,0.0,50.0,0.0,0.0,0.75,SIDEBOARDS,None
+203,Dread Return,Walls Combo,4,1,0,0,1,25.0,0.0,0.0,0.5,0.0,OTHER SPELLS,None
+206,Drift of Phantasms,Walls Combo,4,3,0,0,3,75.0,0.0,0.0,2.75,0.0,CREATURES,None
+250,Faerie Macabre,Walls Combo,4,0,4,0,4,0.0,100.0,0.0,0.0,2.0,CREATURES,GH
+279,Flaring Pain,Walls Combo,4,0,1,0,1,0.0,25.0,0.0,0.0,0.25,OTHER SPELLS,None
+287,Forest,Walls Combo,4,4,0,0,4,100.0,0.0,0.0,9.25,0.0,LANDS,None
+291,Freed from the Real,Walls Combo,4,3,0,0,3,75.0,0.0,0.0,0.75,0.0,OTHER SPELLS,None
+299,Galvanic Alchemist,Walls Combo,4,3,0,0,3,75.0,0.0,0.0,0.75,0.0,CREATURES,None
+302,Gatecreeper Vine,Walls Combo,4,1,0,0,1,25.0,0.0,0.0,0.75,0.0,CREATURES,None
+304,Generous Ent,Walls Combo,4,4,0,0,4,100.0,0.0,0.0,3.25,0.0,CREATURES,None
+344,Gorilla Shaman,Walls Combo,4,0,2,0,2,0.0,50.0,0.0,0.0,0.75,SIDEBOARDS,STR
+412,Jaspera Sentinel,Walls Combo,4,1,0,0,1,25.0,0.0,0.0,0.5,0.0,CREATURES,None
+432,Land Grant,Walls Combo,4,1,0,0,1,25.0,0.0,0.0,1.0,0.0,OTHER SPELLS,None
+439,Lead the Stampede,Walls Combo,4,4,0,0,4,100.0,0.0,0.0,3.5,0.0,OTHER SPELLS,None
+448,Llanowar Elves,Walls Combo,4,1,0,0,1,25.0,0.0,0.0,0.5,0.0,CREATURES,None
+452,Lotleth Giant,Walls Combo,4,1,0,0,1,25.0,0.0,0.0,0.5,0.0,CREATURES,None
+473,Masked Vandal,Walls Combo,4,1,1,0,2,25.0,25.0,0.0,0.75,0.75,CREATURES,STR
+480,Mesmeric Fiend,Walls Combo,4,0,0,1,1,0.0,0.0,25.0,0.75,0.25,CREATURES,HD
+485,Mirrorshell Crab,Walls Combo,4,0,1,0,1,0.0,25.0,0.0,0.0,0.75,SIDEBOARDS,A
+487,Mnemonic Wall,Walls Combo,4,1,0,0,1,25.0,0.0,0.0,0.25,0.0,CREATURES,None
+532,Nyxborn Hydra,Walls Combo,4,1,1,0,2,25.0,25.0,0.0,0.5,0.25,CREATURES,None
+533,Obsidian Acolyte,Walls Combo,4,0,2,0,2,0.0,50.0,0.0,0.0,0.75,SIDEBOARDS,None
+546,Orochi Leafcaller,Walls Combo,4,3,0,0,3,75.0,0.0,0.0,1.5,0.0,CREATURES,None
+551,Overgrown Battlement,Walls Combo,4,4,0,0,4,100.0,0.0,0.0,4.0,0.0,CREATURES,None
+585,Pulse of Murasa,Walls Combo,4,1,1,0,2,25.0,25.0,0.0,0.25,0.25,OTHER SPELLS,None
+589,Quirion Ranger,Walls Combo,4,4,0,0,4,100.0,0.0,0.0,3.75,0.0,CREATURES,None
+610,Reaping the Graves,Walls Combo,4,3,0,0,3,75.0,0.0,0.0,0.75,0.0,OTHER SPELLS,None
+649,Sagu Wildling,Walls Combo,4,3,0,0,3,75.0,0.0,0.0,2.25,0.0,CREATURES,None
+650,Saiba Cryptomancer,Walls Combo,4,0,1,0,1,0.0,25.0,0.0,0.0,0.75,SIDEBOARDS,None
+656,Saruli Caretaker,Walls Combo,4,4,0,0,4,100.0,0.0,0.0,4.0,0.0,CREATURES,None
+662,Scattershot Archer,Walls Combo,4,0,4,0,4,0.0,100.0,0.0,0.0,2.5,CREATURES,BW
+663,Scholar of Athreos,Walls Combo,4,1,0,0,1,25.0,0.0,0.0,0.25,0.0,CREATURES,None
+675,Secret Door,Walls Combo,4,2,0,0,2,50.0,0.0,0.0,0.5,0.0,CREATURES,None
+695,Shield-Wall Sentinel,Walls Combo,4,3,0,0,3,75.0,0.0,0.0,2.0,0.0,CREATURES,None
+742,Spore Frog,Walls Combo,4,0,1,0,1,0.0,25.0,0.0,0.0,0.5,SIDEBOARDS,None
+748,Standard Bearer,Walls Combo,4,0,1,0,1,0.0,25.0,0.0,0.0,0.5,SIDEBOARDS,None
+774,Swamp,Walls Combo,4,0,0,1,1,0.0,0.0,25.0,0.25,0.25,LANDS,None
+780,Tamiyo's Safekeeping,Walls Combo,4,0,0,1,1,0.0,0.0,25.0,0.5,0.5,OTHER SPELLS,None
+811,Tinder Wall,Walls Combo,4,3,0,0,3,75.0,0.0,0.0,1.25,0.0,CREATURES,None
+817,Tormod's Crypt,Walls Combo,4,0,1,0,1,0.0,25.0,0.0,0.0,0.25,SIDEBOARDS,GH
+830,Tuktuk Rubblefort,Walls Combo,4,3,0,0,3,75.0,0.0,0.0,0.75,0.0,CREATURES,None
+837,Undergrowth Leopard,Walls Combo,4,0,1,0,1,0.0,25.0,0.0,0.0,0.5,SIDEBOARDS,STR
+854,Valakut Invoker,Walls Combo,4,2,0,0,2,50.0,0.0,0.0,0.5,0.0,CREATURES,STR
+857,Vandalblast,Walls Combo,4,0,1,0,1,0.0,25.0,0.0,0.0,0.25,OTHER SPELLS,STR
+870,Vitu-Ghazi Inspector,Walls Combo,4,0,1,0,1,0.0,25.0,0.0,0.0,0.5,SIDEBOARDS,None
+874,Wall of Roots,Walls Combo,4,4,0,0,4,100.0,0.0,0.0,2.25,0.0,CREATURES,None
+884,Winding Way,Walls Combo,4,4,0,0,4,100.0,0.0,0.0,3.75,0.0,OTHER SPELLS,None
+12,Airbending Lesson,Weenie White,30,0,1,0,1,0.0,3.3,0.0,0.0,0.03,SIDEBOARDS,None
+14,Akroan Skyguard,Weenie White,30,1,0,0,1,3.3,0.0,0.0,0.13,0.0,CREATURES,None
+19,Ancient Den,Weenie White,30,16,0,0,16,53.3,0.0,0.0,2.13,0.0,LANDS,None
+27,Arashin Cleric,Weenie White,30,0,1,0,1,0.0,3.3,0.0,0.0,0.07,SIDEBOARDS,None
+33,Ardent Recruit,Weenie White,30,1,0,0,1,3.3,0.0,0.0,0.13,0.0,CREATURES,None
+34,Argivian Phalanx,Weenie White,30,1,0,0,1,3.3,0.0,0.0,0.13,0.0,CREATURES,None
+36,Armored Armadillo,Weenie White,30,1,0,0,1,3.3,0.0,0.0,0.07,0.0,CREATURES,None
+37,Arms of Hadar,Weenie White,30,0,1,0,1,0.0,3.3,0.0,0.0,0.07,OTHER SPELLS,BW
+64,Battle Screech,Weenie White,30,9,0,0,9,30.0,0.0,0.0,1.2,0.0,OTHER SPELLS,None
+65,Battlefield Raptor,Weenie White,30,1,0,0,1,3.3,0.0,0.0,0.03,0.0,CREATURES,None
+68,Beckon Apparition,Weenie White,30,0,1,0,1,0.0,3.3,0.0,0.0,0.1,SIDEBOARDS,GH
+72,Benevolent Blessing,Weenie White,30,2,0,0,2,6.7,0.0,0.0,0.23,0.0,OTHER SPELLS,None
+74,Benevolent Unicorn,Weenie White,30,0,1,0,1,0.0,3.3,0.0,0.0,0.1,SIDEBOARDS,None
+95,Boros Garrison,Weenie White,30,2,0,0,2,6.7,0.0,0.0,0.17,0.0,LANDS,None
+111,Cartouche of Solidarity,Weenie White,30,1,0,0,1,3.3,0.0,0.0,0.13,0.0,OTHER SPELLS,None
+113,Cast into the Fire,Weenie White,30,0,1,0,1,0.0,3.3,0.0,0.0,0.1,OTHER SPELLS,STR
+117,Charge,Weenie White,30,1,0,0,1,3.3,0.0,0.0,0.03,0.0,OTHER SPELLS,None
+133,Clowning Around,Weenie White,30,12,0,0,12,40.0,0.0,0.0,1.57,0.0,OTHER SPELLS,None
+139,Conclave Phalanx,Weenie White,30,0,2,0,2,0.0,6.7,0.0,0.0,0.2,SIDEBOARDS,None
+140,Conduit Pylons,Weenie White,30,1,0,0,1,3.3,0.0,0.0,0.07,0.0,LANDS,None
+169,Dawn Charm,Weenie White,30,0,1,0,1,0.0,3.3,0.0,0.0,0.03,SIDEBOARDS,None
+170,Dawnbringer Cleric,Weenie White,30,0,1,0,1,0.0,3.3,0.0,0.0,0.03,SIDEBOARDS,STR
+175,Defiant Strike,Weenie White,30,1,0,0,1,3.3,0.0,0.0,0.03,0.0,OTHER SPELLS,None
+183,Destroy Evil,Weenie White,30,0,3,0,3,0.0,10.0,0.0,0.0,0.17,SIDEBOARDS,STR
+192,Disciple of Law,Weenie White,30,0,1,0,1,0.0,3.3,0.0,0.0,0.03,SIDEBOARDS,None
+194,Dispatch,Weenie White,30,15,0,0,15,50.0,0.0,0.0,1.97,0.0,OTHER SPELLS,STR
+212,Dust to Dust,Weenie White,30,0,17,0,17,0.0,56.7,0.0,0.0,2.07,SIDEBOARDS,STR
+214,Eagles of the North,Weenie White,30,5,0,0,5,16.7,0.0,0.0,0.23,0.0,CREATURES,None
+222,Elite Interceptor,Weenie White,30,8,0,0,8,26.7,0.0,0.0,0.57,0.0,CREATURES,None
+228,Emerge Unscathed,Weenie White,30,2,0,0,2,6.7,0.0,0.0,0.17,0.0,OTHER SPELLS,None
+238,Ethereal Armor,Weenie White,30,2,0,0,2,6.7,0.0,0.0,0.27,0.0,OTHER SPELLS,None
+250,Faerie Macabre,Weenie White,30,0,1,0,1,0.0,3.3,0.0,0.0,0.03,CREATURES,GH
+265,Festival of Trokin,Weenie White,30,0,1,0,1,0.0,3.3,0.0,0.0,0.07,SIDEBOARDS,None
+279,Flaring Pain,Weenie White,30,0,1,0,1,0.0,3.3,0.0,0.0,0.03,OTHER SPELLS,None
+292,Freewind Falcon,Weenie White,30,0,1,0,1,0.0,3.3,0.0,0.0,0.07,SIDEBOARDS,None
+349,Greatsword of Tyr,Weenie White,30,1,1,0,2,3.3,3.3,0.0,0.03,0.07,OTHER SPELLS,None
+357,Guardians' Pledge,Weenie White,30,13,0,0,13,43.3,0.0,0.0,1.0,0.0,OTHER SPELLS,None
+359,Guiding Voice,Weenie White,30,1,0,0,1,3.3,0.0,0.0,0.13,0.0,OTHER SPELLS,None
+365,Hallow,Weenie White,30,0,18,0,18,0.0,60.0,0.0,0.0,1.47,SIDEBOARDS,None
+366,Halo Hopper,Weenie White,30,5,0,0,5,16.7,0.0,0.0,0.6,0.0,CREATURES,None
+380,Holdout Settlement,Weenie White,30,1,0,0,1,3.3,0.0,0.0,0.03,0.0,LANDS,None
+382,Holy Light,Weenie White,30,0,14,0,14,0.0,46.7,0.0,0.0,0.93,SIDEBOARDS,BW
+383,Homestead Courage,Weenie White,30,1,0,0,1,3.3,0.0,0.0,0.13,0.0,OTHER SPELLS,None
+391,Hyena Umbra,Weenie White,30,2,0,0,2,6.7,0.0,0.0,0.27,0.0,OTHER SPELLS,None
+392,Icatian Javelineers,Weenie White,30,0,2,0,2,0.0,6.7,0.0,0.0,0.23,SIDEBOARDS,STR
+398,Idyllic Grange,Weenie White,30,8,0,0,8,26.7,0.0,0.0,0.5,0.0,LANDS,None
+415,Journey to Nowhere,Weenie White,30,1,7,0,8,3.3,23.3,0.0,0.07,0.5,OTHER SPELLS,STR
+416,Judge's Familiar,Weenie White,30,1,0,0,1,3.3,0.0,0.0,0.1,0.0,CREATURES,None
+420,Karametra's Blessing,Weenie White,30,1,0,0,1,3.3,0.0,0.0,0.1,0.0,OTHER SPELLS,None
+424,Khalni Garden,Weenie White,30,2,0,0,2,6.7,0.0,0.0,0.23,0.0,LANDS,None
+427,Kor Skyfisher,Weenie White,30,9,0,0,9,30.0,0.0,0.0,1.17,0.0,CREATURES,None
+431,Lagonna-Band Trailblazer,Weenie White,30,2,0,0,2,6.7,0.0,0.0,0.27,0.0,CREATURES,None
+441,"Leonardo, Big Brother",Weenie White,30,27,0,0,27,90.0,0.0,0.0,3.13,0.0,CREATURES,None
+443,Lifelink,Weenie White,30,0,1,1,2,0.0,3.3,3.3,0.1,0.07,OTHER SPELLS,None
+450,Loran's Escape,Weenie White,30,0,1,0,1,0.0,3.3,0.0,0.0,0.07,OTHER SPELLS,None
+454,Lunarch Veteran,Weenie White,30,10,4,0,14,33.3,13.3,0.0,1.27,0.33,CREATURES,None
+457,Magitek Infantry,Weenie White,30,12,0,0,12,40.0,0.0,0.0,1.6,0.0,CREATURES,None
+464,Mana Tithe,Weenie White,30,0,4,0,4,0.0,13.3,0.0,0.0,0.43,SIDEBOARDS,A
+468,Mardu Devotee,Weenie White,30,5,0,0,5,16.7,0.0,0.0,0.67,0.0,CREATURES,None
+469,Martyr of Sands,Weenie White,30,0,8,0,8,0.0,26.7,0.0,0.0,0.97,SIDEBOARDS,None
+470,Martyr's Soul,Weenie White,30,8,0,0,8,26.7,0.0,0.0,0.97,0.0,CREATURES,None
+471,Mask of Law and Grace,Weenie White,30,0,1,0,1,0.0,3.3,0.0,0.0,0.1,SIDEBOARDS,None
+474,Mechanized Ninja Cavalry,Weenie White,30,12,0,0,12,40.0,0.0,0.0,1.57,0.0,CREATURES,None
+507,Mutagenic Growth,Weenie White,30,1,0,0,1,3.3,0.0,0.0,0.1,0.0,OTHER SPELLS,None
+528,Novice Inspector,Weenie White,30,28,0,0,28,93.3,0.0,0.0,3.37,0.0,CREATURES,None
+533,Obsidian Acolyte,Weenie White,30,0,1,0,1,0.0,3.3,0.0,0.0,0.1,SIDEBOARDS,None
+545,Ornithopter,Weenie White,30,7,0,0,7,23.3,0.0,0.0,0.93,0.0,CREATURES,None
+557,Patient Instructor,Weenie White,30,2,0,0,2,6.7,0.0,0.0,0.2,0.0,CREATURES,None
+559,Peach Garden Oath,Weenie White,30,0,5,0,5,0.0,16.7,0.0,0.0,0.37,SIDEBOARDS,None
+567,Phyrexian Walker,Weenie White,30,7,0,0,7,23.3,0.0,0.0,0.83,0.0,CREATURES,None
+574,Plains,Weenie White,30,30,0,0,30,100.0,0.0,0.0,14.77,0.0,LANDS,None
+582,Prismatic Strands,Weenie White,30,6,7,2,15,20.0,23.3,6.7,0.87,0.7,OTHER SPELLS,None
+588,Pyroblast,Weenie White,30,0,1,0,1,0.0,3.3,0.0,0.0,0.1,SIDEBOARDS,A
+592,Raffine's Informant,Weenie White,30,9,0,0,9,30.0,0.0,0.0,1.13,0.0,CREATURES,None
+597,Rally the Peasants,Weenie White,30,2,0,0,2,6.7,0.0,0.0,0.17,0.0,OTHER SPELLS,None
+599,Ramosian Rally,Weenie White,30,24,0,0,24,80.0,0.0,0.0,2.4,0.0,OTHER SPELLS,None
+621,Relic of Progenitus,Weenie White,30,0,11,0,11,0.0,36.7,0.0,0.0,0.93,OTHER SPELLS,GH
+622,Remote Farm,Weenie White,30,1,0,0,1,3.3,0.0,0.0,0.13,0.0,LANDS,None
+628,Return to Dust,Weenie White,30,0,3,0,3,0.0,10.0,0.0,0.0,0.17,OTHER SPELLS,STR
+630,Revoke Existence,Weenie White,30,0,5,0,5,0.0,16.7,0.0,0.0,0.27,OTHER SPELLS,STR
+633,Righteous Charge,Weenie White,30,1,0,0,1,3.3,0.0,0.0,0.07,0.0,OTHER SPELLS,None
+645,Sacred Cat,Weenie White,30,1,0,0,1,3.3,0.0,0.0,0.13,0.0,CREATURES,None
+646,Sacred Peaks,Weenie White,30,1,0,0,1,3.3,0.0,0.0,0.03,0.0,LANDS,None
+651,Salt Road Packbeast,Weenie White,30,21,0,0,21,70.0,0.0,0.0,2.73,0.0,CREATURES,None
+672,Search Party Captain,Weenie White,30,18,0,0,18,60.0,0.0,0.0,2.37,0.0,CREATURES,None
+676,Seeker of the Way,Weenie White,30,0,1,0,1,0.0,3.3,0.0,0.0,0.03,SIDEBOARDS,None
+682,Sentinel's Eyes,Weenie White,30,2,0,0,2,6.7,0.0,0.0,0.2,0.0,OTHER SPELLS,None
+690,Shattering Blow,Weenie White,30,0,1,0,1,0.0,3.3,0.0,0.0,0.13,SIDEBOARDS,STR
+694,Shield of Duty and Reason,Weenie White,30,0,2,0,2,0.0,6.7,0.0,0.0,0.07,SIDEBOARDS,None
+709,Skyward Spider,Weenie White,30,2,0,0,2,6.7,0.0,0.0,0.23,0.0,CREATURES,None
+729,Soul-Guide Lantern,Weenie White,30,0,1,0,1,0.0,3.3,0.0,0.0,0.07,OTHER SPELLS,GH
+735,"Spider-Man, Web-Slinger",Weenie White,30,11,0,0,11,36.7,0.0,0.0,0.57,0.0,CREATURES,None
+739,Spirit Link,Weenie White,30,1,1,0,2,3.3,3.3,0.0,0.13,0.03,OTHER SPELLS,None
+748,Standard Bearer,Weenie White,30,0,15,0,15,0.0,50.0,0.0,0.0,1.0,SIDEBOARDS,None
+750,Steadfast Unicorn,Weenie White,30,3,0,0,3,10.0,0.0,0.0,0.17,0.0,CREATURES,None
+767,Summon: Choco/Mog,Weenie White,30,1,0,0,1,3.3,0.0,0.0,0.07,0.0,CREATURES,None
+771,Suplex,Weenie White,30,1,0,0,1,3.3,0.0,0.0,0.07,0.0,OTHER SPELLS,STR
+802,Thraben Charm,Weenie White,30,8,20,0,28,26.7,66.7,0.0,1.07,2.23,OTHER SPELLS,STR
+803,Thraben Inspector,Weenie White,30,28,0,0,28,93.3,0.0,0.0,3.67,0.0,CREATURES,None
+817,Tormod's Crypt,Weenie White,30,0,1,0,1,0.0,3.3,0.0,0.0,0.07,SIDEBOARDS,GH
+835,Ultimate Alliance,Weenie White,30,2,4,0,6,6.7,13.3,0.0,0.2,0.33,OTHER SPELLS,None
+881,Whitemane Lion,Weenie White,30,3,0,0,3,10.0,0.0,0.0,0.1,0.0,CREATURES,None
+884,Winding Way,Weenie White,30,1,0,0,1,3.3,0.0,0.0,0.1,0.0,OTHER SPELLS,None
+896,Yip Yip!,Weenie White,30,0,1,0,1,0.0,3.3,0.0,0.0,0.03,SIDEBOARDS,None
+20,Ancient Grudge,Zoo,7,0,5,0,5,0.0,71.4,0.0,0.0,2.57,SIDEBOARDS,STR
+28,Arbor Elf,Zoo,7,1,0,0,1,14.3,0.0,0.0,0.57,0.0,CREATURES,None
+49,Avenging Hunter,Zoo,7,1,0,1,2,14.3,0.0,14.3,0.71,0.14,CREATURES,None
+100,Breath Weapon,Zoo,7,0,7,0,7,0.0,100.0,0.0,0.0,2.0,OTHER SPELLS,BW
+107,Call Damage Control,Zoo,7,2,0,0,2,28.6,0.0,0.0,0.43,0.0,OTHER SPELLS,None
+128,Cleansing Wildfire,Zoo,7,6,0,0,6,85.7,0.0,0.0,3.43,0.0,OTHER SPELLS,STR
+194,Dispatch,Zoo,7,1,0,0,1,14.3,0.0,0.0,0.43,0.0,OTHER SPELLS,STR
+221,Electrickery,Zoo,7,1,0,0,1,14.3,0.0,0.0,0.14,0.0,OTHER SPELLS,BW
+233,Ephemerate,Zoo,7,1,0,0,1,14.3,0.0,0.0,0.43,0.0,OTHER SPELLS,None
+250,Faerie Macabre,Zoo,7,0,1,0,1,0.0,14.3,0.0,0.0,0.43,CREATURES,GH
+257,Fang Dragon,Zoo,7,0,0,1,1,0.0,0.0,14.3,0.14,0.14,CREATURES,None
+279,Flaring Pain,Zoo,7,0,1,0,1,0.0,14.3,0.0,0.0,0.14,OTHER SPELLS,None
+287,Forest,Zoo,7,7,0,0,7,100.0,0.0,0.0,3.29,0.0,LANDS,None
+300,Galvanic Blast,Zoo,7,1,0,0,1,14.3,0.0,0.0,0.29,0.0,OTHER SPELLS,STR
+343,Goliath Paladin,Zoo,7,1,0,0,1,14.3,0.0,0.0,0.57,0.0,CREATURES,None
+375,Heritage Reclamation,Zoo,7,0,1,0,1,0.0,14.3,0.0,0.0,0.29,OTHER SPELLS,STR
+405,Inspiring Overseer,Zoo,7,1,0,0,1,14.3,0.0,0.0,0.43,0.0,CREATURES,None
+413,Jewel Thief,Zoo,7,1,0,0,1,14.3,0.0,0.0,0.57,0.0,CREATURES,None
+415,Journey to Nowhere,Zoo,7,5,0,0,5,71.4,0.0,0.0,2.14,0.0,OTHER SPELLS,STR
+424,Khalni Garden,Zoo,7,1,0,0,1,14.3,0.0,0.0,0.29,0.0,LANDS,None
+445,Lightning Bolt,Zoo,7,6,0,0,6,85.7,0.0,0.0,3.14,0.0,OTHER SPELLS,STR
+454,Lunarch Veteran,Zoo,7,6,0,0,6,85.7,0.0,0.0,3.29,0.0,CREATURES,None
+462,Makeshift Munitions,Zoo,7,1,0,0,1,14.3,0.0,0.0,0.14,0.0,OTHER SPELLS,STR
+463,Malevolent Rumble,Zoo,7,4,0,0,4,57.1,0.0,0.0,2.0,0.0,OTHER SPELLS,None
+476,Melded Moxite,Zoo,7,6,0,0,6,85.7,0.0,0.0,3.43,0.0,OTHER SPELLS,None
+501,Mountain,Zoo,7,7,0,0,7,100.0,0.0,0.0,3.43,0.0,LANDS,None
+532,Nyxborn Hydra,Zoo,7,6,0,0,6,85.7,0.0,0.0,1.71,0.0,CREATURES,None
+574,Plains,Zoo,7,7,0,0,7,100.0,0.0,0.0,3.0,0.0,LANDS,None
+585,Pulse of Murasa,Zoo,7,3,0,0,3,42.9,0.0,0.0,0.43,0.0,OTHER SPELLS,None
+586,Pursue the Past,Zoo,7,6,0,0,6,85.7,0.0,0.0,3.29,0.0,OTHER SPELLS,None
+588,Pyroblast,Zoo,7,0,4,0,4,0.0,57.1,0.0,0.0,1.57,SIDEBOARDS,A
+593,Ragged Short Spear,Zoo,7,3,0,0,3,42.9,0.0,0.0,0.86,0.0,OTHER SPELLS,None
+597,Rally the Peasants,Zoo,7,4,0,0,4,57.1,0.0,0.0,0.57,0.0,OTHER SPELLS,None
+598,Ram Through,Zoo,7,0,1,0,1,0.0,14.3,0.0,0.0,0.29,OTHER SPELLS,STR
+618,Red Elemental Blast,Zoo,7,0,2,0,2,0.0,28.6,0.0,0.0,1.0,SIDEBOARDS,A
+621,Relic of Progenitus,Zoo,7,0,1,0,1,0.0,14.3,0.0,0.0,0.29,OTHER SPELLS,GH
+644,Rustvale Bridge,Zoo,7,6,0,0,6,85.7,0.0,0.0,3.43,0.0,LANDS,None
+649,Sagu Wildling,Zoo,7,1,0,0,1,14.3,0.0,0.0,0.57,0.0,CREATURES,None
+691,Sheltering Landscape,Zoo,7,6,0,0,6,85.7,0.0,0.0,2.86,0.0,LANDS,None
+710,Slagwoods Bridge,Zoo,7,6,0,0,6,85.7,0.0,0.0,3.43,0.0,LANDS,None
+720,Sneaky Snacker,Zoo,7,6,0,0,6,85.7,0.0,0.0,3.43,0.0,CREATURES,None
+748,Standard Bearer,Zoo,7,0,2,0,2,0.0,28.6,0.0,0.0,0.57,SIDEBOARDS,None
+795,Thornglint Bridge,Zoo,7,2,0,0,2,28.6,0.0,0.0,0.43,0.0,LANDS,None
+802,Thraben Charm,Zoo,7,1,3,3,7,14.3,42.9,42.9,1.71,1.71,OTHER SPELLS,STR
+851,Utopia Sprawl,Zoo,7,1,0,0,1,14.3,0.0,0.0,0.57,0.0,OTHER SPELLS,None
+857,Vandalblast,Zoo,7,1,3,0,4,14.3,42.9,0.0,0.14,0.86,OTHER SPELLS,STR
+858,Vandalize,Zoo,7,0,1,0,1,0.0,14.3,0.0,0.0,0.14,SIDEBOARDS,None
+876,Weather the Storm,Zoo,7,0,6,0,6,0.0,85.7,0.0,0.0,2.86,OTHER SPELLS,None
+882,Wild Growth,Zoo,7,1,0,0,1,14.3,0.0,0.0,0.43,0.0,OTHER SPELLS,None
+895,Writhing Chrysalis,Zoo,7,7,0,0,7,100.0,0.0,0.0,3.86,0.0,CREATURES,None

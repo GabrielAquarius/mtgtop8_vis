@@ -1,31 +1,35 @@
 {
     "AGGRO": [
         [
-            "Burn",
-            "11%"
+            "Affinity",
+            "10%"
         ],
         [
-            "Affinity",
-            "9%"
+            "Burn",
+            "10%"
+        ],
+        [
+            "Boros Aggro",
+            "5%"
         ],
         [
             "Red Deck Wins",
-            "6%"
+            "5%"
         ],
         [
             "Mono Blue Aggro",
-            "6%"
+            "4%"
         ],
         [
-            "Elves",
-            "5%"
+            "Aura Aggro",
+            "4%"
         ],
         [
             "Gruul Aggro",
             "3%"
         ],
         [
-            "Aura Aggro",
+            "Elves",
             "3%"
         ],
         [
@@ -33,43 +37,31 @@
             "3%"
         ],
         [
-            "Boros Aggro",
-            "2%"
-        ],
-        [
-            "Jund",
-            "2%"
-        ],
-        [
             "Rakdos Aggro",
             "1%"
         ],
         [
-            "Orzhov Aggro",
+            "Mono Black Aggro",
             "1%"
         ],
         [
-            "Mono Black Aggro",
-            "0.9%"
+            "Jund",
+            "0.7%"
         ],
         [
-            "Mardu Aggro",
-            "0.9%"
-        ],
-        [
-            "Mono Green Aggro",
+            "Orzhov Aggro",
             "0.7%"
         ],
         [
             "Zoo",
+            "0.7%"
+        ],
+        [
+            "Mardu Aggro",
             "0.3%"
         ],
         [
-            "Slivers",
-            "0.3%"
-        ],
-        [
-            "Hot Dogs",
+            "Mono Green Aggro",
             "0.2%"
         ],
         [
@@ -77,18 +69,22 @@
             "0.2%"
         ],
         [
-            "Other - Aggro",
-            "0.3%"
+            "Hot Dogs",
+            "0.2%"
+        ],
+        [
+            "Jeskai Midrange",
+            "0.1%"
         ]
     ],
     "CONTROL": [
         [
             "Dimir Control",
-            "13%"
+            "12%"
         ],
         [
             "Urzatron",
-            "7%"
+            "5%"
         ],
         [
             "Golgari / Jund Garden",
@@ -103,29 +99,29 @@
             "2%"
         ],
         [
-            "Gates",
-            "0.9%"
+            "UR Control",
+            "2%"
         ],
         [
-            "UR Control",
-            "0.7%"
+            "Gates",
+            "1%"
         ],
         [
             "Other - Control",
-            "0.3%"
+            "0.4%"
         ]
     ],
     "COMBO": [
         [
             "Balustrade Spy",
-            "6%"
-        ],
-        [
-            "Turbo Fog",
-            "2%"
+            "9%"
         ],
         [
             "RG Ruby Storm",
+            "4%"
+        ],
+        [
+            "Turbo Fog",
             "2%"
         ],
         [
@@ -133,24 +129,28 @@
             "1%"
         ],
         [
-            "Walls Combo",
-            "0.7%"
-        ],
-        [
             "Persistent Petitioners",
-            "0.5%"
+            "0.8%"
         ],
         [
-            "Poison Storm",
-            "0.3%"
+            "Walls Combo",
+            "0.4%"
         ],
         [
             "Reanimator",
-            "0.3%"
+            "0.4%"
+        ],
+        [
+            "Goblins",
+            "0.1%"
+        ],
+        [
+            "Reaping the Song",
+            "0.1%"
         ],
         [
             "Other - Combo",
-            "0.2%"
+            "0.5%"
         ]
     ]
 }

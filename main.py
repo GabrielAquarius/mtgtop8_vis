@@ -3,48 +3,73 @@ import re
 import json
 import time
 import requests
-from requests.adapters import HTTPAdapter
-from urllib3.util.retry import Retry
 from bs4 import BeautifulSoup
 import pandas as pd
 from threat_dict import aplicar_threat_type
 
+# Exatamente os mesmos headers do test_compare.py que retornou Status 200
 HEADERS = {
-    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
+    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36',
     'Referer': 'https://mtgtop8.com/format?f=PAU'
 }
 BASE_URL = 'https://mtgtop8.com/'
 
-# Configura sessão com Retry Automático (evita que o script quebre se o site oscilar)
-def criar_sessao():
-    s = requests.Session()
-    s.headers.update(HEADERS)
-    retry_strategy = Retry(
-        total=5,
-        backoff_factor=1.5, # Espera 1.5s, 3s, 6s... se o servidor demorar
-        status_forcelist=[429, 500, 502, 503, 504],
-        allowed_methods=["HEAD", "GET", "POST", "OPTIONS"]
-    )
-    adapter = HTTPAdapter(max_retries=retry_strategy)
-    s.mount("https://", adapter)
-    s.mount("http://", adapter)
-    return s
+session = requests.Session()
+session.headers.update(HEADERS)
 
-session = criar_sessao()
 
 def req_segura(metodo, url, **kwargs):
-    """Wrapper com timeout e múltiplas tentativas contra WinError 10060 / ReadTimeout."""
+    """Wrapper simples e direto com reconexão automática se a rede piscar."""
     kwargs.setdefault('timeout', 30)
     for tentativa in range(1, 5):
         try:
             if metodo == 'GET':
-                return session.get(url, **kwargs)
+                resp = session.get(url, **kwargs)
             else:
-                return session.post(url, **kwargs)
-        except requests.exceptions.RequestException as e:
-            print(f"    [Aviso] Oscilação de rede ({e.__class__.__name__}). Tentativa {tentativa}/4...")
-            time.sleep(3 * tentativa)
+                resp = session.post(url, **kwargs)
+            
+            if resp.status_code == 200:
+                return resp
+            else:
+                print(f" [Status HTTP {resp.status_code} na tentativa {tentativa}] ", end="", flush=True)
+                time.sleep(2 * tentativa)
+        except Exception as e:
+            print(f" [Oscilação {e.__class__.__name__} na tentativa {tentativa}] ", end="", flush=True)
+            time.sleep(2 * tentativa)
     return None
+
+
+def normalizar_rank(rank_str):
+    r = str(rank_str).strip()
+    if not r:
+        return "Outros", 99, False
+
+    if '-' in r:
+        partes = r.split('-')
+        fim = int(partes[1]) if len(partes) > 1 and partes[1].isdigit() else 99
+    elif r.isdigit():
+        fim = int(r)
+    else:
+        return r, 99, False
+
+    is_top8 = fim <= 8
+
+    if fim == 1:
+        grupo = "1º"
+    elif fim == 2:
+        grupo = "2º"
+    elif fim <= 4:
+        grupo = "Top 4"
+    elif fim <= 8:
+        grupo = "Top 8"
+    elif fim <= 16:
+        grupo = "Top 16"
+    elif fim <= 32:
+        grupo = "Top 32"
+    else:
+        grupo = "Outros"
+
+    return grupo, fim, is_top8
 
 
 def extrair_visao_macro(soup):
@@ -89,14 +114,13 @@ def extrair_visao_macro(soup):
     return macro_dict, archetype_links
 
 
-def parse_compare_decks_completo(html_compare, ordered_player_keys, todos_decks_tabela2, dict_categorias_tabela3):
-    """
-    Extrai simultaneamente da aba 'Compare Decks':
-    - As quantidades de cada carta por jogador (Tabela 2)
-    - A categoria de cada carta: LANDS, CREATURES, OTHER SPELLS, SIDEBOARDS (Tabela 3)
-    """
+def parse_compare_decks_completo(
+    html_compare, ordered_player_keys, 
+    decks_main_t2, decks_side_t2, decks_total_t2, 
+    dict_categorias_tabela3
+):
     soup = BeautifulSoup(html_compare, 'html.parser')
-    current_category = "UNKNOWN"
+    current_category = "OTHER SPELLS"
     
     valid_categories = {
         'LANDS', 'CREATURES', 'OTHER SPELLS', 'INSTANTS and SORC.', 
@@ -104,51 +128,67 @@ def parse_compare_decks_completo(html_compare, ordered_player_keys, todos_decks_
     }
     
     num_players = len(ordered_player_keys)
+    cartas_lidas = 0
     
-    for tr in soup.find_all('tr'):
-        tds = tr.find_all('td', recursive=False)
-        if not tds:
+    elementos = soup.find_all(
+        lambda tag: (
+            (tag.name == 'td' and tag.get_text(strip=True) in valid_categories and 'S12' not in tag.get('class', []))
+            or (tag.name == 'div' and 'c2' in tag.get('class', []))
+        )
+    )
+    
+    for el in elementos:
+        if el.name == 'td':
+            current_category = el.get_text(strip=True)
             continue
             
-        # 1. Verifica se é uma linha divisória de Categoria (ex: <tr><td align="center" width="250">LANDS</td></tr>)
-        # Ignora o bloco de resumo do topo que tem class="S12"
-        primeiro_td = tds[0]
-        texto_td = primeiro_td.get_text(strip=True)
-        if texto_td in valid_categories and 'S12' not in primeiro_td.get('class', []):
-            current_category = texto_td
+        card_name = el.get_text(strip=True)
+        if not card_name:
             continue
             
-        # 2. Verifica se é uma linha de Carta (possui <div class="c2">Nome da Carta</div>)
-        c2_div = primeiro_td.find('div', class_='c2')
-        if c2_div:
-            card_name = c2_div.get_text(strip=True)
-            if not card_name:
+        tr_pai = el.find_parent('tr')
+        if not tr_pai:
+            continue
+            
+        tds = tr_pai.find_all('td', recursive=False)
+        if len(tds) < 3:
+            tds = tr_pai.find_all('td')
+            
+        cartas_lidas += 1
+        
+        if card_name not in dict_categorias_tabela3 or (
+            dict_categorias_tabela3[card_name] == 'SIDEBOARDS' and current_category != 'SIDEBOARDS'
+        ):
+            dict_categorias_tabela3[card_name] = current_category
+            
+        tds_jogadores = tds[2 : 2 + num_players]
+        is_sideboard = (current_category == 'SIDEBOARDS')
+        
+        for player_key, td_qty in zip(ordered_player_keys, tds_jogadores):
+            if player_key is None:
                 continue
-                
-            # Atualiza a Tabela 3 (Dicionário de Categorias)
-            # Se a carta já foi vista no Maindeck (ex: CREATURES ou OTHER SPELLS), não sobrescreve com SIDEBOARDS
-            if card_name not in dict_categorias_tabela3 or (
-                dict_categorias_tabela3[card_name] == 'SIDEBOARDS' and current_category != 'SIDEBOARDS'
-            ):
-                dict_categorias_tabela3[card_name] = current_category
-                
-            # Atualiza a Tabela 2 (Quantidades por Jogador)
-            # Estrutura do Compare Decks: td[0] = Nome da Carta | td[1] = Média (c_avg) | td[2:] = Quantidade de cada deck
-            tds_jogadores = tds[2 : 2 + num_players]
-            
-            for player_key, td_qty in zip(ordered_player_keys, tds_jogadores):
-                if player_key is None:
-                    continue # Deck que já havia sido processado em outra página
-                txt_qty = td_qty.get_text(strip=True)
-                if txt_qty.isdigit():
-                    qtd = int(txt_qty)
-                    if qtd > 0:
-                        if player_key not in todos_decks_tabela2:
-                            todos_decks_tabela2[player_key] = {}
-                        # Soma caso a carta apareça no Maindeck e também no Sideboard do mesmo jogador
-                        todos_decks_tabela2[player_key][card_name] = (
-                            todos_decks_tabela2[player_key].get(card_name, 0) + qtd
+            txt_qty = td_qty.get_text(strip=True)
+            if txt_qty.isdigit():
+                qtd = int(txt_qty)
+                if qtd > 0:
+                    if player_key not in decks_total_t2:
+                        decks_total_t2[player_key] = {}
+                        decks_main_t2[player_key] = {}
+                        decks_side_t2[player_key] = {}
+                        
+                    decks_total_t2[player_key][card_name] = (
+                        decks_total_t2[player_key].get(card_name, 0) + qtd
+                    )
+                    if is_sideboard:
+                        decks_side_t2[player_key][card_name] = (
+                            decks_side_t2[player_key].get(card_name, 0) + qtd
                         )
+                    else:
+                        decks_main_t2[player_key][card_name] = (
+                            decks_main_t2[player_key].get(card_name, 0) + qtd
+                        )
+                        
+    return cartas_lidas
 
 
 def montar_chave_unica(player_name, event_name, date_str, chaves_existentes):
@@ -166,39 +206,46 @@ def montar_chave_unica(player_name, event_name, date_str, chaves_existentes):
     return chave_final
 
 
-def extrair_arquetipo(macro_cat, arch_name, arch_url, decks_ja_vistos, chaves_existentes, todos_decks_tabela2, dict_categorias_tabela3):
+def extrair_arquetipo(
+    macro_cat, arch_name, arch_url, 
+    decks_ja_vistos, chaves_existentes, 
+    decks_main_t2, decks_side_t2, decks_total_t2, 
+    dict_categorias_tabela3
+):
     tabela1_linhas = []
     pagina_atual = 1
     
     while True:
+        # Exatamente igual ao r2 do test_compare.py
         url = f"{BASE_URL}{arch_url}&current_page={pagina_atual}"
-        print(f"  -> Extraindo [{macro_cat}] {arch_name} - Página {pagina_atual}...")
+        print(f"  -> Extraindo [{macro_cat}] {arch_name} - Página {pagina_atual}...", end=" ", flush=True)
         
         resp = req_segura('POST', url, data={'current_page': str(pagina_atual)})
-        if not resp or resp.status_code != 200:
+        if not resp:
+            print("[Falha ao carregar página]")
             break
             
         soup = BeautifulSoup(resp.text, 'html.parser')
         form = soup.find('form', attrs={'name': 'compare_decks'})
         if not form:
+            print("[Sem form compare_decks]")
             break
             
         linhas_tr = form.find_all('tr', class_='hover_tr')
         if not linhas_tr:
+            print("[Sem linhas hover_tr]")
             break
             
         novos_decks_na_pagina = 0
-        payload_compare = {}
-        ordered_player_keys = [] # Mantém a ordem exata das colunas do Compare Decks
+        payload_compare = []
+        ordered_player_keys = []
         
         for tr in linhas_tr:
             tds = tr.find_all('td')
             if len(tds) < 7:
                 continue
                 
-            checkbox = tds[0].find('input', attrs={'type': 'checkbox'})
-            hidden = tds[0].find('input', attrs={'type': 'hidden'})
-            
+            hidden = tr.find('input', attrs={'type': 'hidden'})
             if not hidden:
                 continue
                 
@@ -206,12 +253,11 @@ def extrair_arquetipo(macro_cat, arch_name, arch_url, decks_ja_vistos, chaves_ex
             if not deck_id:
                 continue
                 
-            # Preenche o payload para enviar ao Compare Decks
-            if checkbox and hidden:
-                payload_compare[checkbox.get('name', '')] = checkbox.get('value', '1')
-                payload_compare[hidden.get('name', '')] = deck_id
+            # Copia todos os inputs da linha exatamente como no test_compare.py
+            for inp in tr.find_all('input'):
+                if inp.get('name'):
+                    payload_compare.append((inp.get('name'), inp.get('value', '1')))
                 
-            # Se o deck já foi visto antes, colocamos None na posição dele para não duplicar
             if deck_id in decks_ja_vistos:
                 ordered_player_keys.append(None)
                 continue
@@ -222,8 +268,10 @@ def extrair_arquetipo(macro_cat, arch_name, arch_url, decks_ja_vistos, chaves_ex
             deck_name = tds[1].get_text(strip=True)
             player_name = tds[2].get_text(strip=True)
             event_name = tds[3].get_text(strip=True)
-            rank = tds[5].get_text(strip=True)
+            rank_raw = tds[5].get_text(strip=True)
             date_full = tds[6].get_text(strip=True)
+            
+            rank_group, rank_num, is_top8 = normalizar_rank(rank_raw)
             
             col_key = montar_chave_unica(player_name, event_name, date_full, chaves_existentes)
             chaves_existentes.add(col_key)
@@ -236,31 +284,38 @@ def extrair_arquetipo(macro_cat, arch_name, arch_url, decks_ja_vistos, chaves_ex
                 'Sub_Archetype': deck_name,
                 'Player': player_name,
                 'Event': event_name,
-                'Rank': rank,
+                'Rank': rank_raw,
+                'Rank_Group': rank_group,
+                'Rank_Num': rank_num,
+                'Is_Top8': is_top8,
                 'Date': date_full
             })
             
         if novos_decks_na_pagina == 0:
+            print("(0 novos decks)")
             break
             
-        # Faz APENAS 1 requisição para o Compare Decks da página inteira (muito mais rápido!)
         if payload_compare:
             compare_url = f"{BASE_URL}compare"
-            time.sleep(0.4)
+            time.sleep(0.5)
+            # Exatamente igual ao r_comp do test_compare.py
             resp_compare = req_segura('POST', compare_url, data=payload_compare)
-            if resp_compare and resp_compare.status_code == 200:
-                parse_compare_decks_completo(
+            if resp_compare:
+                qtd_lidas = parse_compare_decks_completo(
                     resp_compare.text, 
                     ordered_player_keys, 
-                    todos_decks_tabela2, 
+                    decks_main_t2, decks_side_t2, decks_total_t2, 
                     dict_categorias_tabela3
                 )
+                print(f"[Compare OK: {qtd_lidas} linhas de cartas lidas]")
+            else:
+                print("[Erro HTTP definitivo no Compare]")
                 
         proxima_pag = pagina_atual + 1
         tem_proxima = soup.find('div', class_='Nav_norm', onclick=re.compile(rf'PageSubmit_arch\({proxima_pag}\)'))
         if tem_proxima:
             pagina_atual = proxima_pag
-            time.sleep(0.4)
+            time.sleep(0.5)
         else:
             break
             
@@ -268,10 +323,6 @@ def extrair_arquetipo(macro_cat, arch_name, arch_url, decks_ja_vistos, chaves_ex
 
 
 def carregar_tabela3_existente(caminho_csv):
-    """
-    Carrega a Tabela 3 caso ela já exista no computador para nunca perder cartas antigas
-    e manter o mesmo Card_ID entre execuções.
-    """
     dict_categorias = {}
     dict_ids = {}
     proximo_id = 1
@@ -294,6 +345,70 @@ def carregar_tabela3_existente(caminho_csv):
     return dict_categorias, dict_ids, proximo_id
 
 
+def salvar_matriz_jogadores(dicionario_decks, indice_cartas, colunas_jogadores, dict_card_ids, nome_arquivo):
+    df = pd.DataFrame.from_dict(dicionario_decks, orient='columns')
+    df = df.reindex(index=indice_cartas, columns=colunas_jogadores, fill_value=0).fillna(0).astype(int)
+    df.index.name = 'Card'
+    df = df.reset_index()
+    df.insert(0, 'Card_ID', df['Card'].map(dict_card_ids))
+    df = df.sort_values(by='Card_ID')
+    df.to_csv(nome_arquivo, index=False, encoding='utf-8-sig')
+    print(f"  [OK] '{nome_arquivo}' salvo! ({df.shape[0]} cartas x {df.shape[1] - 2} jogadores)")
+    return df
+
+
+def gerar_tabela4_estatisticas(df_tabela1, df_main, df_side, df_tabela3):
+    df_m = df_main.set_index(['Card_ID', 'Card'])
+    df_s = df_side.set_index(['Card_ID', 'Card'])
+    
+    mapa_cat = df_tabela3.set_index('Card_ID')['Category'].to_dict()
+    mapa_threat = df_tabela3.set_index('Card_ID')['Threat_Type'].to_dict()
+    
+    resultados = []
+    
+    for arch_name, grupo in df_tabela1.groupby('Archetype'):
+        jogadores = [p for p in grupo['Player_ID'].tolist() if p in df_m.columns]
+        total_decks = len(jogadores)
+        if total_decks == 0:
+            continue
+            
+        m_arq = df_m[jogadores]
+        s_arq = df_s[jogadores]
+        
+        only_main = ((m_arq > 0) & (s_arq == 0)).sum(axis=1)
+        only_side = ((m_arq == 0) & (s_arq > 0)).sum(axis=1)
+        split_decks = ((m_arq > 0) & (s_arq > 0)).sum(axis=1)
+        total_playing = only_main + only_side + split_decks
+        
+        avg_main = m_arq.sum(axis=1) / total_decks
+        avg_side = s_arq.sum(axis=1) / total_decks
+        
+        df_arch = pd.DataFrame({
+            'Archetype': arch_name,
+            'Total_Decks_Archetype': total_decks,
+            'Only_Main_Decks': only_main,
+            'Only_Side_Decks': only_side,
+            'Split_Decks': split_decks,
+            'Total_Decks_Playing': total_playing,
+            'Freq_Main_Only_%': (only_main / total_decks * 100).round(1),
+            'Freq_Side_Only_%': (only_side / total_decks * 100).round(1),
+            'Freq_Split_%': (split_decks / total_decks * 100).round(1),
+            'Avg_Main_Copies': avg_main.round(2),
+            'Avg_Side_Copies': avg_side.round(2)
+        }).reset_index()
+        
+        df_arch = df_arch[df_arch['Total_Decks_Playing'] > 0].copy()
+        df_arch['Category'] = df_arch['Card_ID'].map(mapa_cat)
+        df_arch['Threat_Type'] = df_arch['Card_ID'].map(mapa_threat)
+        
+        resultados.append(df_arch)
+        
+    if resultados:
+        df_final = pd.concat(resultados, ignore_index=True)
+        df_final.to_csv('tabela4_estatisticas_arquetipos.csv', index=False, encoding='utf-8-sig')
+        print(f"  [OK] 'tabela4_estatisticas_arquetipos.csv' gerada! ({len(df_final)} linhas)")
+
+
 def main():
     print("Acessando página principal do Pauper...")
     resp = req_segura('GET', f"{BASE_URL}format?f=PAU")
@@ -309,12 +424,14 @@ def main():
         json.dump(macro_dict, f, ensure_ascii=False, indent=4)
     print("Arquivo 'meta_macro_pauper.json' atualizado!")
         
-    # 2. Carregar Tabela 3 existente (incremental, sem sobrescrever cartas antigas)
+    # 2. Carregar Tabela 3 existente
     arquivo_tabela3 = 'tabela3_categorias_cartas.csv'
     dict_categorias_tabela3, dict_card_ids, proximo_id = carregar_tabela3_existente(arquivo_tabela3)
     
     todas_linhas_tabela1 = []
-    todos_decks_tabela2 = {}
+    decks_main_t2 = {}
+    decks_side_t2 = {}
+    decks_total_t2 = {}
     decks_ja_vistos = set()
     chaves_existentes = set()
     
@@ -323,7 +440,8 @@ def main():
         linhas_t1 = extrair_arquetipo(
             macro_cat, arch_name, arch_url, 
             decks_ja_vistos, chaves_existentes, 
-            todos_decks_tabela2, dict_categorias_tabela3
+            decks_main_t2, decks_side_t2, decks_total_t2, 
+            dict_categorias_tabela3
         )
         todas_linhas_tabela1.extend(linhas_t1)
         
@@ -333,35 +451,43 @@ def main():
             dict_card_ids[card_name] = proximo_id
             proximo_id += 1
             
-    # 5. Salvar Tabela 3 (Incremental: Card_ID, Card, Category)
+    # 5. Salvar Tabela 1
+    df_tabela1 = pd.DataFrame(todas_linhas_tabela1)
+    df_tabela1.to_csv('tabela1_decks_pauper.csv', index=False, encoding='utf-8-sig')
+    print(f"\n  [OK] 'tabela1_decks_pauper.csv' gerada! Total de decks únicos: {len(df_tabela1)}")
+    
+    # 6. Salvar Tabela 3
     linhas_t3 = [
         {'Card_ID': dict_card_ids[card], 'Card': card, 'Category': cat}
         for card, cat in dict_categorias_tabela3.items()
     ]
-    df_tabela3 = pd.DataFrame(linhas_t3).sort_values(by='Card_ID')
-    
+    df_tabela3 = pd.DataFrame(linhas_t3, columns=['Card_ID', 'Card', 'Category'])
+    if not df_tabela3.empty:
+        df_tabela3 = df_tabela3.sort_values(by='Card_ID')
     df_tabela3 = aplicar_threat_type(df_tabela3, valor_padrao="None")
-    
     df_tabela3.to_csv(arquivo_tabela3, index=False, encoding='utf-8-sig')
-    print(f"\nTabela 3 atualizada! Total acumulado de cartas únicas: {len(df_tabela3)}")
+    print(f"  [OK] '{arquivo_tabela3}' atualizada! Total de cartas únicas: {len(df_tabela3)}")
+
+    # 7. Salvar Tabelas 2 (Total, Main e Side) + Tabela 4
+    todas_cartas_vistas = sorted(list(dict_categorias_tabela3.keys()))
+    todos_jogadores_vistos = [linha['Player_ID'] for linha in todas_linhas_tabela1 if linha['Player_ID'] in decks_total_t2]
     
-    # 6. Salvar Tabela 1
-    df_tabela1 = pd.DataFrame(todas_linhas_tabela1)
-    df_tabela1.to_csv('tabela1_decks_pauper.csv', index=False, encoding='utf-8-sig')
-    print(f"Tabela 1 gerada! Total de participações/decks únicos: {len(df_tabela1)}")
-    
-    # 7. Salvar Tabela 2 (Compartilhando Card_ID e Card com a Tabela 3)
-    if todos_decks_tabela2:
-        df_tabela2 = pd.DataFrame.from_dict(todos_decks_tabela2, orient='columns').fillna(0).astype(int)
-        df_tabela2.index.name = 'Card'
-        df_tabela2 = df_tabela2.reset_index()
+    if decks_total_t2 and todas_cartas_vistas:
+        df_total = salvar_matriz_jogadores(
+            decks_total_t2, todas_cartas_vistas, todos_jogadores_vistos, 
+            dict_card_ids, 'tabela2_cartas_por_jogador.csv'
+        )
+        df_main = salvar_matriz_jogadores(
+            decks_main_t2, todas_cartas_vistas, todos_jogadores_vistos, 
+            dict_card_ids, 'tabela2_main_por_jogador.csv'
+        )
+        df_side = salvar_matriz_jogadores(
+            decks_side_t2, todas_cartas_vistas, todos_jogadores_vistos, 
+            dict_card_ids, 'tabela2_side_por_jogador.csv'
+        )
         
-        # Insere o Card_ID compartilhado com a Tabela 3 logo na primeira coluna
-        df_tabela2.insert(0, 'Card_ID', df_tabela2['Card'].map(dict_card_ids))
-        df_tabela2 = df_tabela2.sort_values(by='Card_ID')
-        
-        df_tabela2.to_csv('tabela2_cartas_por_jogador.csv', index=False, encoding='utf-8-sig')
-        print(f"Tabela 2 gerada! Dimensões: {df_tabela2.shape[0]} cartas x {df_tabela2.shape[1] - 2} jogadores.")
+        gerar_tabela4_estatisticas(df_tabela1, df_main, df_side, df_tabela3)
+
 
 if __name__ == '__main__':
     main()
