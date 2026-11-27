@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Observatório Pauper</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Almendra:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Masthead -->
+  <header class="masthead">
+    <a href="#home" class="masthead__home" id="btn-home" aria-label="Voltar para a página inicial">
+      <img src="obs_pauper_branco.png" alt="" class="masthead__icone">
+      <span class="masthead__titulo">Observatório Pauper</span>
+    </a>
+  </header>
+
+  <!-- Navegação flutuante e transparente -->
+  <nav class="nav" aria-label="Navegação principal">
+    <a href="#visao-geral"    class="nav__item" data-tela="visao-geral">visão geral</a>
+    <a href="#busca-detalhada" class="nav__item" data-tela="busca-detalhada">busca detalhada</a>
+    <a href="#glossario"      class="nav__item" data-tela="glossario">glossário</a>
+    <a href="#detalhes"       class="nav__item" data-tela="detalhes">detalhes</a>
+  </nav>
+
+  <!-- Telas -->
+  <main class="conteudo">
+    <section class="tela" id="home" data-tela="home">
+      <h1>Sua plataforma para análise do Metagame Pauper</h1>
+      <p>Conteúdo da home.</p>
+    </section>
+
+    <section class="tela" id="visao-geral" data-tela="visao-geral" hidden>
+      <h1>Visão geral</h1>
+      <p>Conteúdo da visão geral.</p>
+    </section>
+
+    <section class="tela" id="busca-detalhada" data-tela="busca-detalhada" hidden>
+      <h1>Busca detalhada</h1>
+      <p>Conteúdo da busca detalhada.</p>
+    </section>
+
+    <section class="tela" id="glossario" data-tela="glossario" hidden>
+      <h1>Glossário</h1>
+      <p>Conteúdo do glossário.</p>
+    </section>
+
+    <section class="tela" id="detalhes" data-tela="detalhes" hidden>
+      <h1>Detalhes</h1>
+      <p>Conteúdo dos detalhes.</p>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

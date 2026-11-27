@@ -1,0 +1,123 @@
+:root {
+  --azul: #004f8a;       /* ajuste para o tom exato do seu masthead */
+  --fundo: #f9f9f4;
+  --branco: #ffffff;
+  --texto: #1d2a35;
+  --margem: 27px;
+  --altura-masthead: 82px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: var(--fundo);
+  color: var(--texto);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  min-height: 100vh;
+}
+
+/* ---------- Masthead ---------- */
+.masthead {
+  background: var(--azul);
+  height: var(--altura-masthead);
+  display: flex;
+  align-items: center;
+  padding: 0 var(--margem);
+}
+
+.masthead__home {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: var(--branco);
+  text-decoration: none;
+}
+
+.masthead__icone {
+  height: 62px;
+  width: auto;
+  display: block;
+}
+
+.masthead__titulo {
+  font-family: "Almendra", serif;
+  font-weight: 700;
+  font-size: 3rem;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.masthead__home:focus-visible {
+  outline: 2px solid var(--branco);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+/* ---------- Navegação flutuante ---------- */
+.nav {
+  position: sticky;
+  top: 12px;
+  z-index: 10;
+  display: flex;
+  gap: 8px;
+  padding: 12px var(--margem);
+  background: transparent;
+  pointer-events: none;           /* só os itens recebem clique */
+}
+
+.nav__item {
+  pointer-events: auto;
+  padding: 8px 18px;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--azul);
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 500;
+  text-transform: lowercase;
+  transition: background .2s ease, color .2s ease;
+}
+
+.nav__item:hover {
+  background: rgba(0, 79, 138, .1);
+}
+
+.nav__item.ativo {
+  background: var(--azul);
+  color: var(--branco);
+}
+
+/* Reforço sem JS: destaca a opção cuja tela é o alvo da URL (#...) */
+body:has(#visao-geral:target)     .nav__item[data-tela="visao-geral"],
+body:has(#busca-detalhada:target) .nav__item[data-tela="busca-detalhada"],
+body:has(#glossario:target)       .nav__item[data-tela="glossario"],
+body:has(#detalhes:target)        .nav__item[data-tela="detalhes"] {
+  background: var(--azul);
+  color: var(--branco);
+}
+
+.nav__item:focus-visible {
+  outline: 2px solid var(--azul);
+  outline-offset: 2px;
+}
+
+/* ---------- Conteúdo ---------- */
+.conteudo {
+  padding: 0 var(--margem) var(--margem);
+}
+
+.tela[hidden] { display: none; }
+
+.tela h1 {
+  font-family: "Almendra", serif;
+  color: var(--azul);
+  margin-bottom: 12px;
+}
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 700px) {
+  :root { --altura-masthead: 64px; }
+  .masthead__icone { height: 46px; }
+  .masthead__titulo { font-size: 2rem; }
+  .nav { flex-wrap: wrap; }
+}
