@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Metagame Pauper MTG — Análise Detalhada</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@observablehq/inspector@5/dist/inspector.css">
+  <style>
+    :root {
+      --bg-page: #f1f5f9;
+      --text-main: #0f172a;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg-page);
+      color: var(--text-main);
+    }
+
+    /* Cabeçalho fixo */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .topbar h1 {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 700;
+    }
+
+    .topbar p {
+      margin: 2px 0 0;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    /* Container principal em Grid de 12 colunas */
+    .dashboard-container {
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 20px 24px 36px;
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 20px;
+      align-items: start;
+    }
+
+    .col-12 { grid-column: span 12; }
+    .col-8  { grid-column: span 8; }
+    .col-6  { grid-column: span 6; }
+    .col-4  { grid-column: span 4; }
+
+    /* Seção divisória semântica */
+    .section-label {
+      grid-column: span 12;
+      margin-top: 8px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid #cbd5e1;
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #475569;
+    }
+
+    /* Empilhamento para colunas verticais equilibradas */
+    .stack-col {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    /* Ajustes para limpar margens padrão do inspector do Observable */
+    .observablehq {
+      margin: 0 !important;
+      padding: 0 !important;
+    }
+
+    /* Rodapé de créditos */
+    .footer-credit {
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 0 24px 32px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+      text-align: right;
+    }
+
+    .footer-credit a {
+      color: #2563eb;
+      text-decoration: none;
+    }
+
+    .footer-credit a:hover {
+      text-decoration: underline;
+    }
+
+    /* Responsividade para notebooks menores / tablets */
+    @media (max-width: 1100px) {
+      .col-8, .col-6, .col-4 {
+        grid-column: span 12;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div>
+      <h1>Análise Detalhada do Metagame Pauper</h1>
+      <p>Clique em qualquer subarquétipo, carta ou segmento para filtrar os painéis simultaneamente</p>
+    </div>
+  </header>
+
+  <main class="dashboard-container">
+
+    <!-- FAIXA 1: ECOSSISTEMA E SINERGIA -->
+    <div class="section-label">1. Ecossistema de Sinergia e Sobreposição de Cartas</div>
+    <section class="col-8">
+      <div id="observablehq-redeEcossistema-81b405a5"></div>
+    </section>
+    <aside class="col-4">
+      <div id="observablehq-tabelaRedeCartas-81b405a5"></div>
+    </aside>
+
+    <!-- FAIXA 2: INTERAÇÃO E COMPOSIÇÃO DAS 75 CARTAS -->
+    <div class="section-label">2. Estrutura Tática e Fluxo de Remoções</div>
+    <section class="col-6">
+      <div id="observablehq-chordRemocoes-81b405a5"></div>
+    </section>
+    <section class="col-6">
+      <div id="observablehq-pizzaTiposAmeaca-81b405a5"></div>
+    </section>
+
+    <!-- FAIXA 3: PERFIL DE AMEAÇAS POR DECK (GRID 3x3) -->
+    <div class="section-label">3. Principais Ameaças por Subarquétipo</div>
+    <section class="col-12">
+      <div id="observablehq-ameacasPorDeck-81b405a5"></div>
+    </section>
+
+    <!-- FAIXA 4: PLANO DE GAME 2 E DESEMPENHO EM TORNEIOS -->
+    <div class="section-label">4. Adaptação Pós-Game 1 (Sideboard) e Conversão em Top 8</div>
+    <div class="col-6 stack-col">
+      <section>
+        <div id="observablehq-rankingRemocoesMainSide-81b405a5"></div>
+      </section>
+      <section>
+        <div id="observablehq-graficoSideboardTela2-81b405a5"></div>
+      </section>
+    </div>
+    <section class="col-6">
+      <div id="observablehq-colunasTop8Subarquetipos-81b405a5"></div>
+    </section>
+
+  </main>
+
+  <footer class="footer-credit">
+    <p>Credit: <a href="https://observablehq.com/@vis-dados/graficos-tela-busca-detalhada" target="_blank" rel="noopener">GRÁFICOS - TELA BUSCA DETALHADA by vis-dados</a></p>
+  </footer>
+
+  <script type="module">
+    import {Runtime, Inspector} from "https://cdn.jsdelivr.net/npm/@observablehq/runtime@5/dist/runtime.js";
+    import define from "https://api.observablehq.com/@vis-dados/graficos-tela-busca-detalhada.js?v=4";
+
+    new Runtime().module(define, name => {
+      if (name === "chordRemocoes") return new Inspector(document.querySelector("#observablehq-chordRemocoes-81b405a5"));
+      if (name === "ameacasPorDeck") return new Inspector(document.querySelector("#observablehq-ameacasPorDeck-81b405a5"));
+      if (name === "redeEcossistema") return new Inspector(document.querySelector("#observablehq-redeEcossistema-81b405a5"));
+      if (name === "tabelaRedeCartas") return new Inspector(document.querySelector("#observablehq-tabelaRedeCartas-81b405a5"));
+      if (name === "colunasTop8Subarquetipos") return new Inspector(document.querySelector("#observablehq-colunasTop8Subarquetipos-81b405a5"));
+      if (name === "graficoSideboardTela2") return new Inspector(document.querySelector("#observablehq-graficoSideboardTela2-81b405a5"));
+      if (name === "rankingRemocoesMainSide") return new Inspector(document.querySelector("#observablehq-rankingRemocoesMainSide-81b405a5"));
+      if (name === "pizzaTiposAmeaca") return new Inspector(document.querySelector("#observablehq-pizzaTiposAmeaca-81b405a5"));
+    });
+  </script>
+
+</body>
+</html>

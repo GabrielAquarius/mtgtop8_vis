@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Observatório Pauper</title>
+  <link rel="icon" href="obs_pauper_branco.png">
+  <link rel="preload" href="Planewalker.otf" as="font" type="font/otf" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+</head>
+<body>
+
+  <!-- Masthead -->
+  <header class="masthead">
+    <a href="#home" class="masthead__home" id="btn-home" aria-label="Voltar para a página inicial">
+      <img src="obs_pauper_branco.png" alt="" class="masthead__icone">
+      <span class="masthead__titulo">Observatório Pauper</span>
+    </a>
+  </header>
+
+  <!-- Navegação flutuante e transparente -->
+  <nav class="nav" aria-label="Navegação principal">
+    <a href="#visao-geral"     class="nav__item" data-tela="visao-geral">visão geral</a>
+    <a href="#busca-detalhada" class="nav__item" data-tela="busca-detalhada">busca detalhada</a>
+    <a href="#glossario"       class="nav__item" data-tela="glossario">glossário</a>
+    <a href="#detalhes"        class="nav__item" data-tela="detalhes">detalhes</a>
+  </nav>
+
+  <div class="carregando" id="carregando" role="status">
+    <span class="carregando__spinner" aria-hidden="true"></span>
+    Carregando dados do metagame…
+  </div>
+
+  <!-- Telas -->
+  <main class="conteudo">
+
+    <!-- ============ HOME ============ -->
+    <section class="tela" id="home" data-tela="home">
+      <div class="home__hero">
+        <h1>Sua plataforma para análise do Metagame Pauper</h1>
+        <p class="home__lead">
+          Explore quais decks dominam os torneios, quais cartas sustentam cada estratégia
+          e como os jogadores se adaptam entre o Game 1 e o Sideboard.
+        </p>
+        <p class="home__resumo" id="home-resumo"></p>
+      </div>
+
+      <div class="home__atalhos">
+        <a class="atalho" href="#visao-geral">
+          <span class="atalho__titulo">Visão geral</span>
+          <span class="atalho__texto">Participação de cada arquétipo no meta, subarquétipos mais jogados e cartas mais utilizadas.</span>
+        </a>
+        <a class="atalho" href="#busca-detalhada">
+          <span class="atalho__titulo">Busca detalhada</span>
+          <span class="atalho__texto">Rede de sinergia, remoções, ameaças por deck, sideboard e desempenho no Top 8 — tudo filtrável em conjunto.</span>
+        </a>
+        <a class="atalho" href="#glossario">
+          <span class="atalho__titulo">Glossário</span>
+          <span class="atalho__texto">Novo no Magic? Entenda os termos usados nos gráficos: arquétipos, sideboard, remoção, anulação…</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ VISÃO GERAL ============ -->
+    <section class="tela" id="visao-geral" data-tela="visao-geral" hidden>
+      <header class="tela__cabecalho">
+        <h1>Visão geral</h1>
+        <p class="tela__descricao">
+          Clique em um deck do mapa (ou no nome de uma macro-categoria) para filtrar os rankings.
+          Os cartões no topo também funcionam como filtro rápido.
+        </p>
+      </header>
+
+      <div id="vg-kpis"></div>
+
+      <div class="grade">
+        <article class="painel col-6">
+          <h2 class="painel__titulo">Participação no metagame</h2>
+          <p class="painel__subtitulo">Área proporcional ao percentual de cada arquétipo, agrupado por macro-categoria.</p>
+          <div id="vg-treemap"></div>
+        </article>
+
+        <div class="col-6 pilha">
+          <article class="painel">
+            <div id="vg-top5"></div>
+          </article>
+          <article class="painel">
+            <div id="vg-top10"></div>
+            <p class="painel__nota">Passe o mouse sobre as barras para ver a carta.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BUSCA DETALHADA ============ -->
+    <section class="tela" id="busca-detalhada" data-tela="busca-detalhada" hidden>
+      <header class="tela__cabecalho">
+        <h1>Busca detalhada</h1>
+        <p class="tela__descricao">
+          Clique em qualquer subarquétipo, carta ou segmento para filtrar todos os painéis ao mesmo tempo.
+        </p>
+      </header>
+
+      <div class="filtro-global" id="dt-filtro" hidden>
+        <span class="filtro-global__texto" id="dt-filtro-texto"></span>
+        <button type="button" class="botao" id="dt-filtro-limpar">Limpar filtro ✕</button>
+      </div>
+
+      <div class="grade">
+        <h2 class="secao col-12">1. Ecossistema de sinergia e sobreposição de cartas</h2>
+        <div class="col-8" id="dt-rede"></div>
+        <div class="col-4" id="dt-tabela"></div>
+
+        <h2 class="secao col-12">2. Estrutura tática e fluxo de remoções</h2>
+        <article class="painel col-6"><div id="dt-chord" class="centralizado"></div></article>
+        <div class="col-6" id="dt-pizza"></div>
+
+        <h2 class="secao col-12">3. Principais ameaças por subarquétipo</h2>
+        <div class="col-12" id="dt-ameacas"></div>
+
+        <h2 class="secao col-12">4. Adaptação pós-Game 1 (sideboard) e conversão em Top 8</h2>
+        <div class="col-6 pilha">
+          <div id="dt-remocoes"></div>
+          <div id="dt-sideboard"></div>
+        </div>
+        <div class="col-6" id="dt-top8"></div>
+      </div>
+    </section>
+
+    <!-- ============ GLOSSÁRIO ============ -->
+    <section class="tela" id="glossario" data-tela="glossario" hidden>
+      <header class="tela__cabecalho">
+        <h1>Glossário</h1>
+        <p class="tela__descricao">Termos de Magic: The Gathering (formato Pauper) usados neste projeto.</p>
+        <label class="glossario__busca">
+          <span class="visualmente-oculto">Buscar termo</span>
+          <input type="search" id="glossario-busca" placeholder="Buscar termo… (ex.: sideboard, remoção)">
+        </label>
+      </header>
+
+      <div class="glossario">
+        <nav class="glossario__indice" aria-label="Seções do glossário">
+          <a href="#g-conceitos">1. Conceitos gerais</a>
+          <a href="#g-arquetipos">2. Arquétipos e macro-categorias</a>
+          <a href="#g-ameacas">3. Categorias táticas (ameaças)</a>
+          <a href="#g-mecanicas">4. Mecânicas e regras</a>
+        </nav>
+
+        <div class="glossario__conteudo">
+          <section class="glossario__secao" id="g-conceitos">
+            <h2>1. Conceitos gerais e estrutura do jogo</h2>
+
+            <article class="termo">
+              <h3>Magic: The Gathering (MTG)</h3>
+              <p>Jogo de cartas colecionáveis e estratégicas (TCG) em que dois ou mais jogadores atuam como magos (<em>Planeswalkers</em>) usando baralhos personalizados para reduzir os pontos de vida do oponente de 20 a 0 (ou vencer por condições alternativas).</p>
+            </article>
+
+            <article class="termo">
+              <h3>Formato Pauper</h3>
+              <p>Formato competitivo oficial de Magic em que só são permitidas cartas que já foram impressas na raridade <strong>Comum</strong> (a mais básica do jogo). Apesar disso, tem nível de poder e complexidade estratégica altíssimos.</p>
+            </article>
+
+            <article class="termo">
+              <h3>Deck (ou Baralho)</h3>
+              <p>O conjunto de cartas que um jogador leva para a partida. É dividido em duas partes:</p>
+              <ul>
+                <li><strong>Maindeck (Deck Principal):</strong> no mínimo 60 cartas, usado obrigatoriamente na primeira partida de uma série (Game 1).</li>
+                <li><strong>Sideboard (Deck Reserva):</strong> até 15 cartas extras. Entre as partidas de um confronto (melhor de 3), os jogadores podem trocar cartas do Maindeck por cartas do Sideboard para se adaptar à estratégia do oponente.</li>
+              </ul>
+            </article>
+
+            <article class="termo">
+              <h3>Metagame (ou “Meta”)</h3>
+              <p>O “jogo além do jogo”: o panorama competitivo atual de um formato.</p>
+              <ul>
+                <li>quais baralhos estão sendo mais utilizados nos campeonatos;</li>
+                <li>quais têm a maior taxa de vitória;</li>
+                <li>e como os jogadores escolhem suas cartas para vencer os decks mais populares do momento.</li>
+              </ul>
+            </article>
+          </section>
+
+          <section class="glossario__secao" id="g-arquetipos">
+            <h2>2. Arquétipos e macro-categorias</h2>
+
+            <article class="termo">
+              <h3>Arquétipo (Archetype)</h3>
+              <p>O modelo ou “identidade” de um baralho, definido pelo plano de jogo e pelas cartas principais (ex.: “Affinity”, “Burn”, “Dimir Control”). Mesmo que dois jogadores mudem 3 ou 4 cartas, se a base e a estratégia forem as mesmas, ambos pertencem ao mesmo arquétipo.</p>
+            </article>
+
+            <article class="termo">
+              <h3>Macro-arquétipos</h3>
+              <p>A classificação mais ampla do estilo de jogo de um baralho. No MTGTop8, divide-se em três grandes pilares:</p>
+              <ul class="lista-macro">
+                <li><span class="tag tag--aggro">AGGRO</span> <strong>Agressivo:</strong> velocidade e pressão constante. Criaturas de custo baixo e magias de dano direto para zerar a vida do oponente antes que ele consiga se defender.</li>
+                <li><span class="tag tag--control">CONTROL</span> <strong>Controle:</strong> defesa, atrito e vantagem de recursos no longo prazo. Anula, destrói ou atrasa as ameaças do oponente para dominar a partida mais tarde.</li>
+                <li><span class="tag tag--combo">COMBO</span> <strong>Combinação:</strong> sinergia entre duas ou mais cartas que, juntas na mesa ou no cemitério, geram um efeito explosivo ou um loop infinito que vence a partida.</li>
+              </ul>
+            </article>
+          </section>
+
+          <section class="glossario__secao" id="g-ameacas">
+            <h2>3. Categorias táticas e de ameaças (Threat Types)</h2>
+            <p class="glossario__intro">Classificação criada neste projeto para identificar como os decks interagem e neutralizam os planos do adversário.</p>
+
+            <article class="termo">
+              <h3><span class="sigla" style="--cor:#D55E00">STR</span> Single Target Removal — Remoção Pontual</h3>
+              <p>Cartas que eliminam uma única ameaça específica (dando “alvo”) na mesa do oponente: destruir criaturas, causar dano letal a um alvo, exilar encantamentos/artefatos ou destruir um terreno específico.</p>
+              <p class="termo__exemplos">Exemplos: Lightning Bolt, Cast Down, Snuff Out, Dust to Dust.</p>
+            </article>
+
+            <article class="termo">
+              <h3><span class="sigla" style="--cor:#E69F00">BW</span> Board Wipe — Remoção em Massa</h3>
+              <p>Cartas que afetam toda a mesa ao mesmo tempo, sem escolher um único alvo. Usadas para destruir ou enfraquecer várias criaturas de uma vez, recuperando o controle contra baralhos que espalham muitas peças no campo.</p>
+              <p class="termo__exemplos">Exemplos: Breath Weapon, Krark-Clan Shaman, Crypt Rats, Arms of Hadar.</p>
+            </article>
+
+            <article class="termo">
+              <h3><span class="sigla" style="--cor:#CC79A7">GH</span> Graveyard Hate — Ódio ao Cemitério</h3>
+              <p>Cartas que removem (exilam) cartas do cemitério do oponente. Como muitos decks do Pauper usam o cemitério como uma “segunda mão”, o Graveyard Hate neutraliza essas estratégias.</p>
+              <p class="termo__exemplos">Exemplos: Relic of Progenitus, Bojuka Bog, Nihil Spellbomb, Faerie Macabre.</p>
+            </article>
+
+            <article class="termo">
+              <h3><span class="sigla" style="--cor:#009E73">HD</span> Hand Disruption — Disrupção de Mão</h3>
+              <p>Cartas que atacam a mão do oponente, forçando-o a descartar recursos antes de jogá-los. Muitas vezes também revelam a mão do adversário e, com ela, todo o plano de jogo.</p>
+              <p class="termo__exemplos">Exemplos: Duress, Refurbished Familiar, Castigate, Okiba-Gang Shinobi.</p>
+            </article>
+
+            <article class="termo">
+              <h3><span class="sigla" style="--cor:#0072B2">A</span> Annulment — Anulação</h3>
+              <p>Cartas (quase sempre azuis, com exceções como Pyroblast) jogadas em resposta no exato momento em que o oponente conjura uma mágica. A mágica anulada nunca entra em campo nem faz efeito: vai direto para o cemitério.</p>
+              <p class="termo__exemplos">Exemplos: Counterspell, Spellstutter Sprite, Hydroblast, Metallic Rebuke.</p>
+            </article>
+          </section>
+
+          <section class="glossario__secao" id="g-mecanicas">
+            <h2>4. Mecânicas e termos de regras do jogo</h2>
+
+            <article class="termo">
+              <h3>Target (Alvo)</h3>
+              <p>Quando uma carta exige que você escolha especificamente qual criatura, jogador ou permanente receberá o efeito.</p>
+            </article>
+
+            <article class="termo">
+              <h3>Destroy (Destruir)</h3>
+              <p>Remove uma carta do campo de batalha e a envia para o Cemitério (Graveyard) do seu dono.</p>
+            </article>
+
+            <article class="termo">
+              <h3>Exile (Exilar)</h3>
+              <p>Remove uma carta do jogo (do campo, da mão ou do cemitério) e a envia para a zona de “Exílio”. Diferente de destruir — que manda para o cemitério, de onde a carta ainda pode ser recuperada —, uma carta exilada praticamente não interage mais com a partida.</p>
+            </article>
+
+            <article class="termo">
+              <h3>Graveyard (Cemitério)</h3>
+              <p>A pilha de descarte de cada jogador, para onde vão criaturas mortas, terrenos destruídos e mágicas já utilizadas.</p>
+            </article>
+
+            <article class="termo">
+              <h3>Counter (termo com duplo sentido)</h3>
+              <ol>
+                <li><strong>Verbo “Counter” (Anular / Counterar):</strong> impedir que uma mágica do oponente resolva (categoria Annulment — A). Também aparece na gíria “esse deck é um counter do outro”, ou seja, tem vantagem estratégica sobre ele.</li>
+                <li><strong>Substantivo “Counter” (Marcador / Contador):</strong> marcadores colocados sobre uma carta para alterar seus atributos ou acumular cargas.
+                  <ul>
+                    <li>Os mais comuns são os marcadores +1/+1, que deixam a criatura mais forte;</li>
+                    <li>ou marcadores −1/−1 e efeitos temporários de −X/−X, que reduzem ataque e vida da criatura.</li>
+                  </ul>
+                  <p class="termo__obs">Se a resistência de uma criatura chegar a 0 ou menos por efeitos negativos, ela morre na hora — mesmo que seja indestrutível.</p>
+                </li>
+              </ol>
+            </article>
+          </section>
+
+          <p class="glossario__vazio" id="glossario-vazio" hidden>Nenhum termo encontrado.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DETALHES ============ -->
+    <section class="tela" id="detalhes" data-tela="detalhes" hidden>
+      <header class="tela__cabecalho">
+        <h1>Detalhes</h1>
+        <p class="tela__descricao">Sobre os dados utilizados neste observatório.</p>
+      </header>
+
+      <div class="grade">
+        <article class="painel col-12">
+          <h2 class="painel__titulo">Recorte analisado</h2>
+          <dl class="numeros" id="detalhes-numeros"></dl>
+        </article>
+
+        <article class="painel col-6">
+          <h2 class="painel__titulo">Fonte e processamento</h2>
+          <p>Os decklists foram extraídos do <strong>MTGTop8</strong> (formato Pauper) pelo script <code>main.py</code> deste repositório, que gera as tabelas usadas nos gráficos:</p>
+          <ul class="lista-arquivos">
+            <li><code>meta_macro_pauper.json</code> — participação de cada arquétipo por macro-categoria</li>
+            <li><code>tabela1_decks_pauper.csv</code> — um registro por deck (jogador, evento, colocação, arquétipo)</li>
+            <li><code>tabela2_cartas_por_jogador.csv</code> — cópias de cada carta por lista</li>
+            <li><code>tabela4_estatisticas_arquetipos.csv</code> — estatísticas de Main/Side por carta e arquétipo</li>
+          </ul>
+        </article>
+
+        <article class="painel col-6">
+          <h2 class="painel__titulo">Créditos</h2>
+          <p>Visualizações construídas com <a href="https://d3js.org" target="_blank" rel="noopener">D3.js</a>, a partir dos notebooks:</p>
+          <ul>
+            <li><a href="https://observablehq.com/@vis-dados/graficos-tela-visao-geral" target="_blank" rel="noopener">Gráficos — Tela Visão Geral</a></li>
+            <li><a href="https://observablehq.com/@vis-dados/graficos-tela-busca-detalhada" target="_blank" rel="noopener">Gráficos — Tela Busca Detalhada</a></li>
+          </ul>
+          <p>Imagens das cartas: <a href="https://scryfall.com" target="_blank" rel="noopener">Scryfall</a>.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
