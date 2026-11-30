@@ -465,7 +465,7 @@ export function ameacasPorDeck({ estats_cartas, decks_pauper, estats_subarquetip
     .map(([subarquetipo, info]) => ({ subarquetipo, ...info }))
     .sort((a, b) => b.totalDecks - a.totalDecks);
 
-  // 6. Lista total elegível para o filtro atual (sempre começa mostrando até 9)
+  // 6. Lista total elegível para o filtro atual (Top 9 no geral, exibindo 6 inicialmente + 3 no "Mostrar mais")
   const temFiltroTela2 = arquetiposTela2.length > 0;
   const setFiltroTela2 = new Set(arquetiposTela2);
 
@@ -473,7 +473,7 @@ export function ameacasPorDeck({ estats_cartas, decks_pauper, estats_subarquetip
     ? porSubarquetipo.filter(d => setFiltroTela2.has(d.subarquetipo))
     : porSubarquetipo.slice(0, 9);
 
-  const TAMANHO_PAGINA = 9;
+  const TAMANHO_PAGINA = 6;
   let limiteExibicao = TAMANHO_PAGINA;
 
   function decksDoMacro(macroAlvo) {
@@ -515,7 +515,7 @@ export function ameacasPorDeck({ estats_cartas, decks_pauper, estats_subarquetip
     .style("margin", "0")
     .style("font-size", "12.5px")
     .style("color", "#64748b")
-    .text("Exibindo até 9 subarquétipos por vez. Use os filtros ou clique em 'Mostrar mais' para expandir.");
+    .text("Exibindo inicialmente 6 subarquétipos por página. Use os filtros ou clique em 'Mostrar mais' para expandir.");
 
   const controles = topBar.append("div")
     .style("display", "flex")
@@ -761,7 +761,7 @@ export function ameacasPorDeck({ estats_cartas, decks_pauper, estats_subarquetip
     tooltip.style("left", `${left}px`).style("top", `${top}px`);
   }
 
-  // 10. Grade Responsiva (Small Multiples) + Área do Botão "Mostrar mais"
+  // 10. Grade Responsiva (Small Multiples: 2 linhas de 3 cards inicialmente) + Área do Botão "Mostrar mais"
   const grid = wrapper.append("div")
     .style("display", "grid")
     .style("grid-template-columns", "repeat(auto-fit, minmax(290px, 1fr))")
@@ -961,8 +961,8 @@ export function ameacasPorDeck({ estats_cartas, decks_pauper, estats_subarquetip
       }
     });
 
-    // Controles de paginação (apenas quando há filtro ativo: Aggro, Control, Combo, seleção ou carta)
-    const restantes = temFiltroTela2 ? (totalDisponivel - subarquetiposExibidos.length) : 0;
+    // Controles de paginação (funciona tanto no Top 9 Geral quanto nos filtros ativos)
+    const restantes = totalDisponivel - subarquetiposExibidos.length;
 
     if (restantes > 0) {
       const proximoLote = Math.min(TAMANHO_PAGINA, restantes);
@@ -1012,7 +1012,7 @@ export function ameacasPorDeck({ estats_cartas, decks_pauper, estats_subarquetip
         .style("background", "#ffffff")
         .style("color", "#475569")
         .style("cursor", "pointer")
-        .text("Recolher para Top 9 ▲")
+        .text("Recolher para Top 6 ▲")
         .on("click", e => {
           e.stopPropagation();
           limiteExibicao = TAMANHO_PAGINA;
