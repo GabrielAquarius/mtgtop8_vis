@@ -1,8 +1,0 @@
-services:
-  dashboard:
-    build: .
-    image: observatorio-pauper
-    container_name: observatorio-pauper
-    ports:
-      - "8080:80"
-    restart: unless-stopped
