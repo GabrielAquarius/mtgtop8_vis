@@ -1,22 +1,17 @@
-# mtgtop8_vis
-Scrapping das últimas 2 semanas do site MTG Top 8 para o formato Pauper
+# Observatório Pauper
 
-## Dashboard (Observatório Pauper)
+### Aplicação web interativa para visualização de dados e estatísticas do metagame de Magic: The Gathering no formato Pauper, coletados a partir do MTGTop8.
 
-O front-end fica em `vis/` (HTML, CSS e JavaScript com D3). Os dados vêm dos arquivos gerados pelo `main.py`, que o Docker copia para `/data` dentro do servidor.
+Para rodar apenas a página WEB, certifique-se que está na pasta `vis`.
 
-Para rodar com o Docker Desktop, na raiz do repositório:
-
-```powershell
-docker compose up --build
+```bash
+cd vis
 ```
 
-Depois abra <http://localhost:8080>. Ao alterar arquivos em `vis/` ou regerar os CSVs, rode o mesmo comando de novo para reconstruir a imagem.
+Uma vez na pasta, podemos iniciar o servidor HTTP,
 
-Estrutura:
+```bash
+python -m http.server
+```
 
-- `vis/index.html` — telas (home, visão geral, busca detalhada, glossário, detalhes)
-- `vis/js/app.js` — navegação entre abas e montagem dos gráficos
-- `vis/js/reativo.js` — estado compartilhado entre os gráficos (equivalente ao `mutable` do Observable)
-- `vis/js/dados.js` — carregamento dos CSV/JSON
-- `vis/js/graficos/` — gráficos portados dos notebooks do Observable
+e acessar a página `http://localhost:8000`
